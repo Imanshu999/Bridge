@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T20:26:40.608975+00:00",
+  "generated_at": "2026-11-29T07:49:41.038032+00:00",
   "source_count": 5,
-  "item_count": 36050,
+  "item_count": 36065,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 30950
+    "channel": 30965
   },
   "sources": [
     {
@@ -23,12 +23,12 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30094
+      "count": 30107
     },
     {
       "name": "india_m3u",
       "status": "ok",
-      "count": 856
+      "count": 858
     },
     {
       "name": "tmdb_movies_tv_reviews",
@@ -2247,7 +2247,7 @@
         "Robert Aramayo"
       ],
       "crew": [],
-      "runtime": "68 min",
+      "runtime": "67 min",
       "country": "United States, New Zealand, Canada",
       "reviews": [],
       "review_count": null,
@@ -2469,7 +2469,7 @@
         "Aryan Simhadri"
       ],
       "crew": [],
-      "runtime": "40 min",
+      "runtime": "41 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -213623,6 +213623,90 @@
       }
     },
     {
+      "id": "iptv-org:570Barcelona.uk",
+      "source": "iptv-org",
+      "source_id": "570Barcelona.uk",
+      "type": "channel",
+      "title": "570 Barcelona",
+      "alternative_names": [],
+      "network": "570 Networks",
+      "owners": [
+        "Starfank"
+      ],
+      "country": "UK",
+      "categories": [
+        "sports"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://i.postimg.cc/CKwJbyPD/570B.png",
+      "poster_url": "https://i.postimg.cc/CKwJbyPD/570B.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:570League1.uk",
+      "source": "iptv-org",
+      "source_id": "570League1.uk",
+      "type": "channel",
+      "title": "570 League 1",
+      "alternative_names": [],
+      "network": "570 Networks",
+      "owners": [
+        "Starfank"
+      ],
+      "country": "UK",
+      "categories": [
+        "sports"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://i.postimg.cc/PJJRYGq0/570L1.png",
+      "poster_url": "https://i.postimg.cc/PJJRYGq0/570L1.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:570Premierleague.uk",
+      "source": "iptv-org",
+      "source_id": "570Premierleague.uk",
+      "type": "channel",
+      "title": "570 Premier league",
+      "alternative_names": [],
+      "network": "570 Networks",
+      "owners": [
+        "Starfank"
+      ],
+      "country": "UK",
+      "categories": [
+        "sports"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://i.postimg.cc/XN5HMgCs/570PL.png",
+      "poster_url": "https://i.postimg.cc/XN5HMgCs/570PL.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:5AABTV.ca",
       "source": "iptv-org",
       "source_id": "5AABTV.ca",
@@ -318164,34 +318248,6 @@
       }
     },
     {
-      "id": "iptv-org:Boomerang.th",
-      "source": "iptv-org",
-      "source_id": "Boomerang.th",
-      "type": "channel",
-      "title": "Boomerang",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Skydance Corporation"
-      ],
-      "country": "TH",
-      "categories": [
-        "kids"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:Boomerang.uk",
       "source": "iptv-org",
       "source_id": "Boomerang.uk",
@@ -381291,6 +381347,35 @@
       }
     },
     {
+      "id": "iptv-org:ChinaenVivo.cn",
+      "source": "iptv-org",
+      "source_id": "ChinaenVivo.cn",
+      "type": "channel",
+      "title": "China en Vivo",
+      "alternative_names": [],
+      "network": "China Global Television Network",
+      "owners": [
+        "China Media Group"
+      ],
+      "country": "CN",
+      "categories": [
+        "culture",
+        "documentary"
+      ],
+      "launched": "2026-11-15",
+      "website": null,
+      "logo_url": "https://i.imgur.com/xN3thUv.png",
+      "poster_url": "https://i.imgur.com/xN3thUv.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:ChinaMovieChannel.cn",
       "source": "iptv-org",
       "source_id": "ChinaMovieChannel.cn",
@@ -381445,6 +381530,35 @@
       "website": "https://www.chincha.tv/p/live.html",
       "logo_url": "https://i.imgur.com/CryJ1Aj.png",
       "poster_url": "https://i.imgur.com/CryJ1Aj.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ChineMerveille.cn",
+      "source": "iptv-org",
+      "source_id": "ChineMerveille.cn",
+      "type": "channel",
+      "title": "Chine Merveille",
+      "alternative_names": [],
+      "network": "China Global Television Network",
+      "owners": [
+        "China Media Group"
+      ],
+      "country": "CN",
+      "categories": [
+        "culture",
+        "documentary"
+      ],
+      "launched": "2026-11-15",
+      "website": null,
+      "logo_url": "https://i.imgur.com/FlbLRC4.png",
+      "poster_url": "https://i.imgur.com/FlbLRC4.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -395449,6 +395563,37 @@
       "website": "https://clogsag.org.gh/clogsag/",
       "logo_url": "https://i.imgur.com/xQYV5Aw.jpeg",
       "poster_url": "https://i.imgur.com/xQYV5Aw.jpeg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:CloseUpChina.cn",
+      "source": "iptv-org",
+      "source_id": "CloseUpChina.cn",
+      "type": "channel",
+      "title": "Close-Up China",
+      "alternative_names": [
+        "العربية على"
+      ],
+      "network": "China Global Television Network",
+      "owners": [
+        "China Media Group"
+      ],
+      "country": "CN",
+      "categories": [
+        "culture",
+        "documentary"
+      ],
+      "launched": "2026-11-15",
+      "website": null,
+      "logo_url": "https://i.imgur.com/Erol9gj.png",
+      "poster_url": "https://i.imgur.com/Erol9gj.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -612208,6 +612353,32 @@
       }
     },
     {
+      "id": "iptv-org:KayiTV.tr",
+      "source": "iptv-org",
+      "source_id": "KayiTV.tr",
+      "type": "channel",
+      "title": "Kayi TV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "TR",
+      "categories": [
+        "general"
+      ],
+      "launched": null,
+      "website": "https://www.kayitv.tv/canli-yayin.html",
+      "logo_url": "https://www.kayitv.tv/assets/kayi-tv-logo.png",
+      "poster_url": "https://www.kayitv.tv/assets/kayi-tv-logo.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:KayoPops.jp",
       "source": "iptv-org",
       "source_id": "KayoPops.jp",
@@ -671493,6 +671664,34 @@
       }
     },
     {
+      "id": "iptv-org:MalabarChannelLive.in",
+      "source": "iptv-org",
+      "source_id": "MalabarChannelLive.in",
+      "type": "channel",
+      "title": "Malabar Channel Live",
+      "alternative_names": [
+        "Malabar Channel"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "IN",
+      "categories": [
+        "entertainment"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
+      "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:MalabarPlus.in",
       "source": "iptv-org",
       "source_id": "MalabarPlus.in",
@@ -679320,6 +679519,30 @@
       "website": "https://maxtn.in/",
       "logo_url": "https://livetv.ashokadigital.net/upload/logo/1732168750_WhatsApp%20Image%202024-11-21%20at%2011.05.55%20AM%20(1).jpeg",
       "poster_url": "https://livetv.ashokadigital.net/upload/logo/1732168750_WhatsApp%20Image%202024-11-21%20at%2011.05.55%20AM%20(1).jpeg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:MaxOne.bg",
+      "source": "iptv-org",
+      "source_id": "MaxOne.bg",
+      "type": "channel",
+      "title": "Max One",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "BG",
+      "categories": [],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Logo_of_MAXOne.png",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Logo_of_MAXOne.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -702681,6 +702904,32 @@
       "website": "https://mojotv.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/en/1/19/MOJO_TV_LOGO.png",
       "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/19/MOJO_TV_LOGO.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:MojTV.tr",
+      "source": "iptv-org",
+      "source_id": "MojTV.tr",
+      "type": "channel",
+      "title": "Moj TV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "TR",
+      "categories": [
+        "general"
+      ],
+      "launched": null,
+      "website": "https://mojtv.wns.live/",
+      "logo_url": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
+      "poster_url": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -733452,6 +733701,32 @@
       "website": "https://nativitytv.ps/",
       "logo_url": "https://i.imgur.com/3OZsf8E.png",
       "poster_url": "https://i.imgur.com/3OZsf8E.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:Nattuvartha.in",
+      "source": "iptv-org",
+      "source_id": "Nattuvartha.in",
+      "type": "channel",
+      "title": "Nattuvartha",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "IN",
+      "categories": [
+        "entertainment"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
+      "poster_url": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -794691,6 +794966,32 @@
       }
     },
     {
+      "id": "iptv-org:PanerexTV.pl",
+      "source": "iptv-org",
+      "source_id": "PanerexTV.pl",
+      "type": "channel",
+      "title": "PanerexTV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "PL",
+      "categories": [
+        "general"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg",
+      "poster_url": "https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Panico.mx",
       "source": "iptv-org",
       "source_id": "Panico.mx",
@@ -853024,6 +853325,30 @@
       "website": null,
       "logo_url": "https://i.imgur.com/0Kmh49G.png",
       "poster_url": "https://i.imgur.com/0Kmh49G.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:Radio4.es",
+      "source": "iptv-org",
+      "source_id": "Radio4.es",
+      "type": "channel",
+      "title": "Radio 4",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "ES",
+      "categories": [],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/e/e9/RNE_R%C3%A0dio_4_logo_2008.svg/revision/latest?cb=20200107203336",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/e/e9/RNE_R%C3%A0dio_4_logo_2008.svg/revision/latest?cb=20200107203336",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1130978,6 +1131303,34 @@
       }
     },
     {
+      "id": "iptv-org:VantageBase.ee",
+      "source": "iptv-org",
+      "source_id": "VantageBase.ee",
+      "type": "channel",
+      "title": "Vantage Base",
+      "alternative_names": [],
+      "network": "Vantage Television",
+      "owners": [
+        "Lulzy Broadcasting OÜ"
+      ],
+      "country": "EE",
+      "categories": [
+        "music"
+      ],
+      "launched": null,
+      "website": "https://vantagetv.ee",
+      "logo_url": "https://vantagetv.eu/vantage_base.png",
+      "poster_url": "https://vantagetv.eu/vantage_base.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:VantageClassic.ee",
       "source": "iptv-org",
       "source_id": "VantageClassic.ee",
@@ -1138585,8 +1138938,8 @@
       ],
       "launched": "2023-10-31",
       "website": null,
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg",
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/b/b3/Viasat_Serial_2026.svg/revision/latest?cb=20261128155213",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/b/b3/Viasat_Serial_2026.svg/revision/latest?cb=20261128155213",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1196731,6 +1197084,23 @@
       }
     },
     {
+      "id": "iptv-org-in:CitiChannelOnline.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "CitiChannelOnline.in@SD",
+      "type": "channel",
+      "title": "Citi Channel Online (720p)",
+      "logo_url": "https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com",
+      "poster_url": "https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com",
+      "group": "Entertainment",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
       "id": "iptv-org-in:CityChannelHD.in@SD",
       "source": "iptv-org India M3U",
       "source_id": "CityChannelHD.in@SD",
@@ -1201584,6 +1201954,23 @@
       "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8NN2CHm8hxb4cvs3MVWnHwk7bPKROjAgKhSBAH1b2CZo9Aw-eyXS_KgY&s=10",
       "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8NN2CHm8hxb4cvs3MVWnHwk7bPKROjAgKhSBAH1b2CZo9Aw-eyXS_KgY&s=10",
       "group": "Entertainment",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
+      "id": "iptv-org-in:MediaVisionLiveTV.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "MediaVisionLiveTV.in@SD",
+      "type": "channel",
+      "title": "Media Vision Live TV (576p)",
+      "logo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif",
+      "poster_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif",
+      "group": "News",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
