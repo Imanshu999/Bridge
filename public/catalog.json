@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T20:46:36.179118+00:00",
+  "generated_at": "2026-11-30T08:48:37.978009+00:00",
   "source_count": 5,
-  "item_count": 36065,
+  "item_count": 36067,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 30965
+    "channel": 30967
   },
   "sources": [
     {
@@ -28,7 +28,7 @@
     {
       "name": "india_m3u",
       "status": "ok",
-      "count": 858
+      "count": 860
     },
     {
       "name": "tmdb_movies_tv_reviews",
@@ -210660,6 +210660,34 @@
       }
     },
     {
+      "id": "iptv-org:360MrBean.vn",
+      "source": "iptv-org",
+      "source_id": "360MrBean.vn",
+      "type": "channel",
+      "title": "360 Mr. Bean",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Viettel Group"
+      ],
+      "country": "VN",
+      "categories": [
+        "kids"
+      ],
+      "launched": "2026-10-26",
+      "website": null,
+      "logo_url": "https://static.wikia.nocookie.net/logos/images/1/1d/360_Mr._Bean.png/revision/latest?cb=20261031105652&path-prefix=vi",
+      "poster_url": "https://static.wikia.nocookie.net/logos/images/1/1d/360_Mr._Bean.png/revision/latest?cb=20261031105652&path-prefix=vi",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:360News.ru",
       "source": "iptv-org",
       "source_id": "360News.ru",
@@ -213613,90 +213641,6 @@
       "website": "https://trk555.tv/",
       "logo_url": "https://i.imgur.com/JQZkxeA.png",
       "poster_url": "https://i.imgur.com/JQZkxeA.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:570Barcelona.uk",
-      "source": "iptv-org",
-      "source_id": "570Barcelona.uk",
-      "type": "channel",
-      "title": "570 Barcelona",
-      "alternative_names": [],
-      "network": "570 Networks",
-      "owners": [
-        "Starfank"
-      ],
-      "country": "UK",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://i.postimg.cc/CKwJbyPD/570B.png",
-      "poster_url": "https://i.postimg.cc/CKwJbyPD/570B.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:570League1.uk",
-      "source": "iptv-org",
-      "source_id": "570League1.uk",
-      "type": "channel",
-      "title": "570 League 1",
-      "alternative_names": [],
-      "network": "570 Networks",
-      "owners": [
-        "Starfank"
-      ],
-      "country": "UK",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://i.postimg.cc/PJJRYGq0/570L1.png",
-      "poster_url": "https://i.postimg.cc/PJJRYGq0/570L1.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:570Premierleague.uk",
-      "source": "iptv-org",
-      "source_id": "570Premierleague.uk",
-      "type": "channel",
-      "title": "570 Premier league",
-      "alternative_names": [],
-      "network": "570 Networks",
-      "owners": [
-        "Starfank"
-      ],
-      "country": "UK",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://i.postimg.cc/XN5HMgCs/570PL.png",
-      "poster_url": "https://i.postimg.cc/XN5HMgCs/570PL.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -240844,18 +240788,7 @@
           "site": "aljazeera.com",
           "site_name": "Al Jazeera English",
           "language": "en",
-          "sources": [
-            {
-              "host": "worker-9dd4.onrender.com",
-              "url": "https://worker-9dd4.onrender.com/guide.xml",
-              "format": "XML"
-            },
-            {
-              "host": "worker-9dd4.onrender.com",
-              "url": "https://worker-9dd4.onrender.com/guide.xml.gz",
-              "format": "GZIP"
-            }
-          ]
+          "sources": []
         },
         {
           "site": "canalplus.com",
@@ -257841,18 +257774,7 @@
           "site": "antennaeurope.gr",
           "site_name": "ANT1 Europe",
           "language": "el",
-          "sources": [
-            {
-              "host": "worker-9dd4.onrender.com",
-              "url": "https://worker-9dd4.onrender.com/guide.xml",
-              "format": "XML"
-            },
-            {
-              "host": "worker-9dd4.onrender.com",
-              "url": "https://worker-9dd4.onrender.com/guide.xml.gz",
-              "format": "GZIP"
-            }
-          ]
+          "sources": []
         },
         {
           "site": "tvprofil.com",
@@ -412387,6 +412309,32 @@
       }
     },
     {
+      "id": "iptv-org:CrimePlusInvestigation.ro",
+      "source": "iptv-org",
+      "source_id": "CrimePlusInvestigation.ro",
+      "type": "channel",
+      "title": "Crime + Investigation",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "RO",
+      "categories": [
+        "documentary"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:CrimePlusInvestigation.si",
       "source": "iptv-org",
       "source_id": "CrimePlusInvestigation.si",
@@ -433407,17 +433355,15 @@
       }
     },
     {
-      "id": "iptv-org:DHE.us",
+      "id": "iptv-org:DHE.co",
       "source": "iptv-org",
-      "source_id": "DHE.us",
+      "source_id": "DHE.co",
       "type": "channel",
       "title": "DHE",
       "alternative_names": [],
       "network": null,
-      "owners": [
-        "DHE Group"
-      ],
-      "country": "US",
+      "owners": [],
+      "country": "CO",
       "categories": [
         "movies"
       ],
@@ -433428,20 +433374,7 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "gatotv.com",
-          "site_name": "Canal DHE",
-          "language": "es",
-          "sources": []
-        },
-        {
-          "site": "mi.tv",
-          "site_name": "DHE",
-          "language": "es",
-          "sources": []
-        }
-      ],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -506640,59 +506573,6 @@
       }
     },
     {
-      "id": "iptv-org:FoxActionMoviesMENA.hk",
-      "source": "iptv-org",
-      "source_id": "FoxActionMoviesMENA.hk",
-      "type": "channel",
-      "title": "Fox Action Movies MENA",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Fox Networks Group Asia Pacific"
-      ],
-      "country": "HK",
-      "categories": [
-        "movies"
-      ],
-      "launched": "2012-10-01",
-      "website": null,
-      "logo_url": "https://i.imgur.com/UkNkpCe.png",
-      "poster_url": "https://i.imgur.com/UkNkpCe.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "bein.com",
-          "site_name": "6",
-          "language": "ar",
-          "sources": []
-        },
-        {
-          "site": "bein.com",
-          "site_name": "6",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "elcinema.com",
-          "site_name": "ستار أكشن",
-          "language": "ar",
-          "sources": []
-        },
-        {
-          "site": "elcinema.com",
-          "site_name": "Star Action",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FoxArabia.ae",
       "source": "iptv-org",
       "source_id": "FoxArabia.ae",
@@ -529008,34 +528888,6 @@
       "website": "https://www.goa365.tv",
       "logo_url": "https://www.goa365.tv/images/GOA-365-Logo.jpg",
       "poster_url": "https://www.goa365.tv/images/GOA-365-Logo.jpg",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:GoalUK.uk",
-      "source": "iptv-org",
-      "source_id": "GoalUK.uk",
-      "type": "channel",
-      "title": "GoalUK",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Starfank"
-      ],
-      "country": "UK",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://i.postimg.cc/ZqbVMdPB/GUK.png",
-      "poster_url": "https://i.postimg.cc/ZqbVMdPB/GUK.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -661258,6 +661110,32 @@
       }
     },
     {
+      "id": "iptv-org:LostCartoonTreasures.us",
+      "source": "iptv-org",
+      "source_id": "LostCartoonTreasures.us",
+      "type": "channel",
+      "title": "Lost Cartoon Treasures",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "US",
+      "categories": [
+        "animation"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://i.pinimg.com/736x/41/f3/c6/41f3c632996b12777ba949ca96837d21.jpg",
+      "poster_url": "https://i.pinimg.com/736x/41/f3/c6/41f3c632996b12777ba949ca96837d21.jpg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:LOSTV.nl",
       "source": "iptv-org",
       "source_id": "LOSTV.nl",
@@ -731305,32 +731183,6 @@
       }
     },
     {
-      "id": "iptv-org:NationalGeographic.sg",
-      "source": "iptv-org",
-      "source_id": "NationalGeographic.sg",
-      "type": "channel",
-      "title": "National Geographic",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "SG",
-      "categories": [
-        "documentary"
-      ],
-      "launched": null,
-      "website": "http://natgeotv.com/asia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:NationalGeographic.si",
       "source": "iptv-org",
       "source_id": "NationalGeographic.si",
@@ -732746,34 +732598,6 @@
           "sources": []
         }
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NationalGeographicWild.sg",
-      "source": "iptv-org",
-      "source_id": "NationalGeographicWild.sg",
-      "type": "channel",
-      "title": "National Geographic Wild",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Geographic Global Networks"
-      ],
-      "country": "SG",
-      "categories": [
-        "documentary"
-      ],
-      "launched": null,
-      "website": "http://natgeotv.com/asia",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -795937,35 +795761,6 @@
       }
     },
     {
-      "id": "iptv-org:ParamountNetwork.id",
-      "source": "iptv-org",
-      "source_id": "ParamountNetwork.id",
-      "type": "channel",
-      "title": "Paramount Network",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Paramount Global"
-      ],
-      "country": "ID",
-      "categories": [
-        "series",
-        "movies"
-      ],
-      "launched": "2021-09-27",
-      "website": "https://www.paramountnetwork.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:ParamountNetwork.nl",
       "source": "iptv-org",
       "source_id": "ParamountNetwork.nl",
@@ -796008,35 +795803,6 @@
       }
     },
     {
-      "id": "iptv-org:ParamountNetwork.ph",
-      "source": "iptv-org",
-      "source_id": "ParamountNetwork.ph",
-      "type": "channel",
-      "title": "Paramount Network",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Paramount Global"
-      ],
-      "country": "PH",
-      "categories": [
-        "series",
-        "movies"
-      ],
-      "launched": "2019-06-01",
-      "website": "https://www.paramountnetwork.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:ParamountNetwork.pl",
       "source": "iptv-org",
       "source_id": "ParamountNetwork.pl",
@@ -796070,64 +795836,6 @@
           "sources": []
         }
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:ParamountNetwork.sg",
-      "source": "iptv-org",
-      "source_id": "ParamountNetwork.sg",
-      "type": "channel",
-      "title": "Paramount Network",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Paramount Global"
-      ],
-      "country": "SG",
-      "categories": [
-        "series",
-        "movies"
-      ],
-      "launched": "2021-02-01",
-      "website": "https://www.paramountnetwork.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:ParamountNetwork.th",
-      "source": "iptv-org",
-      "source_id": "ParamountNetwork.th",
-      "type": "channel",
-      "title": "Paramount Network",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Paramount Global"
-      ],
-      "country": "TH",
-      "categories": [
-        "series",
-        "movies"
-      ],
-      "launched": "2016-02-01",
-      "website": "https://www.paramountnetwork.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -840116,6 +839824,39 @@
       "website": "https://www.radioprimaveratv.com.pe/",
       "logo_url": "https://i.imgur.com/wsJ8Ag2.png",
       "poster_url": "https://i.imgur.com/wsJ8Ag2.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:PrimaWorldTravel.ro",
+      "source": "iptv-org",
+      "source_id": "PrimaWorldTravel.ro",
+      "type": "channel",
+      "title": "Prima World & Travel",
+      "alternative_names": [
+        "Prima World",
+        "Prima Food & Travel",
+        "Arcadia World"
+      ],
+      "network": "Clever Group",
+      "owners": [
+        "Clever Group"
+      ],
+      "country": "RO",
+      "categories": [
+        "cooking",
+        "lifestyle"
+      ],
+      "launched": "2024-05-24",
+      "website": "https://www.primaworld.ro/",
+      "logo_url": "https://i.cdn.dejacast.com/foodandtravel/live-1764923030.png",
+      "poster_url": "https://i.cdn.dejacast.com/foodandtravel/live-1764923030.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -907813,32 +907554,6 @@
           "sources": []
         }
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:SanboxRealities.fr",
-      "source": "iptv-org",
-      "source_id": "SanboxRealities.fr",
-      "type": "channel",
-      "title": "Sanbox Realities",
-      "alternative_names": [],
-      "network": "Sanbox Networks",
-      "owners": [
-        "Starfank"
-      ],
-      "country": "FR",
-      "categories": [],
-      "launched": null,
-      "website": "https://www.sanboxrealities.com.fr/",
-      "logo_url": "https://i.postimg.cc/vmPYc7GM/SR.png",
-      "poster_url": "https://i.postimg.cc/vmPYc7GM/SR.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -1040363,6 +1040078,35 @@
       }
     },
     {
+      "id": "iptv-org:Time2Rlx.ch",
+      "source": "iptv-org",
+      "source_id": "Time2Rlx.ch",
+      "type": "channel",
+      "title": "Time2Rlx",
+      "alternative_names": [],
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG",
+        "ZDF Studios"
+      ],
+      "country": "CH",
+      "categories": [
+        "relax"
+      ],
+      "launched": null,
+      "website": "https://wedotv.com/",
+      "logo_url": "https://i.imgur.com/WYuW9I5.png",
+      "poster_url": "https://i.imgur.com/WYuW9I5.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:TimelessDiziChannel.pl",
       "source": "iptv-org",
       "source_id": "TimelessDiziChannel.pl",
@@ -1049542,6 +1049286,32 @@
       "website": "http://www.toonmax.com/",
       "logo_url": "https://i.imgur.com/Uhwv1il.png",
       "poster_url": "https://i.imgur.com/Uhwv1il.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ToonTime.us",
+      "source": "iptv-org",
+      "source_id": "ToonTime.us",
+      "type": "channel",
+      "title": "Toon Time",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "US",
+      "categories": [
+        "animation"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956",
+      "poster_url": "https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1073538,6 +1073308,35 @@
       "website": "https://www.tv7israelnews.com/",
       "logo_url": "https://i.imgur.com/8vrCn3n.png",
       "poster_url": "https://i.imgur.com/8vrCn3n.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:TV7Kharkiv.ua",
+      "source": "iptv-org",
+      "source_id": "TV7Kharkiv.ua",
+      "type": "channel",
+      "title": "TV7 Kharkiv",
+      "alternative_names": [
+        "Седьмой канал Харьков",
+        "Tonis-Center"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "UA",
+      "categories": [
+        "entertainment"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://images.seeklogo.com/logo-png/43/1/channel-7-kharkiv-logo-png_seeklogo-439929.png",
+      "poster_url": "https://images.seeklogo.com/logo-png/43/1/channel-7-kharkiv-logo-png_seeklogo-439929.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1158989,97 +1158788,22 @@
       }
     },
     {
-      "id": "iptv-org:WedoBigStories.ch",
+      "id": "iptv-org:wedotvAmor.ch",
       "source": "iptv-org",
-      "source_id": "WedoBigStories.ch",
+      "source_id": "wedotvAmor.ch",
       "type": "channel",
-      "title": "Wedo Big Stories",
+      "title": "wedotv Amor",
       "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "CH",
-      "categories": [
-        "documentary"
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
       ],
-      "launched": null,
-      "website": "https://wedotv.com/channels?program=wedobigdocs",
-      "logo_url": "https://provider-static.plex.tv/epg/cms/production/49cf6309-0a4a-4d39-bdcc-fa48e4ef84a7/WEDOBIGSTORIES_LIGHTTHEME_-_Sorin_Stoian.png",
-      "poster_url": "https://provider-static.plex.tv/epg/cms/production/49cf6309-0a4a-4d39-bdcc-fa48e4ef84a7/WEDOBIGSTORIES_LIGHTTHEME_-_Sorin_Stoian.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "i.mjh.nz",
-          "site_name": "wedo big stories",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "plex.tv",
-          "site_name": "wedo big stories",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "teleboy.ch",
-          "site_name": "Wedo Big Stories",
-          "language": "de",
-          "sources": []
-        },
-        {
-          "site": "watch.whaletvplus.com",
-          "site_name": "wedotv Big Stories (DACH)",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:WedoMoviesNordics.ch",
-      "source": "iptv-org",
-      "source_id": "WedoMoviesNordics.ch",
-      "type": "channel",
-      "title": "Wedo Movies Nordics",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "CH",
-      "categories": [
-        "movies"
-      ],
-      "launched": null,
-      "website": "https://wedotv.com/channels?program=wedo-movies-nordics",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:WedoTVAmor.ch",
-      "source": "iptv-org",
-      "source_id": "WedoTVAmor.ch",
-      "type": "channel",
-      "title": "Wedo TV Amor",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
       "country": "CH",
       "categories": [
         "general"
       ],
       "launched": null,
-      "website": "https://www.wedotv.com/en-int/wedo-amor",
+      "website": "https://wedotv.com/",
       "logo_url": "https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png",
       "poster_url": "https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png",
       "backdrop_url": null,
@@ -1159092,22 +1158816,221 @@
       }
     },
     {
-      "id": "iptv-org:wedotvAuta.pl",
+      "id": "iptv-org:wedotvamorPielSalvaje.ch",
       "source": "iptv-org",
-      "source_id": "wedotvAuta.pl",
+      "source_id": "wedotvamorPielSalvaje.ch",
+      "type": "channel",
+      "title": "wedotv amor: Piel Salvaje",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Video Solutions AG"
+      ],
+      "country": "CH",
+      "categories": [
+        "series"
+      ],
+      "launched": null,
+      "website": "https://wedotv.com/",
+      "logo_url": "https://i.imgur.com/visoNqQ.png",
+      "poster_url": "https://i.imgur.com/visoNqQ.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:wedotvAuta.ch",
+      "source": "iptv-org",
+      "source_id": "wedotvAuta.ch",
       "type": "channel",
       "title": "wedotv Auta",
       "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "PL",
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
+      ],
+      "country": "CH",
       "categories": [
         "auto"
       ],
       "launched": null,
-      "website": null,
-      "logo_url": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/0ba18c3b-b319-4ea9-bdad-dfba2c348ce3-width200-quality90.jpeg",
-      "poster_url": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/0ba18c3b-b319-4ea9-bdad-dfba2c348ce3-width200-quality90.jpeg",
+      "website": "https://wedotv.com/",
+      "logo_url": "https://i.imgur.com/WUg6tAO.png",
+      "poster_url": "https://i.imgur.com/WUg6tAO.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:wedotvBigStories.ch",
+      "source": "iptv-org",
+      "source_id": "wedotvBigStories.ch",
+      "type": "channel",
+      "title": "wedotv Big Stories",
+      "alternative_names": [],
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
+      ],
+      "country": "CH",
+      "categories": [
+        "documentary"
+      ],
+      "launched": null,
+      "website": "https://wedotv.com/",
+      "logo_url": "https://i.imgur.com/6uB2U0y.png",
+      "poster_url": "https://i.imgur.com/6uB2U0y.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:wedotvCars.ch",
+      "source": "iptv-org",
+      "source_id": "wedotvCars.ch",
+      "type": "channel",
+      "title": "wedotv Cars",
+      "alternative_names": [],
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
+      ],
+      "country": "CH",
+      "categories": [
+        "auto"
+      ],
+      "launched": null,
+      "website": "https://wedotv.com/",
+      "logo_url": "https://i.imgur.com/tzLxfjw.png",
+      "poster_url": "https://i.imgur.com/tzLxfjw.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:wedotvLegacy.ch",
+      "source": "iptv-org",
+      "source_id": "wedotvLegacy.ch",
+      "type": "channel",
+      "title": "wedotv: Legacy",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Video Solutions AG",
+        "ZDF Studios"
+      ],
+      "country": "CH",
+      "categories": [
+        "series"
+      ],
+      "launched": null,
+      "website": "https://wedotv.com/",
+      "logo_url": "https://i.imgur.com/LZNUQtN.png",
+      "poster_url": "https://i.imgur.com/LZNUQtN.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:wedotvMovies.ch",
+      "source": "iptv-org",
+      "source_id": "wedotvMovies.ch",
+      "type": "channel",
+      "title": "wedotv Movies",
+      "alternative_names": [],
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
+      ],
+      "country": "CH",
+      "categories": [
+        "movies"
+      ],
+      "launched": null,
+      "website": "https://wedotv.com/",
+      "logo_url": "https://i.imgur.com/GYw6dpI.png",
+      "poster_url": "https://i.imgur.com/GYw6dpI.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:wedotvSports.ch",
+      "source": "iptv-org",
+      "source_id": "wedotvSports.ch",
+      "type": "channel",
+      "title": "wedotv Sports",
+      "alternative_names": [],
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
+      ],
+      "country": "CH",
+      "categories": [
+        "sports"
+      ],
+      "launched": null,
+      "website": "https://wedotv.com/",
+      "logo_url": "https://i.imgur.com/vdg43Oj.png",
+      "poster_url": "https://i.imgur.com/vdg43Oj.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:wedotvTrueStories.ch",
+      "source": "iptv-org",
+      "source_id": "wedotvTrueStories.ch",
+      "type": "channel",
+      "title": "wedotv True Stories",
+      "alternative_names": [],
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
+      ],
+      "country": "CH",
+      "categories": [
+        "documentary"
+      ],
+      "launched": null,
+      "website": "https://wedotv.com/",
+      "logo_url": "https://i.imgur.com/iqEgmnD.png",
+      "poster_url": "https://i.imgur.com/iqEgmnD.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1201606,6 +1201529,23 @@
       }
     },
     {
+      "id": "iptv-org-in:MalabarChannelLive.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "MalabarChannelLive.in@SD",
+      "type": "channel",
+      "title": "Malabar Channel Live (720p)",
+      "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
+      "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
+      "group": "Entertainment",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
       "id": "iptv-org-in:MalabarPlus.in@SD",
       "source": "iptv-org India M3U",
       "source_id": "MalabarPlus.in@SD",
@@ -1202464,6 +1202404,23 @@
       "logo_url": "https://jiotvimages.cdn.jio.com/dare_images/images/nationnews.png",
       "poster_url": "https://jiotvimages.cdn.jio.com/dare_images/images/nationnews.png",
       "group": "News",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
+      "id": "iptv-org-in:Nattuvartha.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "Nattuvartha.in@SD",
+      "type": "channel",
+      "title": "Nattuvartha (1080p)",
+      "logo_url": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
+      "poster_url": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
+      "group": "Entertainment",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
