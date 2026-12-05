@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T21:05:23.409564+00:00",
+  "generated_at": "2026-12-05T08:10:37.319230+00:00",
   "source_count": 5,
-  "item_count": 36045,
+  "item_count": 36046,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 30945
+    "channel": 30946
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30120
+      "count": 30121
     },
     {
       "name": "india_m3u",
@@ -876,7 +876,7 @@
           "job": "Director"
         }
       ],
-      "runtime": null,
+      "runtime": "85 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -147767,10 +147767,10 @@
       "source": "AniList",
       "source_id": 209247,
       "type": "anime",
-      "title": "Boku no Kokoro no Yabai Yatsu 3rd Season",
+      "title": "The Dangers in My Heart Season 3",
       "original_title": "僕の心のヤバイやつ 第3期",
       "romaji_title": "Boku no Kokoro no Yabai Yatsu 3rd Season",
-      "overview": "The third season of Boku no Kokoro no Yabai Yatsu .",
+      "overview": "Kyoutarou Ichikawa is an introverted boy with an extreme case of eighth-grade syndrome, while Anna Yamada is a cheerful girl popular with everyone in her class. Though they once seemed to belong to completely different worlds, the distance between them gradually narrowed, and they have finally become a couple. However, even after starting to date, they find it difficult to take the next step. Because they care so deeply for each other, they sometimes struggle to understand one another. Ichikawa’s inner turmoil continues as he is swept up in emotions he is experiencing for the first time... (Source: HIDIVE, edited)",
       "release_date": null,
       "year": 2027,
       "rating": null,
@@ -201245,8 +201245,8 @@
         "Romance"
       ],
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b195209-IwHhCJUcmoK0.jpg",
-      "backdrop_url": null,
-      "banner_url": null,
+      "backdrop_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195209-efICCRlVE6Zf.jpg",
+      "banner_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195209-efICCRlVE6Zf.jpg",
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/195209",
       "format": "TV_SHORT",
@@ -323741,7 +323741,7 @@
         "news"
       ],
       "launched": null,
-      "website": null,
+      "website": "https://bstvnews.com/live-tv/",
       "logo_url": "https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png",
       "poster_url": "https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png",
       "backdrop_url": null,
@@ -634527,6 +634527,32 @@
       }
     },
     {
+      "id": "iptv-org:KTV.rs",
+      "source": "iptv-org",
+      "source_id": "KTV.rs",
+      "type": "channel",
+      "title": "KTV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "RS",
+      "categories": [
+        "general"
+      ],
+      "launched": null,
+      "website": "https://www.ktv.rs/televizija-uzivo/",
+      "logo_url": "https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png",
+      "poster_url": "https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:KTV.ug",
       "source": "iptv-org",
       "source_id": "KTV.ug",
@@ -875710,6 +875736,34 @@
       }
     },
     {
+      "id": "iptv-org:RepublikaNewsTV.ro",
+      "source": "iptv-org",
+      "source_id": "RepublikaNewsTV.ro",
+      "type": "channel",
+      "title": "RepublikaNews TV",
+      "alternative_names": [
+        "RNTV"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "RO",
+      "categories": [
+        "news"
+      ],
+      "launched": null,
+      "website": "https://republikanews.ro",
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/0/01/RepublikaNewsTVPloie%C8%99ti.svg/revision/latest?cb=20250125132926",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/0/01/RepublikaNewsTVPloie%C8%99ti.svg/revision/latest?cb=20250125132926",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Rescue911.us",
       "source": "iptv-org",
       "source_id": "Rescue911.us",
@@ -967440,30 +967494,6 @@
       }
     },
     {
-      "id": "iptv-org:SPSPrime.mn",
-      "source": "iptv-org",
-      "source_id": "SPSPrime.mn",
-      "type": "channel",
-      "title": "SPS Prime",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "MN",
-      "categories": [],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://i.imgur.com/TgdNzkw.png",
-      "poster_url": "https://i.imgur.com/TgdNzkw.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:SPTV.us",
       "source": "iptv-org",
       "source_id": "SPTV.us",
@@ -1049609,7 +1049639,7 @@
         "general"
       ],
       "launched": null,
-      "website": null,
+      "website": "https://toorotv.com/",
       "logo_url": "https://i.imgur.com/2bwPHgZ.png",
       "poster_url": "https://i.imgur.com/2bwPHgZ.png",
       "backdrop_url": null,
