@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T20:47:49.931188+00:00",
+  "generated_at": "2026-12-07T08:42:32.758146+00:00",
   "source_count": 5,
-  "item_count": 36081,
+  "item_count": 36105,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 30981
+    "channel": 31005
   },
   "sources": [
     {
@@ -23,12 +23,12 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30153
+      "count": 30178
     },
     {
       "name": "india_m3u",
       "status": "ok",
-      "count": 828
+      "count": 827
     },
     {
       "name": "tmdb_movies_tv_reviews",
@@ -154979,7 +154979,7 @@
       "source": "AniList",
       "source_id": 209980,
       "type": "anime",
-      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
       "original_title": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
       "romaji_title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
       "overview": "The second season of Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta .",
@@ -194997,7 +194997,7 @@
       "status": "RELEASING",
       "season": "FALL",
       "season_year": 2026,
-      "episodes_count": null,
+      "episodes_count": 12,
       "episode_duration_minutes": 24,
       "reviews": [],
       "review_count": null,
@@ -233603,6 +233603,36 @@
       }
     },
     {
+      "id": "iptv-org:AhlouSunnahTV.sn",
+      "source": "iptv-org",
+      "source_id": "AhlouSunnahTV.sn",
+      "type": "channel",
+      "title": "Ahlou Sunnah TV",
+      "alternative_names": [
+        "Sunnah Media Groupe"
+      ],
+      "network": "Sunnah.Media.Groupe",
+      "owners": [
+        "Sunnah-Media-Groupe"
+      ],
+      "country": "SN",
+      "categories": [
+        "religious"
+      ],
+      "launched": null,
+      "website": "https://sunnahmediagroupe.com",
+      "logo_url": "https://sunnahmediagroupe.com/logo.webp",
+      "poster_url": "https://sunnahmediagroupe.com/logo.webp",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:AhluAlQuranTV.sa",
       "source": "iptv-org",
       "source_id": "AhluAlQuranTV.sa",
@@ -240364,7 +240394,9 @@
         "قناة الإنسان"
       ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Mohamed Ali Chebbi"
+      ],
       "country": "TN",
       "categories": [
         "religious"
@@ -249610,8 +249642,8 @@
       ],
       "launched": "2018-04-18",
       "website": "https://blazetv.pt/",
-      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512",
-      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512",
+      "logo_url": "https://i.imgur.com/oKmTtOE.png",
+      "poster_url": "https://i.imgur.com/oKmTtOE.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -259349,6 +259381,36 @@
       }
     },
     {
+      "id": "iptv-org:ANTENNAEasternEurope.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNAEasternEurope.ru",
+      "type": "channel",
+      "title": "ANTENNA Eastern Europe",
+      "alternative_names": [
+        "ANTENNA Восточная Европа"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vostochnaya-evropa/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vostochnaya-evropa/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:ANTENNAEpicsLegends.ru",
       "source": "iptv-org",
       "source_id": "ANTENNAEpicsLegends.ru",
@@ -259379,6 +259441,36 @@
       }
     },
     {
+      "id": "iptv-org:ANTENNAFairyTales.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNAFairyTales.ru",
+      "type": "channel",
+      "title": "ANTENNA Fairy Tales",
+      "alternative_names": [
+        "ANTENNA Сказки"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "kids"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:ANTENNAFamily.ru",
       "source": "iptv-org",
       "source_id": "ANTENNAFamily.ru",
@@ -259399,6 +259491,36 @@
       "website": "https://antenna-tv.com",
       "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png",
       "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNAFamilyComedy.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNAFamilyComedy.ru",
+      "type": "channel",
+      "title": "ANTENNA Family Comedy",
+      "alternative_names": [
+        "ANTENNA Семейные комедии"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "family"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/semeynye-komedii/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/semeynye-komedii/picon.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -259459,6 +259581,36 @@
       "website": "https://antenna-tv.com",
       "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png",
       "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNAHeist.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNAHeist.ru",
+      "type": "channel",
+      "title": "ANTENNA Heist",
+      "alternative_names": [
+        "ANTENNA Ограбления"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ogrableniya/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ogrableniya/picon.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -259579,6 +259731,36 @@
       "website": "https://antenna-tv.com",
       "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png",
       "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNAJapaneseCinema.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNAJapaneseCinema.ru",
+      "type": "channel",
+      "title": "ANTENNA Japanese Cinema",
+      "alternative_names": [
+        "ANTENNA Японское кино"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -259769,6 +259951,36 @@
       }
     },
     {
+      "id": "iptv-org:ANTENNANewYearMovies.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNANewYearMovies.ru",
+      "type": "channel",
+      "title": "ANTENNA New Year Movies",
+      "alternative_names": [
+        "ANTENNA Новогоднее кино"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "family"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:ANTENNANoir.ru",
       "source": "iptv-org",
       "source_id": "ANTENNANoir.ru",
@@ -259799,6 +260011,216 @@
       }
     },
     {
+      "id": "iptv-org:ANTENNAPrisonEscape.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNAPrisonEscape.ru",
+      "type": "channel",
+      "title": "ANTENNA Prison & Escape",
+      "alternative_names": [
+        "ANTENNA Тюрьма и побег"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tyurma/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tyurma/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNARetro.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNARetro.ru",
+      "type": "channel",
+      "title": "ANTENNA Retro",
+      "alternative_names": [
+        "ANTENNA Ретро"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "classic"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-kino/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-kino/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNARetroSciFi.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNARetroSciFi.ru",
+      "type": "channel",
+      "title": "ANTENNA Retro Sci-Fi",
+      "alternative_names": [
+        "ANTENNA Ретро-фантастика"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "classic"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-fantastika/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-fantastika/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNARomanticComedy.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNARomanticComedy.ru",
+      "type": "channel",
+      "title": "ANTENNA Romantic Comedy",
+      "alternative_names": [
+        "ANTENNA Романтические комедии"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "comedy"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/romkom/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/romkom/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNARussianCinema.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNARussianCinema.ru",
+      "type": "channel",
+      "title": "ANTENNA Russian Cinema",
+      "alternative_names": [
+        "ANTENNA Российское кино"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNARussianComedy.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNARussianComedy.ru",
+      "type": "channel",
+      "title": "ANTENNA Russian Comedy",
+      "alternative_names": [
+        "ANTENNA Российские комедии"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "comedy"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNAScandinavianCinema.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNAScandinavianCinema.ru",
+      "type": "channel",
+      "title": "ANTENNA Scandinavian Cinema",
+      "alternative_names": [
+        "ANTENNA Скандинавское кино"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skandinavskoe/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skandinavskoe/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:AntennaSicilia.it",
       "source": "iptv-org",
       "source_id": "AntennaSicilia.it",
@@ -259817,6 +260239,66 @@
       "website": "https://www.lasiciliaweb.it/live-antennasicilia/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Antennasicilia.png",
       "poster_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Antennasicilia.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNASovietDetective.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNASovietDetective.ru",
+      "type": "channel",
+      "title": "ANTENNA Soviet Detective",
+      "alternative_names": [
+        "ANTENNA Советские детективы"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "classic"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-detektivy/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-detektivy/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNASpyMovies.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNASpyMovies.ru",
+      "type": "channel",
+      "title": "ANTENNA Spy Movies",
+      "alternative_names": [
+        "ANTENNA Шпионское кино"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/shpionskoe/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/shpionskoe/picon.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -259879,6 +260361,96 @@
       }
     },
     {
+      "id": "iptv-org:ANTENNASuperheroes.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNASuperheroes.ru",
+      "type": "channel",
+      "title": "ANTENNA Superheroes",
+      "alternative_names": [
+        "ANTENNA Супергерои"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNASurvival.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNASurvival.ru",
+      "type": "channel",
+      "title": "ANTENNA Survival",
+      "alternative_names": [
+        "ANTENNA Выживание"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNATeenMovies.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNATeenMovies.ru",
+      "type": "channel",
+      "title": "ANTENNA Teen Movies",
+      "alternative_names": [
+        "ANTENNA Подростковое кино"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/podrostki/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/podrostki/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:AntennaTre.it",
       "source": "iptv-org",
       "source_id": "AntennaTre.it",
@@ -259908,6 +260480,36 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNATurkishCinema.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNATurkishCinema.ru",
+      "type": "channel",
+      "title": "ANTENNA Turkish Cinema",
+      "alternative_names": [
+        "ANTENNA Турецкое кино"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tureckoe/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tureckoe/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -259999,6 +260601,36 @@
       "website": "https://antenna-tv.com",
       "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png",
       "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ANTENNAWWII.ru",
+      "source": "iptv-org",
+      "source_id": "ANTENNAWWII.ru",
+      "type": "channel",
+      "title": "ANTENNA WWII",
+      "alternative_names": [
+        "ANTENNA Великая Отечественная"
+      ],
+      "network": "ANTENNA",
+      "owners": [
+        "Antenna Media Network"
+      ],
+      "country": "RU",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-11-01",
+      "website": "https://antenna-tv.com",
+      "logo_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png",
+      "poster_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -286450,7 +287082,7 @@
       "country": "TH",
       "categories": [],
       "launched": null,
-      "website": "http://baanbaantv73.com/",
+      "website": "https://www.baanbaantv.com/",
       "logo_url": "https://i.imgur.com/JGLy1Pm.png",
       "poster_url": "https://i.imgur.com/JGLy1Pm.png",
       "backdrop_url": null,
@@ -389255,7 +389887,7 @@
         "entertainment"
       ],
       "launched": null,
-      "website": "https://cineramatv.com/",
+      "website": "https://cineramatvbo.com/",
       "logo_url": "https://play-lh.googleusercontent.com/RJ49IeJve4VPALBXqrqJGeAYOEoLQIZZ4zWwtJhofisng6ZYwGemZ-VXCx9ZQ-u7fw",
       "poster_url": "https://play-lh.googleusercontent.com/RJ49IeJve4VPALBXqrqJGeAYOEoLQIZZ4zWwtJhofisng6ZYwGemZ-VXCx9ZQ-u7fw",
       "backdrop_url": null,
@@ -482922,6 +483554,32 @@
       }
     },
     {
+      "id": "iptv-org:EuropeanRacingChannel.uk",
+      "source": "iptv-org",
+      "source_id": "EuropeanRacingChannel.uk",
+      "type": "channel",
+      "title": "European Racing Channel",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "UK",
+      "categories": [
+        "sports"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arena_Racing_Company_logo.png/960px-Arena_Racing_Company_logo.png",
+      "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arena_Racing_Company_logo.png/960px-Arena_Racing_Company_logo.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Eurosport.fr",
       "source": "iptv-org",
       "source_id": "Eurosport.fr",
@@ -484615,8 +485273,8 @@
       ],
       "launched": null,
       "website": "https://www.eurotv.gr/",
-      "logo_url": "https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png",
-      "poster_url": "https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png",
+      "logo_url": "https://www.eurotv.gr/assets/logo-dark-96.webp",
+      "poster_url": "https://www.eurotv.gr/assets/logo-dark-96.webp",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -559504,6 +560162,32 @@
       }
     },
     {
+      "id": "iptv-org:HiTV.vn",
+      "source": "iptv-org",
+      "source_id": "HiTV.vn",
+      "type": "channel",
+      "title": "HiTV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Hanoi Media Group"
+      ],
+      "country": "VN",
+      "categories": [],
+      "launched": "2007-10-20",
+      "website": "https://hitv.com.vn/",
+      "logo_url": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HiTV.png",
+      "poster_url": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HiTV.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Hitz1067FM.bb",
       "source": "iptv-org",
       "source_id": "Hitz1067FM.bb",
@@ -578838,6 +579522,37 @@
       "website": "https://ihq.co.kr/drama/",
       "logo_url": "https://i.imgur.com/oi3lSyD.png",
       "poster_url": "https://i.imgur.com/oi3lSyD.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:iHypnosisTV.uk",
+      "source": "iptv-org",
+      "source_id": "iHypnosisTV.uk",
+      "type": "channel",
+      "title": "iHypnosis TV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "iHypnosis"
+      ],
+      "country": "UK",
+      "categories": [
+        "relax",
+        "lifestyle",
+        "education",
+        "music"
+      ],
+      "launched": null,
+      "website": "https://ihypnosis.org.uk",
+      "logo_url": "https://tv.ihypnosis.org.uk/logo.png",
+      "poster_url": "https://tv.ihypnosis.org.uk/logo.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -731252,32 +731967,6 @@
       }
     },
     {
-      "id": "iptv-org:NationalGeographic.co",
-      "source": "iptv-org",
-      "source_id": "NationalGeographic.co",
-      "type": "channel",
-      "title": "National Geographic",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "CO",
-      "categories": [
-        "documentary"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://i.imgur.com/2RZtafm.png",
-      "poster_url": "https://i.imgur.com/2RZtafm.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:NationalGeographic.cz",
       "source": "iptv-org",
       "source_id": "NationalGeographic.cz",
@@ -795860,8 +796549,8 @@
       ],
       "launched": null,
       "website": null,
-      "logo_url": "https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg",
-      "poster_url": "https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg",
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -804079,6 +804768,32 @@
       "website": "https://www.persianagroup.tv/",
       "logo_url": null,
       "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:PersianaTeen.ir",
+      "source": "iptv-org",
+      "source_id": "PersianaTeen.ir",
+      "type": "channel",
+      "title": "Persiana Teen",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Pesiana Media Group"
+      ],
+      "country": "IR",
+      "categories": [],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://i.imgur.com/XVl46WU.png",
+      "poster_url": "https://i.imgur.com/XVl46WU.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -837153,7 +837868,7 @@
       "country": "KE",
       "categories": [],
       "launched": null,
-      "website": "https://triplep.tv/",
+      "website": "https://www.pppfan.com/tv",
       "logo_url": "https://i.imgur.com/m0Qdisc.png",
       "poster_url": "https://i.imgur.com/m0Qdisc.png",
       "backdrop_url": null,
@@ -1050250,6 +1050965,34 @@
       }
     },
     {
+      "id": "iptv-org:TooncastBrasil.br",
+      "source": "iptv-org",
+      "source_id": "TooncastBrasil.br",
+      "type": "channel",
+      "title": "Tooncast Brasil",
+      "alternative_names": [
+        "Tooncast WebTV"
+      ],
+      "network": "Grupo Classic",
+      "owners": [],
+      "country": "BR",
+      "categories": [
+        "kids"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+      "poster_url": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Toonee.th",
       "source": "iptv-org",
       "source_id": "Toonee.th",
@@ -1090935,8 +1091678,8 @@
       ],
       "launched": "1993-02-20",
       "website": "http://www.tvi.iol.pt/",
-      "logo_url": "https://i.imgur.com/H8Tgl7m.png",
-      "poster_url": "https://i.imgur.com/H8Tgl7m.png",
+      "logo_url": "https://i.imgur.com/H9AZgJq.png",
+      "poster_url": "https://i.imgur.com/H9AZgJq.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1150325,8 +1151068,8 @@
       ],
       "launched": "2024-08-09",
       "website": "https://tvi.iol.pt/vmais/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/pt/e/ef/V%2BTVI_Logo.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/pt/e/ef/V%2BTVI_Logo.png",
+      "logo_url": "https://i.imgur.com/HHHCHCT.png",
+      "poster_url": "https://i.imgur.com/HHHCHCT.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1183143,7 +1183886,7 @@
       "source": "iptv-org",
       "source_id": "YouTV.vn",
       "type": "channel",
-      "title": "You TV",
+      "title": "YouTV",
       "alternative_names": [],
       "network": null,
       "owners": [
@@ -1183155,7 +1183898,7 @@
         "entertainment"
       ],
       "launched": "2009-10-28",
-      "website": "https://hanoionline.vn/",
+      "website": "https://youtv.vn/",
       "logo_url": "https://i.imgur.com/H8is0Qt.png",
       "poster_url": "https://i.imgur.com/H8is0Qt.png",
       "backdrop_url": null,
@@ -1207506,23 +1208249,6 @@
       "logo_url": "https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540",
       "poster_url": "https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540",
       "group": "Movies",
-      "language": null,
-      "country": "India",
-      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
-      "playback": {
-        "available": false,
-        "provider": "Open original iptv-org India playlist"
-      }
-    },
-    {
-      "id": "iptv-org-in:SonySportsTen3Hindi.in@SD",
-      "source": "iptv-org India M3U",
-      "source_id": "SonySportsTen3Hindi.in@SD",
-      "type": "channel",
-      "title": "Sony Sports Ten 3 Hindi (1080p)",
-      "logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-      "poster_url": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-      "group": "Sports",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
