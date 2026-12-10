@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T11:47:45.444441+00:00",
+  "generated_at": "2026-12-10T03:26:47.152974+00:00",
   "source_count": 5,
-  "item_count": 36120,
+  "item_count": 36121,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31020
+    "channel": 31021
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30192
+      "count": 30193
     },
     {
       "name": "india_m3u",
@@ -417762,8 +417762,8 @@
       "categories": [],
       "launched": "1961-10-01",
       "website": "https://crave.ca/en/ctv",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/CTV_2_2018.svg/960px-CTV_2_2018.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/CTV_2_2018.svg/960px-CTV_2_2018.svg.png",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/CTV_logo_2018.svg",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/CTV_logo_2018.svg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -577008,6 +577008,38 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ICITelevision.ca",
+      "source": "iptv-org",
+      "source_id": "ICITelevision.ca",
+      "type": "channel",
+      "title": "ICI Television",
+      "alternative_names": [
+        "ICI Télévision",
+        "ICI"
+      ],
+      "network": null,
+      "owners": [
+        "Mi-Cam Communications"
+      ],
+      "country": "CA",
+      "categories": [
+        "culture",
+        "general"
+      ],
+      "launched": "2013-12-11",
+      "website": "https://icitelevision.ca/",
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -1198788,7 +1198820,7 @@
       "source": "iptv-org India M3U",
       "source_id": "B4UKadak.in@SD",
       "type": "channel",
-      "title": "B4U Kadak (1080p)",
+      "title": "B4U Kadak (576p)",
       "logo_url": "https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540",
       "poster_url": "https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540",
       "group": "Movies",
@@ -1198805,7 +1198837,7 @@
       "source": "iptv-org India M3U",
       "source_id": "B4UMovies.in@India",
       "type": "channel",
-      "title": "B4U Movies (1080p)",
+      "title": "B4U Movies (576p)",
       "logo_url": "https://i.imgur.com/M9kMFJl.png",
       "poster_url": "https://i.imgur.com/M9kMFJl.png",
       "group": "Movies",
