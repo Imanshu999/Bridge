@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T14:16:50.648059+00:00",
+  "generated_at": "2026-12-16T08:47:24.547350+00:00",
   "source_count": 5,
-  "item_count": 36173,
+  "item_count": 36175,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31073
+    "channel": 31075
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30253
+      "count": 30255
     },
     {
       "name": "india_m3u",
@@ -910,6 +910,47 @@
         }
       ],
       "runtime": "32 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt11995650",
+      "source": "Cinemeta",
+      "source_id": "tt11995650",
+      "type": "movie",
+      "title": "I Play Rocky",
+      "original_title": "I Play Rocky",
+      "overview": "A failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa.",
+      "release_date": "2026-11-20T00:00:00.000Z",
+      "year": "2026",
+      "rating": null,
+      "vote_count": null,
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt11995650/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt11995650/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt11995650/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt11995650/img",
+      "detail_url": "https://www.imdb.com/title/tt11995650/",
+      "cast": [
+        "AnnaSophia Robb",
+        "Toby Kebbell",
+        "Matt Dillon"
+      ],
+      "crew": [
+        {
+          "name": "Peter Farrelly",
+          "job": "Director"
+        }
+      ],
+      "runtime": "128 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -2095,47 +2136,6 @@
       ],
       "runtime": "131 min",
       "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt7131622",
-      "source": "Cinemeta",
-      "source_id": "tt7131622",
-      "type": "movie",
-      "title": "Once Upon a Time in... Hollywood",
-      "original_title": "Once Upon a Time in... Hollywood",
-      "overview": "As Hollywood's Golden Age is winding down, a television actor and his stunt double endeavor to achieve lasting success.",
-      "release_date": "2019-07-26T00:00:00.000Z",
-      "year": "2019",
-      "rating": 7.6,
-      "vote_count": null,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt7131622/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt7131622/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt7131622/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt7131622/img",
-      "detail_url": "https://www.imdb.com/title/tt7131622/",
-      "cast": [
-        "Leonardo DiCaprio",
-        "Brad Pitt",
-        "Margot Robbie"
-      ],
-      "crew": [
-        {
-          "name": "Quentin Tarantino",
-          "job": "Director"
-        }
-      ],
-      "runtime": "162 min",
-      "country": "United States, United Kingdom, China",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -160986,7 +160986,7 @@
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/207809",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "season": "SUMMER",
       "season_year": 2026,
       "episodes_count": 24,
@@ -212328,7 +212328,7 @@
       "categories": [
         "general"
       ],
-      "launched": null,
+      "launched": "2017-01-16",
       "website": "https://3tv.bf/",
       "logo_url": "https://i.imgur.com/Q9es1bM.png",
       "poster_url": "https://i.imgur.com/Q9es1bM.png",
@@ -226505,9 +226505,13 @@
       "title": "Actu30 TV",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Rachel Kitsita"
+      ],
       "country": "CD",
-      "categories": [],
+      "categories": [
+        "news"
+      ],
       "launched": null,
       "website": "https://actu30.cd/",
       "logo_url": "https://i.imgur.com/jmmHYAw.jpeg",
@@ -311545,7 +311549,9 @@
         "Big Ten Conference"
       ],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "sports"
+      ],
       "launched": "2007-08-30",
       "website": "https://www.bigtennetwork.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
@@ -421523,7 +421529,9 @@
         "Canal Viim Koeega"
       ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Église des Assemblées de Dieu du Burkina Faso"
+      ],
       "country": "BF",
       "categories": [
         "religious"
@@ -522462,12 +522470,14 @@
       "title": "GasyStar",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "StarTimes"
+      ],
       "country": "MG",
       "categories": [
         "sports"
       ],
-      "launched": null,
+      "launched": "2021-04-30",
       "website": "https://www.gasystar.com/",
       "logo_url": "https://i.imgur.com/VVvE5Ww.png",
       "poster_url": "https://i.imgur.com/VVvE5Ww.png",
@@ -551108,7 +551118,9 @@
         "Skydance EMEA"
       ],
       "country": "RO",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": "2007-04-13",
       "website": "http://www.hbo.ro/",
       "logo_url": "https://i.imgur.com/3QIHh2V.png",
@@ -551670,7 +551682,9 @@
         "Skydance Corporation"
       ],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "https://www.hbo.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
@@ -551971,7 +551985,9 @@
         "Skydance Corporation"
       ],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "https://www.hbolatam.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png",
@@ -552224,7 +552240,9 @@
         "Skydance Corporation"
       ],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "http://www.hbomax.tv/hbo-signature/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
@@ -582300,12 +582318,14 @@
       "title": "Impact TV",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Pasteur Philippe Mamadou Karambiri"
+      ],
       "country": "BF",
       "categories": [
         "religious"
       ],
-      "launched": null,
+      "launched": "2010-06-19",
       "website": "http://www.impact-tele.tv/",
       "logo_url": "https://i.imgur.com/nynh5LY.png",
       "poster_url": "https://i.imgur.com/nynh5LY.png",
@@ -629943,7 +629963,7 @@
       "categories": [
         "general"
       ],
-      "launched": null,
+      "launched": "2013-06-13",
       "website": "https://tv.kolo.mg/",
       "logo_url": "https://i.imgur.com/0j2TL6O.png",
       "poster_url": "https://i.imgur.com/0j2TL6O.png",
@@ -651881,15 +651901,19 @@
       "source_id": "LCA.bf",
       "type": "channel",
       "title": "LCA",
-      "alternative_names": [],
+      "alternative_names": [
+        "La Chaîne Africaine de Télévision"
+      ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Joachim Baky"
+      ],
       "country": "BF",
       "categories": [
         "general"
       ],
       "launched": null,
-      "website": null,
+      "website": "https://lca-tv.bf/",
       "logo_url": "https://i.imgur.com/7J87k6h.png",
       "poster_url": "https://i.imgur.com/7J87k6h.png",
       "backdrop_url": null,
@@ -681763,7 +681787,9 @@
       "title": "MATV",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Groupe MATV"
+      ],
       "country": "MG",
       "categories": [
         "general"
@@ -768342,7 +768368,7 @@
         "movies",
         "series"
       ],
-      "launched": null,
+      "launched": "2018-07-30",
       "website": null,
       "logo_url": "https://i.imgur.com/5nZ1hR7.png",
       "poster_url": "https://i.imgur.com/5nZ1hR7.png",
@@ -890181,7 +890207,7 @@
         "general"
       ],
       "launched": null,
-      "website": null,
+      "website": "https://rta.mg/",
       "logo_url": "https://i.imgur.com/2meoAho.png",
       "poster_url": "https://i.imgur.com/2meoAho.png",
       "backdrop_url": null,
@@ -907113,7 +907139,7 @@
       "categories": [
         "general"
       ],
-      "launched": null,
+      "launched": "2026-03-08",
       "website": null,
       "logo_url": "https://i.imgur.com/V7iXHIo.jpeg",
       "poster_url": "https://i.imgur.com/V7iXHIo.jpeg",
@@ -917901,7 +917927,9 @@
         "Church of Scientology"
       ],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "religious"
+      ],
       "launched": "2018-03-12",
       "website": "https://www.scientology.tv/",
       "logo_url": "https://i.imgur.com/HFmkjiR.png",
@@ -978251,7 +978279,9 @@
         "Starz Entertainment Corp."
       ],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "https://www.starz.com/",
       "logo_url": "https://i.imgur.com/N7oSm4d.png",
@@ -979081,7 +979111,9 @@
         "Starz Entertainment Corp."
       ],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "https://www.starz.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png",
@@ -1011976,6 +1012008,34 @@
       }
     },
     {
+      "id": "iptv-org:TCMEllada.gr",
+      "source": "iptv-org",
+      "source_id": "TCMEllada.gr",
+      "type": "channel",
+      "title": "TCM Ellada",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Skydance EMEA"
+      ],
+      "country": "GR",
+      "categories": [
+        "movies"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:TCMLatinAmerica.us",
       "source": "iptv-org",
       "source_id": "TCMLatinAmerica.us",
@@ -1012033,6 +1012093,34 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:TCMMiddleEast.us",
+      "source": "iptv-org",
+      "source_id": "TCMMiddleEast.us",
+      "type": "channel",
+      "title": "TCM Middle East",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Skydance EMEA"
+      ],
+      "country": "US",
+      "categories": [
+        "movies"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -1056525,7 +1056613,9 @@
       "title": "TPT+",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Digne Elvis Okombi Tsalissan"
+      ],
       "country": "CG",
       "categories": [
         "general"
@@ -1079959,12 +1080049,14 @@
       "title": "TV Al Houda",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Al Houda Média"
+      ],
       "country": "BF",
       "categories": [
         "religious"
       ],
-      "launched": null,
+      "launched": "2017-12-28",
       "website": null,
       "logo_url": "https://i.imgur.com/a1nDmPK.png",
       "poster_url": "https://i.imgur.com/a1nDmPK.png",
@@ -1099262,7 +1099354,7 @@
       "categories": [
         "religious"
       ],
-      "launched": null,
+      "launched": "2009-12-08",
       "website": "https://catholique.bf/",
       "logo_url": "https://i.imgur.com/0ZZ2CZX.png",
       "poster_url": "https://i.imgur.com/0ZZ2CZX.png",
@@ -1108316,8 +1108408,8 @@
       "categories": [
         "general"
       ],
-      "launched": null,
-      "website": null,
+      "launched": "1999-04-28",
+      "website": "https://tvplusmadagascar.media/",
       "logo_url": "https://i.imgur.com/srIYRQv.png",
       "poster_url": "https://i.imgur.com/srIYRQv.png",
       "backdrop_url": null,
@@ -1120840,7 +1120932,7 @@
       "categories": [
         "general"
       ],
-      "launched": null,
+      "launched": "2009-05-16",
       "website": "http://www.netbf.info/",
       "logo_url": "https://i.imgur.com/BLLiYmJ.png",
       "poster_url": "https://i.imgur.com/BLLiYmJ.png",
