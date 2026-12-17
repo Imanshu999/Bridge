@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T13:37:35.921967+00:00",
+  "generated_at": "2026-12-17T22:21:57.085883+00:00",
   "source_count": 5,
   "item_count": 36240,
   "counts": {
@@ -75500,7 +75500,7 @@
       "status": "NOT_YET_RELEASED",
       "season": "WINTER",
       "season_year": 2027,
-      "episodes_count": null,
+      "episodes_count": 12,
       "episode_duration_minutes": null,
       "reviews": [],
       "review_count": null,
@@ -107642,7 +107642,7 @@
       "status": "RELEASING",
       "season": "FALL",
       "season_year": 2026,
-      "episodes_count": null,
+      "episodes_count": 12,
       "episode_duration_minutes": 24,
       "reviews": [],
       "review_count": null,
