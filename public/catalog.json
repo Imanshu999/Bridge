@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T13:09:46.055522+00:00",
+  "generated_at": "2026-12-18T22:18:35.974892+00:00",
   "source_count": 5,
-  "item_count": 36241,
+  "item_count": 36255,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31141
+    "channel": 31155
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30321
+      "count": 30335
     },
     {
       "name": "india_m3u",
@@ -28573,7 +28573,7 @@
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/195516",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "season": "FALL",
       "season_year": 2026,
       "episodes_count": 12,
@@ -97628,7 +97628,7 @@
       "status": "RELEASING",
       "season": "FALL",
       "season_year": 2026,
-      "episodes_count": 24,
+      "episodes_count": null,
       "episode_duration_minutes": 24,
       "reviews": [],
       "review_count": null,
@@ -111661,7 +111661,7 @@
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/204650",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "season": "FALL",
       "season_year": 2026,
       "episodes_count": 12,
@@ -138446,7 +138446,7 @@
       "source": "AniList",
       "source_id": 200927,
       "type": "anime",
-      "title": "Kusuriya no Hitorigoto 3rd Season Part 2",
+      "title": "The Apothecary Diaries Season 3 Cour 2",
       "original_title": "薬屋のひとりごと 第3期 第2クール",
       "romaji_title": "Kusuriya no Hitorigoto 3rd Season Part 2",
       "overview": "The second cour of the third season of Kusuriya no Hitorigoto .",
@@ -138458,7 +138458,7 @@
         "Drama",
         "Mystery"
       ],
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200927-IXFYyIb728bM.png",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200927-8YuuHUNauU45.jpg",
       "backdrop_url": null,
       "banner_url": null,
       "logo_url": null,
@@ -148716,7 +148716,7 @@
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/203490",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "season": "SUMMER",
       "season_year": 2026,
       "episodes_count": 24,
@@ -172177,7 +172177,7 @@
       "status": "RELEASING",
       "season": "FALL",
       "season_year": 2026,
-      "episodes_count": null,
+      "episodes_count": 12,
       "episode_duration_minutes": 25,
       "reviews": [],
       "review_count": null,
@@ -196107,7 +196107,7 @@
         "Fantasy",
         "Romance"
       ],
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-EZYu0cg8NADa.jpg",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
       "backdrop_url": null,
       "banner_url": null,
       "logo_url": null,
@@ -250913,7 +250913,9 @@
       "source_id": "AmericanHeroesChannel.us",
       "type": "channel",
       "title": "American Heroes Channel",
-      "alternative_names": [],
+      "alternative_names": [
+        "AHC"
+      ],
       "network": null,
       "owners": [
         "Skydance Corporation"
@@ -254269,6 +254271,35 @@
       "website": "https://angelestelevision.com/",
       "logo_url": "https://i.imgur.com/vnCwc5F.png",
       "poster_url": "https://i.imgur.com/vnCwc5F.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:AngelsBroadcastTelevision.us",
+      "source": "iptv-org",
+      "source_id": "AngelsBroadcastTelevision.us",
+      "type": "channel",
+      "title": "Angels Broadcast Television",
+      "alternative_names": [
+        "ABTV",
+        "Angels TV"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -273628,7 +273659,9 @@
       "source_id": "Aspire.us",
       "type": "channel",
       "title": "Aspire",
-      "alternative_names": [],
+      "alternative_names": [
+        "aspireTV"
+      ],
       "network": null,
       "owners": [
         "UP Entertainment"
@@ -283759,7 +283792,9 @@
       "source_id": "AWE.us",
       "type": "channel",
       "title": "AWE",
-      "alternative_names": [],
+      "alternative_names": [
+        "A Wealth of Entertainment"
+      ],
       "network": null,
       "owners": [
         "Herring Networks"
@@ -303501,7 +303536,9 @@
       "source_id": "beINSportsUSA.us",
       "type": "channel",
       "title": "beIN Sports USA",
-      "alternative_names": [],
+      "alternative_names": [
+        "beIN Sports"
+      ],
       "network": null,
       "owners": [
         "beIN Media Group"
@@ -308758,7 +308795,9 @@
       "network": "Pluto TV",
       "owners": [],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "series"
+      ],
       "launched": null,
       "website": "https://pluto.tv/en/live-tv/beyond-belief-fact-or-fiction-gb",
       "logo_url": "https://i.imgur.com/3uXQg7Y.png",
@@ -311875,7 +311914,9 @@
       "source_id": "BigTenNetwork.us",
       "type": "channel",
       "title": "Big Ten Network",
-      "alternative_names": [],
+      "alternative_names": [
+        "BTN"
+      ],
       "network": null,
       "owners": [
         "Fox Sports Media Group",
@@ -312844,7 +312885,9 @@
       "source_id": "Binge.us",
       "type": "channel",
       "title": "Binge",
-      "alternative_names": [],
+      "alternative_names": [
+        "BingeTV"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
@@ -315372,7 +315415,9 @@
       "source_id": "BloombergTV.us",
       "type": "channel",
       "title": "Bloomberg TV",
-      "alternative_names": [],
+      "alternative_names": [
+        "Bloomberg Business Television"
+      ],
       "network": null,
       "owners": [
         "Bloomberg L.P.",
@@ -315978,6 +316023,32 @@
       "website": "https://reflect-bcit.cablecast.tv/CablecastPublicSite/watch/4?channel=2",
       "logo_url": "https://i.imgur.com/mH14eZU.png",
       "poster_url": "https://i.imgur.com/mH14eZU.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:BlossomTV.us",
+      "source": "iptv-org",
+      "source_id": "BlossomTV.us",
+      "type": "channel",
+      "title": "Blossom TV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "US",
+      "categories": [
+        "entertainment"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -322187,6 +322258,36 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:BravesVision.us",
+      "source": "iptv-org",
+      "source_id": "BravesVision.us",
+      "type": "channel",
+      "title": "BravesVision",
+      "alternative_names": [
+        "Braves Vision"
+      ],
+      "network": null,
+      "owners": [
+        "Atlanta Braves"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2026-03-27",
+      "website": "https://www.mlb.com/braves",
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -332344,7 +332445,9 @@
       "network": null,
       "owners": [],
       "country": "FR",
-      "categories": [],
+      "categories": [
+        "kids"
+      ],
       "launched": null,
       "website": null,
       "logo_url": "https://i.imgur.com/RgKaoe4.png",
@@ -369761,7 +369864,9 @@
       "source_id": "CBSNewsDFW.us",
       "type": "channel",
       "title": "CBS News DFW",
-      "alternative_names": [],
+      "alternative_names": [
+        "CBS News Texas"
+      ],
       "network": "CBS News and Stations",
       "owners": [
         "CBS Broadcasting Inc.",
@@ -370075,7 +370180,9 @@
       "source_id": "CBSNewsPhilly.us",
       "type": "channel",
       "title": "CBS News Philly",
-      "alternative_names": [],
+      "alternative_names": [
+        "CBS News Philadelphia"
+      ],
       "network": "CBS News and Stations",
       "owners": [
         "CBS Broadcasting Inc.",
@@ -370621,7 +370728,10 @@
       "source_id": "CBSSportsNetworkUSA.us",
       "type": "channel",
       "title": "CBS Sports Network USA",
-      "alternative_names": [],
+      "alternative_names": [
+        "CBS Sports Network",
+        "CBSSN"
+      ],
       "network": "CBS Sports",
       "owners": [
         "CBS Broadcasting Inc.",
@@ -382991,7 +383101,9 @@
       "source_id": "CheddarNews.us",
       "type": "channel",
       "title": "Cheddar News",
-      "alternative_names": [],
+      "alternative_names": [
+        "Cheddar"
+      ],
       "network": null,
       "owners": [
         "Altice USA"
@@ -390128,7 +390240,9 @@
       "source_id": "CinemaxLatino.us",
       "type": "channel",
       "title": "Cinemax Latino",
-      "alternative_names": [],
+      "alternative_names": [
+        "Cinemáx"
+      ],
       "network": null,
       "owners": [
         "Skydance Corporation"
@@ -391559,7 +391673,9 @@
       "source_id": "CineSony.us",
       "type": "channel",
       "title": "Cine Sony",
-      "alternative_names": [],
+      "alternative_names": [
+        "Sony Cine"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
@@ -409981,6 +410097,34 @@
       }
     },
     {
+      "id": "iptv-org:ConfessbyNosey.us",
+      "source": "iptv-org",
+      "source_id": "ConfessbyNosey.us",
+      "type": "channel",
+      "title": "Confess by Nosey",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Nosey"
+      ],
+      "country": "US",
+      "categories": [
+        "series"
+      ],
+      "launched": null,
+      "website": "https://www.nosey.com/",
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Congo24TV.cd",
       "source": "iptv-org",
       "source_id": "Congo24TV.cd",
@@ -415770,7 +415914,9 @@
       "source_id": "CrimePlusInvestigation.us",
       "type": "channel",
       "title": "Crime + Investigation",
-      "alternative_names": [],
+      "alternative_names": [
+        "Crime & Investigation"
+      ],
       "network": null,
       "owners": [
         "A+E Global Media",
@@ -425149,6 +425295,37 @@
       }
     },
     {
+      "id": "iptv-org:DanbiChristianTV.us",
+      "source": "iptv-org",
+      "source_id": "DanbiChristianTV.us",
+      "type": "channel",
+      "title": "Danbi Christian TV",
+      "alternative_names": [
+        "단비기독교TV",
+        "Danbi TV"
+      ],
+      "network": null,
+      "owners": [
+        "Danbi Christian TV"
+      ],
+      "country": "US",
+      "categories": [
+        "religious"
+      ],
+      "launched": null,
+      "website": "https://www.danbitv.com/",
+      "logo_url": "https://www.danbitv.com/wp-content/uploads/2022/02/logo.png",
+      "poster_url": "https://www.danbitv.com/wp-content/uploads/2022/02/logo.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:DanceFM.cl",
       "source": "iptv-org",
       "source_id": "DanceFM.cl",
@@ -427822,7 +427999,8 @@
       "type": "channel",
       "title": "Daystar TV Espanol",
       "alternative_names": [
-        "Daystar TV Español"
+        "Daystar TV Español",
+        "Daystar Español"
       ],
       "network": null,
       "owners": [],
@@ -441328,7 +441506,9 @@
       "source_id": "DiscoveryChannel.us",
       "type": "channel",
       "title": "Discovery Channel",
-      "alternative_names": [],
+      "alternative_names": [
+        "Discovery"
+      ],
       "network": null,
       "owners": [
         "Skydance Corporation"
@@ -442581,59 +442761,6 @@
           "site": "tataplay.com",
           "site_name": "Discovery Science",
           "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:DiscoveryScience.us",
-      "source": "iptv-org",
-      "source_id": "DiscoveryScience.us",
-      "type": "channel",
-      "title": "Discovery Science",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Skydance Corporation"
-      ],
-      "country": "US",
-      "categories": [
-        "science"
-      ],
-      "launched": null,
-      "website": "http://www.sciencechannel.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "epg.iptvx.one",
-          "site_name": "Discovery Science",
-          "language": "ru",
-          "sources": []
-        },
-        {
-          "site": "programetv.ro",
-          "site_name": "Discovery Science",
-          "language": "ro",
-          "sources": []
-        },
-        {
-          "site": "tvmusor.hu",
-          "site_name": "Discovery Science",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "webtv.delta.nl",
-          "site_name": "Discovery Science",
-          "language": "nl",
           "sources": []
         }
       ],
@@ -445407,7 +445534,9 @@
       "source_id": "DisneyJunior.us",
       "type": "channel",
       "title": "Disney Junior",
-      "alternative_names": [],
+      "alternative_names": [
+        "Disney Jr."
+      ],
       "network": "Disney Channels",
       "owners": [
         "The Walt Disney Company",
@@ -459195,7 +459324,8 @@
       "title": "E!",
       "alternative_names": [
         "Entertainment",
-        "Movietime"
+        "Movietime",
+        "E! Entertainment"
       ],
       "network": null,
       "owners": [
@@ -460078,7 +460208,9 @@
       "source_id": "EarthxTV.us",
       "type": "channel",
       "title": "EarthxTV",
-      "alternative_names": [],
+      "alternative_names": [
+        "Earthx"
+      ],
       "network": null,
       "owners": [
         "EarthX"
@@ -478636,7 +478768,9 @@
       "source_id": "ESPN8TheOcho.us",
       "type": "channel",
       "title": "ESPN8: The Ocho",
-      "alternative_names": [],
+      "alternative_names": [
+        "ESPN Ocho"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
@@ -478779,7 +478913,9 @@
       "source_id": "ESPNews.us",
       "type": "channel",
       "title": "ESPNews",
-      "alternative_names": [],
+      "alternative_names": [
+        "ESPN News"
+      ],
       "network": null,
       "owners": [
         "ESPN Inc."
@@ -479443,7 +479579,9 @@
       "source_id": "ESR24x7eSportsNetwork.us",
       "type": "channel",
       "title": "ESR 24x7 eSports Network",
-      "alternative_names": [],
+      "alternative_names": [
+        "ESR"
+      ],
       "network": null,
       "owners": [
         "Gaming Entertainment Network"
@@ -493289,6 +493427,34 @@
       }
     },
     {
+      "id": "iptv-org:Fanatiz1.us",
+      "source": "iptv-org",
+      "source_id": "Fanatiz1.us",
+      "type": "channel",
+      "title": "Fanatiz 1",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Fanatiz"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:FanaTV.et",
       "source": "iptv-org",
       "source_id": "FanaTV.et",
@@ -504800,32 +504966,6 @@
       }
     },
     {
-      "id": "iptv-org:FITE247.us",
-      "source": "iptv-org",
-      "source_id": "FITE247.us",
-      "type": "channel",
-      "title": "FITE 24/7",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.plex.tv/live-tv/channel/fite-24-7",
-      "logo_url": "https://i.imgur.com/ESV6qgH.png",
-      "poster_url": "https://i.imgur.com/ESV6qgH.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FitelTV.es",
       "source": "iptv-org",
       "source_id": "FitelTV.es",
@@ -510696,7 +510836,9 @@
       "source_id": "FoxNewsChannel.us",
       "type": "channel",
       "title": "Fox News Channel",
-      "alternative_names": [],
+      "alternative_names": [
+        "Fox News"
+      ],
       "network": null,
       "owners": [
         "Fox Corporation"
@@ -520358,7 +520500,9 @@
       "source_id": "FXMovieChannel.us",
       "type": "channel",
       "title": "FX Movie Channel",
-      "alternative_names": [],
+      "alternative_names": [
+        "FXM"
+      ],
       "network": "FX Channels",
       "owners": [
         "FX Networks LLC",
@@ -522623,7 +522767,9 @@
       "source_id": "GameShowNetwork.us",
       "type": "channel",
       "title": "Game Show Network",
-      "alternative_names": [],
+      "alternative_names": [
+        "GSN"
+      ],
       "network": null,
       "owners": [
         "Sony Pictures Television Networks"
@@ -524914,7 +525060,9 @@
       "source_id": "GEBNetwork.us",
       "type": "channel",
       "title": "GEB Network",
-      "alternative_names": [],
+      "alternative_names": [
+        "Golden Eagle Broadcasting"
+      ],
       "network": null,
       "owners": [
         "Oral Roberts University"
@@ -527336,6 +527484,34 @@
       "website": "http://www.geotv.cl/",
       "logo_url": "https://i.imgur.com/URGM1hv.png",
       "poster_url": "https://i.imgur.com/URGM1hv.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:GermanKinoPlus.us",
+      "source": "iptv-org",
+      "source_id": "GermanKinoPlus.us",
+      "type": "channel",
+      "title": "German Kino Plus",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "FennFamLLC"
+      ],
+      "country": "US",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2007-05-04",
+      "website": "https://www.ethnicchannels.com/channels/german-kino-plus.php",
+      "logo_url": "https://www.ethnicchannels.com/images/channeldetail/gkp/gkp-logo.png",
+      "poster_url": "https://www.ethnicchannels.com/images/channeldetail/gkp/gkp-logo.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -535376,7 +535552,9 @@
       "source_id": "GolTVUSA.us",
       "type": "channel",
       "title": "GolTV USA",
-      "alternative_names": [],
+      "alternative_names": [
+        "GolTV"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
@@ -539342,7 +539520,10 @@
       "source_id": "GreatEntertainmentTelevision.us",
       "type": "channel",
       "title": "Great Entertainment Television",
-      "alternative_names": [],
+      "alternative_names": [
+        "getTV",
+        "GET"
+      ],
       "network": null,
       "owners": [
         "Sony Pictures Television Networks"
@@ -548199,41 +548380,6 @@
       }
     },
     {
-      "id": "iptv-org:HallmarkDrama.us",
-      "source": "iptv-org",
-      "source_id": "HallmarkDrama.us",
-      "type": "channel",
-      "title": "Hallmark Drama",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Hallmark Cards"
-      ],
-      "country": "US",
-      "categories": [
-        "series"
-      ],
-      "launched": "2017-10-01",
-      "website": "https://www.hallmarkdrama.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Hallmark_Drama.svg",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Hallmark_Drama.svg",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "tvtv.us",
-          "site_name": "Hallmark Drama",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:HallmarkFamily.us",
       "source": "iptv-org",
       "source_id": "HallmarkFamily.us",
@@ -548340,70 +548486,6 @@
         {
           "site": "xumo.tv",
           "site_name": "Hallmark Movies & More",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:HallmarkMoviesMysteries.us",
-      "source": "iptv-org",
-      "source_id": "HallmarkMoviesMysteries.us",
-      "type": "channel",
-      "title": "Hallmark Movies & Mysteries",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Hallmark Cards"
-      ],
-      "country": "US",
-      "categories": [
-        "movies"
-      ],
-      "launched": "2004-01-20",
-      "website": "http://www.hallmarkmoviesandmysteries.com/",
-      "logo_url": "https://i.imgur.com/GPRGA9C.png",
-      "poster_url": "https://i.imgur.com/GPRGA9C.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "tvguide.com",
-          "site_name": "Hallmark Mystery",
-          "language": "en",
-          "sources": [
-            {
-              "host": "epg.kanya.io/us/",
-              "url": "https://epg.kanya.io/us/guide.xml",
-              "format": "XML"
-            },
-            {
-              "host": "epg.kanya.io/us/",
-              "url": "https://epg.kanya.io/us/guide.xml.gz",
-              "format": "GZIP"
-            }
-          ]
-        },
-        {
-          "site": "tvpassport.com",
-          "site_name": "Hallmark Mystery - Pacific",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvtv.us",
-          "site_name": "Hallmark Movies & Mysteries East",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvtv.us",
-          "site_name": "Hallmark Movies & Mysteries West",
           "language": "en",
           "sources": []
         }
@@ -557652,7 +557734,9 @@
       "source_id": "HGTV.us",
       "type": "channel",
       "title": "HGTV",
-      "alternative_names": [],
+      "alternative_names": [
+        "Home & Garden Television"
+      ],
       "network": null,
       "owners": [
         "Skydance Corporation"
@@ -568200,7 +568284,9 @@
       "source_id": "HopeChannelNorthAmerica.us",
       "type": "channel",
       "title": "Hope Channel North America",
-      "alternative_names": [],
+      "alternative_names": [
+        "Hope Channel"
+      ],
       "network": null,
       "owners": [
         "Seventh-day Adventist Church"
@@ -572180,7 +572266,9 @@
       "source_id": "HSN.us",
       "type": "channel",
       "title": "HSN",
-      "alternative_names": [],
+      "alternative_names": [
+        "Home Shopping Network"
+      ],
       "network": null,
       "owners": [
         "Qurate Retail Group"
@@ -583786,39 +583874,6 @@
         {
           "site": "ontvtonight.com",
           "site_name": "Impact Television Network",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:IMPACTWrestling.us",
-      "source": "iptv-org",
-      "source_id": "IMPACTWrestling.us",
-      "type": "channel",
-      "title": "IMPACT Wrestling",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://impactwrestling.com/",
-      "logo_url": "https://i.imgur.com/XO8u1V7.png",
-      "poster_url": "https://i.imgur.com/XO8u1V7.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "i.mjh.nz",
-          "site_name": "TNA Wrestling",
           "language": "en",
           "sources": []
         }
@@ -607997,7 +608052,9 @@
       "source_id": "JusticeCentralTV.us",
       "type": "channel",
       "title": "Justice Central.TV",
-      "alternative_names": [],
+      "alternative_names": [
+        "Justice Central"
+      ],
       "network": null,
       "owners": [
         "Allen Media Group"
@@ -618011,7 +618068,8 @@
       "title": "KCAL-TV 9.1",
       "alternative_names": [
         "KCAL-9",
-        "KCAL-DT"
+        "KCAL-DT",
+        "KCAL"
       ],
       "network": "Independent",
       "owners": [
@@ -630411,7 +630469,8 @@
       "title": "KNXV-TV 61.1",
       "alternative_names": [
         "Arizona 61",
-        "AZ 61"
+        "AZ 61",
+        "KASW 61.1"
       ],
       "network": "Independent",
       "owners": [
@@ -631683,6 +631742,38 @@
       "website": "https://khmerkomsan.net/",
       "logo_url": "https://i.imgur.com/SNTf2r3.png",
       "poster_url": "https://i.imgur.com/SNTf2r3.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:KONG161.us",
+      "source": "iptv-org",
+      "source_id": "KONG161.us",
+      "type": "channel",
+      "title": "KONG 16.1",
+      "alternative_names": [
+        "KONG-TV",
+        "KONG"
+      ],
+      "network": "Independent",
+      "owners": [
+        "Tegna Inc."
+      ],
+      "country": "US",
+      "categories": [
+        "general",
+        "news"
+      ],
+      "launched": "1997-07-08",
+      "website": null,
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -637668,7 +637759,8 @@
       "title": "KSTW 11.1",
       "alternative_names": [
         "Seattle 11",
-        "KSTW-HD"
+        "KSTW-HD",
+        "KSTW"
       ],
       "network": "Independent",
       "owners": [
@@ -658113,7 +658205,8 @@
       "type": "channel",
       "title": "Lifetime Movies",
       "alternative_names": [
-        "LMN"
+        "LMN",
+        "Lifetime Movie Network"
       ],
       "network": null,
       "owners": [
@@ -660457,6 +660550,34 @@
       "website": "https://www.linzland.tv/",
       "logo_url": "https://i.imgur.com/R8pPweq.png",
       "poster_url": "https://i.imgur.com/R8pPweq.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:LionsgateCollection.us",
+      "source": "iptv-org",
+      "source_id": "LionsgateCollection.us",
+      "type": "channel",
+      "title": "Lionsgate Collection",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Lionsgate"
+      ],
+      "country": "US",
+      "categories": [
+        "movies"
+      ],
+      "launched": null,
+      "website": "https://lionsgatechannels.com/",
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -698978,6 +699099,36 @@
       }
     },
     {
+      "id": "iptv-org:MilitaryMakeover.us",
+      "source": "iptv-org",
+      "source_id": "MilitaryMakeover.us",
+      "type": "channel",
+      "title": "Military Makeover",
+      "alternative_names": [
+        "Military Makeover with Montel"
+      ],
+      "network": null,
+      "owners": [
+        "BrandStar"
+      ],
+      "country": "US",
+      "categories": [
+        "lifestyle"
+      ],
+      "launched": "2026-09-22",
+      "website": "https://militarymakeover.tv/",
+      "logo_url": "https://militarymakeover.tv/wp-content/uploads/2018/10/mmo-log-new-l.png",
+      "poster_url": "https://militarymakeover.tv/wp-content/uploads/2018/10/mmo-log-new-l.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:MiLlanoTV.co",
       "source": "iptv-org",
       "source_id": "MiLlanoTV.co",
@@ -705050,7 +705201,9 @@
       "source_id": "MLBStrikeZone.us",
       "type": "channel",
       "title": "MLB Strike Zone",
-      "alternative_names": [],
+      "alternative_names": [
+        "MLB Network Strike Zone"
+      ],
       "network": null,
       "owners": [
         "Major League Baseball"
@@ -709092,6 +709245,66 @@
       "website": null,
       "logo_url": "https://i.imgur.com/8eftKdr.jpeg",
       "poster_url": "https://i.imgur.com/8eftKdr.jpeg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:MonumentalSportsNetwork.us",
+      "source": "iptv-org",
+      "source_id": "MonumentalSportsNetwork.us",
+      "type": "channel",
+      "title": "Monumental Sports Network",
+      "alternative_names": [
+        "MNMT"
+      ],
+      "network": null,
+      "owners": [
+        "Monumental Sports & Entertainment"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2023-09-12",
+      "website": "https://www.monumentalsportsnetwork.com/",
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:MonumentalSportsNetwork2.us",
+      "source": "iptv-org",
+      "source_id": "MonumentalSportsNetwork2.us",
+      "type": "channel",
+      "title": "Monumental Sports Network 2",
+      "alternative_names": [
+        "MNMT 2"
+      ],
+      "network": null,
+      "owners": [
+        "Monumental Sports & Entertainment"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2023-09-12",
+      "website": "https://www.monumentalsportsnetwork.com/",
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -736091,7 +736304,9 @@
       "source_id": "NationalGeographic.us",
       "type": "channel",
       "title": "National Geographic",
-      "alternative_names": [],
+      "alternative_names": [
+        "Nat Geo"
+      ],
       "network": null,
       "owners": [
         "National Geographic Partners LLC.",
@@ -737521,7 +737736,9 @@
       "source_id": "NationalGeographicWild.us",
       "type": "channel",
       "title": "National Geographic Wild",
-      "alternative_names": [],
+      "alternative_names": [
+        "Nat Geo Wild"
+      ],
       "network": null,
       "owners": [
         "National Geographic Partners LLC.",
@@ -741394,7 +741611,9 @@
       "source_id": "NBCSN.us",
       "type": "channel",
       "title": "NBCSN",
-      "alternative_names": [],
+      "alternative_names": [
+        "NBC Sports Network"
+      ],
       "network": null,
       "owners": [
         "NBC Sports Group"
@@ -741547,12 +741766,14 @@
       }
     },
     {
-      "id": "iptv-org:NBCSportsChicago.us",
+      "id": "iptv-org:NBCSportsCaliforniaPlus.us",
       "source": "iptv-org",
-      "source_id": "NBCSportsChicago.us",
+      "source_id": "NBCSportsCaliforniaPlus.us",
       "type": "channel",
-      "title": "NBC Sports Chicago",
-      "alternative_names": [],
+      "title": "NBC Sports California Plus",
+      "alternative_names": [
+        "NBCSCA+"
+      ],
       "network": "NBC Sports Regional Networks",
       "owners": [
         "NBCUniversal",
@@ -741562,93 +741783,14 @@
       "categories": [
         "sports"
       ],
-      "launched": "2004-10-01",
-      "website": "http://www.nbcsports.com/chicago/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/NBC_Sports_Chicago_Logo.svg/500px-NBC_Sports_Chicago_Logo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/NBC_Sports_Chicago_Logo.svg/500px-NBC_Sports_Chicago_Logo.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "tvtv.us",
-          "site_name": "NBC Sports Chicago",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBCSportsChicagoPlus.us",
-      "source": "iptv-org",
-      "source_id": "NBCSportsChicagoPlus.us",
-      "type": "channel",
-      "title": "NBC Sports Chicago Plus",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "NBCUniversal",
-        "Comcast Corporation"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
       "launched": null,
-      "website": "http://www.nbcsports.com/chicago/",
-      "logo_url": "https://i.imgur.com/AzgFCLl.png",
-      "poster_url": "https://i.imgur.com/AzgFCLl.png",
+      "website": null,
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "tvtv.us",
-          "site_name": "NBC Sports Chicago Plus",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBCSportsChicagoPlus2.us",
-      "source": "iptv-org",
-      "source_id": "NBCSportsChicagoPlus2.us",
-      "type": "channel",
-      "title": "NBC Sports Chicago Plus 2",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "NBCUniversal",
-        "Comcast Corporation"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "http://www.nbcsports.com/chicago/",
-      "logo_url": "https://i.imgur.com/6HcSnDE.png",
-      "poster_url": "https://i.imgur.com/6HcSnDE.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "tvtv.us",
-          "site_name": "NBC Sports Chicago Plus 2",
-          "language": "en",
-          "sources": []
-        }
-      ],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -741787,71 +741929,6 @@
       }
     },
     {
-      "id": "iptv-org:NBCSportsWashington.us",
-      "source": "iptv-org",
-      "source_id": "NBCSportsWashington.us",
-      "type": "channel",
-      "title": "NBC Sports Washington",
-      "alternative_names": [],
-      "network": "NBC Sports Regional Networks",
-      "owners": [
-        "NBCUniversal",
-        "Comcast Corporation"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1984-04-04",
-      "website": "http://www.nbcsports.com/washington/",
-      "logo_url": "https://i.imgur.com/j9mVaf3.png",
-      "poster_url": "https://i.imgur.com/j9mVaf3.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "tvtv.us",
-          "site_name": "NBC Sports Washington",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBCSportsWashingtonPlus.us",
-      "source": "iptv-org",
-      "source_id": "NBCSportsWashingtonPlus.us",
-      "type": "channel",
-      "title": "NBC Sports Washington Plus",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "NBCUniversal",
-        "Comcast Corporation"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "http://www.nbcsports.com/washington/",
-      "logo_url": "https://i.imgur.com/v7C3uxd.png",
-      "poster_url": "https://i.imgur.com/v7C3uxd.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:NBCTrueCRMZ.us",
       "source": "iptv-org",
       "source_id": "NBCTrueCRMZ.us",
@@ -741911,7 +741988,9 @@
       "source_id": "NBCUniverso.us",
       "type": "channel",
       "title": "NBC Universo",
-      "alternative_names": [],
+      "alternative_names": [
+        "Universo"
+      ],
       "network": null,
       "owners": [
         "NBCUniversal",
@@ -746056,7 +746135,9 @@
       "source_id": "NESNPlus.us",
       "type": "channel",
       "title": "NESN Plus",
-      "alternative_names": [],
+      "alternative_names": [
+        "New England Sports Network Plus"
+      ],
       "network": null,
       "owners": [
         "Fenway Sports Group",
@@ -747579,7 +747660,10 @@
       "source_id": "News12Bronx.us",
       "type": "channel",
       "title": "News12 Bronx",
-      "alternative_names": [],
+      "alternative_names": [
+        "News 12 The Bronx",
+        "News 12 Bronx"
+      ],
       "network": null,
       "owners": [
         "Altice USA"
@@ -747614,7 +747698,9 @@
       "source_id": "News12Brooklyn.us",
       "type": "channel",
       "title": "News12 Brooklyn",
-      "alternative_names": [],
+      "alternative_names": [
+        "News 12 Brooklyn"
+      ],
       "network": null,
       "owners": [
         "Altice USA"
@@ -747649,7 +747735,10 @@
       "source_id": "News12Conneticut.us",
       "type": "channel",
       "title": "News12 Conneticut",
-      "alternative_names": [],
+      "alternative_names": [
+        "News 12 Connecticut",
+        "News12 Connecticut"
+      ],
       "network": null,
       "owners": [
         "Altice USA"
@@ -747684,7 +747773,9 @@
       "source_id": "News12HudsonValley.us",
       "type": "channel",
       "title": "News12 Hudson Valley",
-      "alternative_names": [],
+      "alternative_names": [
+        "News 12 Hudson Valley"
+      ],
       "network": null,
       "owners": [
         "Altice USA"
@@ -747719,7 +747810,9 @@
       "source_id": "News12LongIsland.us",
       "type": "channel",
       "title": "News12 Long Island",
-      "alternative_names": [],
+      "alternative_names": [
+        "News 12 Long Island"
+      ],
       "network": null,
       "owners": [
         "Altice USA"
@@ -747754,7 +747847,9 @@
       "source_id": "News12NewJersey.us",
       "type": "channel",
       "title": "News12 New Jersey",
-      "alternative_names": [],
+      "alternative_names": [
+        "News 12 New Jersey"
+      ],
       "network": null,
       "owners": [
         "Altice USA"
@@ -747789,7 +747884,9 @@
       "source_id": "News12NewYork.us",
       "type": "channel",
       "title": "News12 New York",
-      "alternative_names": [],
+      "alternative_names": [
+        "News 12 New York"
+      ],
       "network": "Pluto TV",
       "owners": [
         "Altice USA"
@@ -747999,7 +748096,9 @@
       "source_id": "News12Westchester.us",
       "type": "channel",
       "title": "News12 Westchester",
-      "alternative_names": [],
+      "alternative_names": [
+        "News 12 Westchester"
+      ],
       "network": null,
       "owners": [
         "Altice USA"
@@ -751961,7 +752060,9 @@
       "source_id": "NextLevelSportsEntertainment.us",
       "type": "channel",
       "title": "Next Level Sports Entertainment",
-      "alternative_names": [],
+      "alternative_names": [
+        "Next Level Sports"
+      ],
       "network": null,
       "owners": [
         "Lax United Marketing LLC"
@@ -796994,7 +797095,8 @@
       "type": "channel",
       "title": "OWN",
       "alternative_names": [
-        "Oprah Winfrey Network East"
+        "Oprah Winfrey Network East",
+        "Oprah Winfrey Network"
       ],
       "network": null,
       "owners": [
@@ -800989,6 +801091,36 @@
       "website": "https://www.paramountplus.com/se/",
       "logo_url": "https://i.imgur.com/x5YnCNA.png",
       "poster_url": "https://i.imgur.com/x5YnCNA.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ParamountPluswithShowtime.us",
+      "source": "iptv-org",
+      "source_id": "ParamountPluswithShowtime.us",
+      "type": "channel",
+      "title": "Paramount+ with Showtime",
+      "alternative_names": [],
+      "network": "Paramount+ with SHOWTIME",
+      "owners": [
+        "Showtime Networks Inc.",
+        "Paramount Skydance Corporation"
+      ],
+      "country": "US",
+      "categories": [
+        "movies",
+        "series"
+      ],
+      "launched": "2024-01-08",
+      "website": "https://www.sho.com/",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -917661,7 +917793,9 @@
       "source_id": "SBNTV.us",
       "type": "channel",
       "title": "SBN TV",
-      "alternative_names": [],
+      "alternative_names": [
+        "SonLife Broadcasting Network"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
@@ -931359,6 +931493,36 @@
       }
     },
     {
+      "id": "iptv-org:ShortsTV.us",
+      "source": "iptv-org",
+      "source_id": "ShortsTV.us",
+      "type": "channel",
+      "title": "ShortsTV",
+      "alternative_names": [
+        "Shorts TV"
+      ],
+      "network": null,
+      "owners": [
+        "Shorts International"
+      ],
+      "country": "US",
+      "categories": [
+        "movies"
+      ],
+      "launched": null,
+      "website": "https://shorts.tv/",
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Shots.uk",
       "source": "iptv-org",
       "source_id": "Shots.uk",
@@ -931763,69 +931927,14 @@
       }
     },
     {
-      "id": "iptv-org:Showtime.us",
-      "source": "iptv-org",
-      "source_id": "Showtime.us",
-      "type": "channel",
-      "title": "Showtime",
-      "alternative_names": [],
-      "network": "Paramount+ with SHOWTIME",
-      "owners": [
-        "Showtime Networks Inc.",
-        "Paramount Skydance Corporation"
-      ],
-      "country": "US",
-      "categories": [],
-      "launched": null,
-      "website": "https://www.sho.com/",
-      "logo_url": "https://i.imgur.com/Or0LKsu.png",
-      "poster_url": "https://i.imgur.com/Or0LKsu.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "tvguide.com",
-          "site_name": "Paramount+ with Showtime",
-          "language": "en",
-          "sources": [
-            {
-              "host": "epg.kanya.io/us/",
-              "url": "https://epg.kanya.io/us/guide.xml",
-              "format": "XML"
-            },
-            {
-              "host": "epg.kanya.io/us/",
-              "url": "https://epg.kanya.io/us/guide.xml.gz",
-              "format": "GZIP"
-            }
-          ]
-        },
-        {
-          "site": "tvtv.us",
-          "site_name": "Showtime East",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvtv.us",
-          "site_name": "Showtime West",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:Showtime2.us",
       "source": "iptv-org",
       "source_id": "Showtime2.us",
       "type": "channel",
       "title": "Showtime 2",
-      "alternative_names": [],
+      "alternative_names": [
+        "SHO 2"
+      ],
       "network": "Paramount+ with SHOWTIME",
       "owners": [
         "Showtime Networks Inc.",
@@ -932536,7 +932645,10 @@
       "source_id": "ShoxBet.us",
       "type": "channel",
       "title": "Sho x Bet",
-      "alternative_names": [],
+      "alternative_names": [
+        "SHO×BET",
+        "Showtime x BET"
+      ],
       "network": "Paramount+ with SHOWTIME",
       "owners": [
         "Showtime Networks Inc.",
@@ -959869,7 +959981,7 @@
       "owners": [],
       "country": "AR",
       "categories": [
-        "movies"
+        "entertainment"
       ],
       "launched": null,
       "website": "https://la.sonychannel.com/",
@@ -959895,7 +960007,7 @@
       "owners": [],
       "country": "BR",
       "categories": [
-        "movies"
+        "entertainment"
       ],
       "launched": null,
       "website": "https://br.sonychannel.com/",
@@ -959934,7 +960046,7 @@
       "owners": [],
       "country": "MX",
       "categories": [
-        "movies"
+        "entertainment"
       ],
       "launched": null,
       "website": "https://la.sonychannel.com/",
@@ -960017,7 +960129,7 @@
       "owners": [],
       "country": "US",
       "categories": [
-        "movies"
+        "entertainment"
       ],
       "launched": null,
       "website": "https://la.sonychannel.com/",
@@ -964587,6 +964699,37 @@
       }
     },
     {
+      "id": "iptv-org:SpaceCityHomeNetwork.us",
+      "source": "iptv-org",
+      "source_id": "SpaceCityHomeNetwork.us",
+      "type": "channel",
+      "title": "Space City Home Network",
+      "alternative_names": [
+        "SCHN"
+      ],
+      "network": null,
+      "owners": [
+        "Houston Astros",
+        "Houston Rockets"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2023-10-02",
+      "website": "https://www.spacecityhomenetwork.com/",
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:SpaceCoastGovernmentTelevision.us",
       "source": "iptv-org",
       "source_id": "SpaceCoastGovernmentTelevision.us",
@@ -965534,7 +965677,9 @@
       "source_id": "SpectrumSportsNetLA.us",
       "type": "channel",
       "title": "Spectrum SportsNet LA",
-      "alternative_names": [],
+      "alternative_names": [
+        "SportsNet LA"
+      ],
       "network": null,
       "owners": [
         "Guggenheim Partners",
@@ -970718,6 +970863,37 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:SportsNetPittsburgh.us",
+      "source": "iptv-org",
+      "source_id": "SportsNetPittsburgh.us",
+      "type": "channel",
+      "title": "SportsNet Pittsburgh",
+      "alternative_names": [
+        "SNP"
+      ],
+      "network": null,
+      "owners": [
+        "Fenway Sports Group",
+        "Pittsburgh Pirates"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2023-10-02",
+      "website": "https://getsnp.com/",
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -1040375,7 +1040551,9 @@
       "source_id": "TheGrioTV.us",
       "type": "channel",
       "title": "TheGrio TV",
-      "alternative_names": [],
+      "alternative_names": [
+        "TheGrio"
+      ],
       "network": null,
       "owners": [
         "Allen Media Group"
@@ -1043891,7 +1044069,9 @@
       "source_id": "TheYoungTurks.us",
       "type": "channel",
       "title": "The Young Turks",
-      "alternative_names": [],
+      "alternative_names": [
+        "TYT"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
@@ -1048713,7 +1048893,9 @@
       "source_id": "TLC.us",
       "type": "channel",
       "title": "TLC",
-      "alternative_names": [],
+      "alternative_names": [
+        "The Learning Channel"
+      ],
       "network": null,
       "owners": [
         "Skydance Corporation"
@@ -1050375,6 +1050557,36 @@
       }
     },
     {
+      "id": "iptv-org:TNAWrestlingChannel.us",
+      "source": "iptv-org",
+      "source_id": "TNAWrestlingChannel.us",
+      "type": "channel",
+      "title": "TNA Wrestling Channel",
+      "alternative_names": [
+        "TNA Wrestling"
+      ],
+      "network": null,
+      "owners": [
+        "Anthem Sports & Entertainment"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2024-01-13",
+      "website": "https://tnawrestling.com/",
+      "logo_url": "https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png",
+      "poster_url": "https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:TNC10.bz",
       "source": "iptv-org",
       "source_id": "TNC10.bz",
@@ -1051230,7 +1051442,7 @@
       ],
       "country": "US",
       "categories": [
-        "general"
+        "entertainment"
       ],
       "launched": null,
       "website": "http://www.tntla.com/",
@@ -1062293,6 +1062505,32 @@
       "website": "https://www.tricolor.tv/channels/infokanal/",
       "logo_url": "https://i.imgur.com/9oIabmO.png",
       "poster_url": "https://i.imgur.com/9oIabmO.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:TrillerTV247.us",
+      "source": "iptv-org",
+      "source_id": "TrillerTV247.us",
+      "type": "channel",
+      "title": "TrillerTV 24/7",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2023-12-13",
+      "website": "https://www.trillertv.com/",
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1131030,7 +1131268,9 @@
       "network": null,
       "owners": [],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": null,
       "website": "http://www.univision.com/",
       "logo_url": "https://i.imgur.com/NpBJT6P.png",
@@ -1131110,7 +1131350,9 @@
         "TLN Media Group"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2007-10-23",
       "website": "http://univision.ca/",
       "logo_url": "https://i.imgur.com/M23eyfv.png",
@@ -1131134,7 +1131376,9 @@
       "network": null,
       "owners": [],
       "country": "MX",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2020-03-30",
       "website": "http://afiliados.televisa-networks.com/programacion/univision-latam/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
@@ -1132346,6 +1132590,37 @@
       "website": "https://urbantv.com.br/",
       "logo_url": "https://i.imgur.com/hOSHO1T.png",
       "poster_url": "https://i.imgur.com/hOSHO1T.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:UrbanEdgeNetwork.us",
+      "source": "iptv-org",
+      "source_id": "UrbanEdgeNetwork.us",
+      "type": "channel",
+      "title": "Urban Edge Network",
+      "alternative_names": [
+        "UEN"
+      ],
+      "network": null,
+      "owners": [
+        "Urban Edge Network"
+      ],
+      "country": "US",
+      "categories": [
+        "sports",
+        "culture"
+      ],
+      "launched": null,
+      "website": "https://www.urbanedgenetwork.net/",
+      "logo_url": "https://www.urbanedgenetwork.net/apple-touch-icon.png",
+      "poster_url": "https://www.urbanedgenetwork.net/apple-touch-icon.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1145329,7 +1145604,9 @@
         "The Walt Disney Company"
       ],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "documentary"
+      ],
       "launched": "2019-12-02",
       "website": "https://www.vicetv.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png",
@@ -1152019,6 +1152296,35 @@
       "website": "https://www.vm1.at/",
       "logo_url": "https://i.imgur.com/z8x7YYz.png",
       "poster_url": "https://i.imgur.com/z8x7YYz.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:Vme.us",
+      "source": "iptv-org",
+      "source_id": "Vme.us",
+      "type": "channel",
+      "title": "Vme",
+      "alternative_names": [
+        "V-me",
+        "Vme TV"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "US",
+      "categories": [
+        "general"
+      ],
+      "launched": "2007-03-05",
+      "website": "https://www.vmetv.com/",
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1160129,6 +1160435,34 @@
       }
     },
     {
+      "id": "iptv-org:WAPAAmerica.us",
+      "source": "iptv-org",
+      "source_id": "WAPAAmerica.us",
+      "type": "channel",
+      "title": "WAPA America",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Hemisphere Media Group"
+      ],
+      "country": "US",
+      "categories": [
+        "general"
+      ],
+      "launched": "2004-04-01",
+      "website": "https://wapaamerica.com/",
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:WAPATV41.pr",
       "source": "iptv-org",
       "source_id": "WAPATV41.pr",
@@ -1162855,7 +1163189,8 @@
       "title": "WBTV 64.1",
       "alternative_names": [
         "WAXN-64",
-        "WAXN"
+        "WAXN",
+        "WAXN 64.1"
       ],
       "network": "Independent",
       "owners": [
@@ -1163166,7 +1163501,8 @@
       "title": "WCCB 18.1",
       "alternative_names": [
         "WCCB Charlotte",
-        "WCCB-DT"
+        "WCCB-DT",
+        "WCCB"
       ],
       "network": "Independent",
       "owners": [
@@ -1163283,7 +1163619,8 @@
       "type": "channel",
       "title": "WCIU-TV 26.1",
       "alternative_names": [
-        "The U"
+        "The U",
+        "WCIU"
       ],
       "network": "Independent",
       "owners": [
@@ -1167396,7 +1167733,8 @@
       "title": "WFTS-TV 32.1",
       "alternative_names": [
         "TV32 WMOR",
-        "WMOR-TV"
+        "WMOR-TV",
+        "WMOR 32.1"
       ],
       "network": "Independent",
       "owners": [
@@ -1168787,7 +1169125,8 @@
       "title": "WHTM-TV 49.1",
       "alternative_names": [
         "Lighthouse TV",
-        "WLYH-HD"
+        "WLYH-HD",
+        "WLYH 49.1"
       ],
       "network": "Religious",
       "owners": [
@@ -1169448,11 +1169787,18 @@
       "source_id": "WillowXtra.us",
       "type": "channel",
       "title": "Willow Xtra",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
+      "alternative_names": [
+        "Willow 2"
+      ],
+      "network": "Willow",
+      "owners": [
+        "Times Internet (UK) Ltd.",
+        "Bennett Coleman and Company Limited (BCCL)"
+      ],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "sports"
+      ],
       "launched": null,
       "website": "http://www.willow.tv/",
       "logo_url": "https://i.imgur.com/1aRWrM9.png",
@@ -1170402,7 +1170748,9 @@
       "source_id": "Wired2FishTV.us",
       "type": "channel",
       "title": "Wired2FishTV",
-      "alternative_names": [],
+      "alternative_names": [
+        "Wired2Fish"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
@@ -1171510,7 +1171858,8 @@
       "title": "WLNY-TV 55.1",
       "alternative_names": [
         "WLNY-TV 10/55",
-        "WLNY-DT"
+        "WLNY-DT",
+        "WLNY"
       ],
       "network": "Independent",
       "owners": [
@@ -1171584,7 +1171933,9 @@
       "title": "WLVI 7.1",
       "alternative_names": [
         "7 News Boston",
-        "WHDH"
+        "WHDH",
+        "CW 56",
+        "WLVI 56.1"
       ],
       "network": "Independent",
       "owners": [
@@ -1175030,7 +1175381,8 @@
       "title": "WPMI-TV 44.1",
       "alternative_names": [
         "UTV44",
-        "WJTC"
+        "WJTC",
+        "UTV 44"
       ],
       "network": "Independent",
       "owners": [
@@ -1175110,6 +1175462,39 @@
       "website": null,
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/PBS_logo_2019.svg",
       "poster_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/PBS_logo_2019.svg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:WPSG571.us",
+      "source": "iptv-org",
+      "source_id": "WPSG571.us",
+      "type": "channel",
+      "title": "WPSG 57.1",
+      "alternative_names": [
+        "Philly 57",
+        "WPSG-TV",
+        "WPSG"
+      ],
+      "network": "Independent",
+      "owners": [
+        "CBS News and Stations"
+      ],
+      "country": "US",
+      "categories": [
+        "entertainment",
+        "general"
+      ],
+      "launched": "1981-06-14",
+      "website": null,
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1175937,7 +1176322,8 @@
       "title": "WSBK-TV 38.1",
       "alternative_names": [
         "TV38",
-        "WSBK-TV"
+        "WSBK-TV",
+        "WSBK"
       ],
       "network": "Independent",
       "owners": [
@@ -1176011,7 +1176397,8 @@
       "title": "WSFL-TV 39.1",
       "alternative_names": [
         "SFL",
-        "WSFL-DT"
+        "WSFL-DT",
+        "WSFL"
       ],
       "network": "Independent",
       "owners": [
@@ -1183904,6 +1184291,37 @@
       }
     },
     {
+      "id": "iptv-org:YahooSportsNetwork.us",
+      "source": "iptv-org",
+      "source_id": "YahooSportsNetwork.us",
+      "type": "channel",
+      "title": "Yahoo Sports Network",
+      "alternative_names": [
+        "Yahoo! Sports Network"
+      ],
+      "network": null,
+      "owners": [
+        "Yahoo Inc.",
+        "C15 Studio"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2025-08-01",
+      "website": null,
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:YahwehPropheticTV.us",
       "source": "iptv-org",
       "source_id": "YahwehPropheticTV.us",
@@ -1185923,7 +1186341,9 @@
       "source_id": "YesNetwork.us",
       "type": "channel",
       "title": "Yes Network",
-      "alternative_names": [],
+      "alternative_names": [
+        "Yankees Entertainment & Sports Network"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
@@ -1199259,6 +1199679,36 @@
       "website": "https://zonasurtv.cl/",
       "logo_url": "https://i.imgur.com/b1OtwDg.png",
       "poster_url": "https://i.imgur.com/b1OtwDg.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ZonaTUDN.us",
+      "source": "iptv-org",
+      "source_id": "ZonaTUDN.us",
+      "type": "channel",
+      "title": "Zona TUDN",
+      "alternative_names": [
+        "TUDN Zona"
+      ],
+      "network": null,
+      "owners": [
+        "TelevisaUnivision"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
