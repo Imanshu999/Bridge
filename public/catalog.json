@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T22:18:35.974892+00:00",
+  "generated_at": "2026-12-19T05:33:28.747000+00:00",
   "source_count": 5,
-  "item_count": 36255,
+  "item_count": 36269,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31155
+    "channel": 31169
   },
   "sources": [
     {
@@ -23,12 +23,12 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30335
+      "count": 30348
     },
     {
       "name": "india_m3u",
       "status": "ok",
-      "count": 820
+      "count": 821
     },
     {
       "name": "tmdb_movies_tv_reviews",
@@ -85722,8 +85722,8 @@
         "Fantasy"
       ],
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211496-zBucCHCPFFgy.png",
-      "backdrop_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211496-UkDSO0ZXnGHu.jpg",
-      "banner_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211496-UkDSO0ZXnGHu.jpg",
+      "backdrop_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211496-iDWVxT4ZKsc2.jpg",
+      "banner_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211496-iDWVxT4ZKsc2.jpg",
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/211496",
       "format": "TV",
@@ -217838,7 +217838,9 @@
       "title": "9TV",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "AZEF Partners"
+      ],
       "country": "ML",
       "categories": [
         "general"
@@ -229489,34 +229491,6 @@
       }
     },
     {
-      "id": "iptv-org:AESTV.ml",
-      "source": "iptv-org",
-      "source_id": "AESTV.ml",
-      "type": "channel",
-      "title": "AES TV",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Alliance des États du Sahel"
-      ],
-      "country": "ML",
-      "categories": [
-        "news"
-      ],
-      "launched": "2025-12-22",
-      "website": "https://aes.ml/",
-      "logo_url": "https://i.imgur.com/bLxJMdT.png",
-      "poster_url": "https://i.imgur.com/bLxJMdT.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:AfaqTV.iq",
       "source": "iptv-org",
       "source_id": "AfaqTV.iq",
@@ -231662,6 +231636,38 @@
       "website": "https://myafroculture.com/",
       "logo_url": "https://i.imgur.com/bjaZ3kO.png",
       "poster_url": "https://i.imgur.com/bjaZ3kO.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:AfroglobalTelevision.ca",
+      "source": "iptv-org",
+      "source_id": "AfroglobalTelevision.ca",
+      "type": "channel",
+      "title": "Afroglobal Television",
+      "alternative_names": [
+        "Afroglobal Network Television",
+        "AFRO-TV"
+      ],
+      "network": null,
+      "owners": [
+        "Silvertrust Communications Inc."
+      ],
+      "country": "CA",
+      "categories": [
+        "general",
+        "culture"
+      ],
+      "launched": "2016-03-10",
+      "website": "https://www.afroglobaltelevision.com/",
+      "logo_url": "https://www.afroglobaltelevision.com/wp-content/uploads/2016/01/Afroglobal-Television-logo-300x106.png",
+      "poster_url": "https://www.afroglobaltelevision.com/wp-content/uploads/2016/01/Afroglobal-Television-logo-300x106.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -237503,6 +237509,36 @@
       }
     },
     {
+      "id": "iptv-org:AlBarakaTV.dz",
+      "source": "iptv-org",
+      "source_id": "AlBarakaTV.dz",
+      "type": "channel",
+      "title": "Al Baraka TV",
+      "alternative_names": [
+        "قناة البركة"
+      ],
+      "network": null,
+      "owners": [
+        "El Baraka"
+      ],
+      "country": "DZ",
+      "categories": [
+        "news"
+      ],
+      "launched": "2026-11-26",
+      "website": "https://www.albaraka-gaza.org/",
+      "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTJ_fSl8CSkHRarButzJoruWwhC5x4gv6CK1TTckGxt9i6NbmYjRiEEo0&s=10",
+      "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTJ_fSl8CSkHRarButzJoruWwhC5x4gv6CK1TTckGxt9i6NbmYjRiEEo0&s=10",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:AlBarlemania.mr",
       "source": "iptv-org",
       "source_id": "AlBarlemania.mr",
@@ -241688,6 +241724,36 @@
       "website": "https://www.aljazeeramubasher.net/",
       "logo_url": "https://i.imgur.com/DfJI4t5.png",
       "poster_url": "https://i.imgur.com/DfJI4t5.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:AlJoumhouriyaTV.ye",
+      "source": "iptv-org",
+      "source_id": "AlJoumhouriyaTV.ye",
+      "type": "channel",
+      "title": "Al Joumhouriya TV",
+      "alternative_names": [
+        "قناة الجمهورية"
+      ],
+      "network": null,
+      "owners": [
+        "Armed Forces"
+      ],
+      "country": "YE",
+      "categories": [
+        "news"
+      ],
+      "launched": "2023-09-26",
+      "website": "https://www.aljoumhouriya.tv/",
+      "logo_url": "https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/436517862_122136715814106568_7409373736491083326_n.jpg?stp=dst-webp_fr_q70&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=xCc7aWoZEzgQ7kNvwHWsSCA&_nc_oc=Adq5hMJCM91JS4MH2OaB6N-Prp7WLTe1AyCcHEMvf4TyMV0NhEGNSOxjLPCeZK9TrxA&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=8QcxWKHOesWgOXu2_jFzpA&_nc_ss=7b389&oh=00_AQWrEKthvl7WNDlUl1CgWQljtnjVkP0WmxmbCloY4LZ9dw&oe=6B2B542F",
+      "poster_url": "https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/436517862_122136715814106568_7409373736491083326_n.jpg?stp=dst-webp_fr_q70&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=xCc7aWoZEzgQ7kNvwHWsSCA&_nc_oc=Adq5hMJCM91JS4MH2OaB6N-Prp7WLTe1AyCcHEMvf4TyMV0NhEGNSOxjLPCeZK9TrxA&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=8QcxWKHOesWgOXu2_jFzpA&_nc_ss=7b389&oh=00_AQWrEKthvl7WNDlUl1CgWQljtnjVkP0WmxmbCloY4LZ9dw&oe=6B2B542F",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -248125,6 +248191,49 @@
       "banner_url": null,
       "language_codes": [],
       "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:Althania.sy",
+      "source": "iptv-org",
+      "source_id": "Althania.sy",
+      "type": "channel",
+      "title": "Althania",
+      "alternative_names": [
+        "الثانية"
+      ],
+      "network": null,
+      "owners": [
+        "Fadaat Media"
+      ],
+      "country": "SY",
+      "categories": [
+        "general"
+      ],
+      "launched": "2025-02-25",
+      "website": "https://www.althania.tv/",
+      "logo_url": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
+      "poster_url": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [
+        {
+          "site": "elcinema.com",
+          "site_name": "الثانية",
+          "language": "ar",
+          "sources": []
+        },
+        {
+          "site": "elcinema.com",
+          "site_name": "Althania",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -263107,7 +263216,9 @@
         "Aboriginal Peoples Television Network Inc."
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "1992-01-21",
       "website": "https://www.aptntv.ca/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/500px-APTN_Colour-300x300.svg.png",
@@ -263133,7 +263244,9 @@
         "Aboriginal Peoples Television Network Inc."
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2024-09-01",
       "website": "https://www.aptntv.ca/",
       "logo_url": "https://www.aptntv.ca/wp-content/themes/aptntv-main/images/APTN%20Languages%20logo-VERT%20WHT.png",
@@ -274046,7 +274159,10 @@
       "title": "Assemblee nationale du Quebec",
       "alternative_names": [
         "Le Canal de l'Assemblée",
-        "Assemblée nationale"
+        "Assemblée nationale",
+        "Assemblée nationale du Québec",
+        "Canal de l'Assemblée",
+        "Canal de l'Assemblee"
       ],
       "network": null,
       "owners": [],
@@ -274056,8 +274172,8 @@
       ],
       "launched": null,
       "website": "https://www.assnat.qc.ca/fr/abc-assemblee/assemblee-nationale/index.html",
-      "logo_url": "https://i.imgur.com/KFhhkEB.png",
-      "poster_url": "https://i.imgur.com/KFhhkEB.png",
+      "logo_url": "https://i.imgur.com/jAtq0U8.png",
+      "poster_url": "https://i.imgur.com/jAtq0U8.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -277324,6 +277440,36 @@
       }
     },
     {
+      "id": "iptv-org:ATNABPNews.ca",
+      "source": "iptv-org",
+      "source_id": "ATNABPNews.ca",
+      "type": "channel",
+      "title": "ATN ABP News",
+      "alternative_names": [
+        "ABP News Canada"
+      ],
+      "network": null,
+      "owners": [
+        "Asian Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "news"
+      ],
+      "launched": null,
+      "website": "https://www.asiantelevision.com/channel/abp-news",
+      "logo_url": "https://www.asiantelevision.com/uploads/channel_logo/1608232874_abp_news_web.png",
+      "poster_url": "https://www.asiantelevision.com/uploads/channel_logo/1608232874_abp_news_web.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:ATNABPSanjha.ca",
       "source": "iptv-org",
       "source_id": "ATNABPSanjha.ca",
@@ -277350,6 +277496,34 @@
       }
     },
     {
+      "id": "iptv-org:ATNAlphaPunjabi.ca",
+      "source": "iptv-org",
+      "source_id": "ATNAlphaPunjabi.ca",
+      "type": "channel",
+      "title": "ATN Alpha Punjabi",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Asian Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "general"
+      ],
+      "launched": "2025-04-22",
+      "website": "https://www.asiantelevision.com/channel/atn-alpha-punjabi",
+      "logo_url": "https://www.asiantelevision.com/uploads/channel_logo/1744674117_atn-alpha-punjabi-web.png",
+      "poster_url": "https://www.asiantelevision.com/uploads/channel_logo/1744674117_atn-alpha-punjabi-web.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:ATNARYDigital.ca",
       "source": "iptv-org",
       "source_id": "ATNARYDigital.ca",
@@ -277361,7 +277535,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-ary-digital",
       "logo_url": "https://i.imgur.com/wvwDcXF.png",
@@ -277450,7 +277626,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "cooking"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-ary-zauq",
       "logo_url": "https://i.imgur.com/5awTqUx.png",
@@ -277539,7 +277717,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-b4u-plus",
       "logo_url": "https://i.imgur.com/K0PIITv.png",
@@ -277572,6 +277752,36 @@
       "website": "http://atnbangla.tv/",
       "logo_url": "https://i.imgur.com/K1HmMRz.png",
       "poster_url": "https://i.imgur.com/K1HmMRz.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ATNBangla.ca",
+      "source": "iptv-org",
+      "source_id": "ATNBangla.ca",
+      "type": "channel",
+      "title": "ATN Bangla",
+      "alternative_names": [
+        "ATN Bangla Canada"
+      ],
+      "network": null,
+      "owners": [
+        "Asian Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "general"
+      ],
+      "launched": "2005-10-19",
+      "website": "https://www.asiantelevision.com/channel/atn-bangla",
+      "logo_url": "https://www.asiantelevision.com/uploads/channel_logo/1507821913_atn-bangla-web.png",
+      "poster_url": "https://www.asiantelevision.com/uploads/channel_logo/1507821913_atn-bangla-web.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -277633,32 +277843,6 @@
       "website": "http://asiantelevision.com/channel/atn-brit-asia",
       "logo_url": "https://i.imgur.com/qyWgPW4.png",
       "poster_url": "https://i.imgur.com/qyWgPW4.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:ATNChannel.ca",
-      "source": "iptv-org",
-      "source_id": "ATNChannel.ca",
-      "type": "channel",
-      "title": "ATN Channel",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Asian Television Network"
-      ],
-      "country": "CA",
-      "categories": [],
-      "launched": "1998-05-01",
-      "website": "http://asiantelevision.net/channel/atn-hd",
-      "logo_url": "https://i.imgur.com/9MXeTF0.png",
-      "poster_url": "https://i.imgur.com/9MXeTF0.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -277821,7 +278005,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "news"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-dd-india",
       "logo_url": "https://i.imgur.com/wCgcsn8.png",
@@ -277869,7 +278055,9 @@
       "source_id": "ATNDDSports.ca",
       "type": "channel",
       "title": "ATN DD Sports",
-      "alternative_names": [],
+      "alternative_names": [
+        "ATN Sports"
+      ],
       "network": null,
       "owners": [
         "Asian Television Network"
@@ -277957,7 +278145,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2005-10-19",
       "website": "http://asiantelevision.com/channel/atn-gujarati",
       "logo_url": "https://i.imgur.com/IcdUpgn.png",
@@ -278091,7 +278281,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-jaya-tv",
       "logo_url": "https://i.imgur.com/hWstBSx.png",
@@ -278117,7 +278309,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "lifestyle"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-life",
       "logo_url": "https://i.imgur.com/NFuSpbn.png",
@@ -278143,7 +278337,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-max-2",
       "logo_url": "https://i.imgur.com/tGgrc95.png",
@@ -278187,6 +278383,37 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ATNMTVIndia.ca",
+      "source": "iptv-org",
+      "source_id": "ATNMTVIndia.ca",
+      "type": "channel",
+      "title": "ATN MTV India",
+      "alternative_names": [
+        "ATN Music Channel"
+      ],
+      "network": null,
+      "owners": [
+        "Asian Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "music",
+        "entertainment"
+      ],
+      "launched": null,
+      "website": "https://www.asiantelevision.com/channel/mtv-india",
+      "logo_url": "https://www.asiantelevision.com/uploads/channel_logo/1796323782_mtv-india-web.png",
+      "poster_url": "https://www.asiantelevision.com/uploads/channel_logo/1796323782_mtv-india-web.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -278383,7 +278610,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment"
+      ],
       "launched": "2009-09-29",
       "website": "http://asiantelevision.com/channel/atn-pm-one",
       "logo_url": "https://i.imgur.com/7M3GiUn.png",
@@ -278409,7 +278638,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2001-01-01",
       "website": "http://asiantelevision.com/channel/atn-punjabi",
       "logo_url": "https://i.imgur.com/9w9Srqq.png",
@@ -278588,7 +278819,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-set-max",
       "logo_url": "https://i.imgur.com/Bvpz3pt.png",
@@ -278640,7 +278873,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment"
+      ],
       "launched": null,
       "website": "http://www.asiantelevision.com/channel/atn-sony",
       "logo_url": "https://i.imgur.com/F5KxCFl.png",
@@ -278666,11 +278901,73 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-sony-aath",
       "logo_url": "https://i.imgur.com/jMCYnrb.png",
       "poster_url": "https://i.imgur.com/jMCYnrb.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ATNStarPlus.ca",
+      "source": "iptv-org",
+      "source_id": "ATNStarPlus.ca",
+      "type": "channel",
+      "title": "ATN Star Plus",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Asian Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "general"
+      ],
+      "launched": "2023-09-29",
+      "website": "https://www.asiantelevision.com/channel/atn-star-plus",
+      "logo_url": "https://www.asiantelevision.com/uploads/channel_logo/1796319699_atn-star-plus-web.png",
+      "poster_url": "https://www.asiantelevision.com/uploads/channel_logo/1796319699_atn-star-plus-web.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ATNSVBC.ca",
+      "source": "iptv-org",
+      "source_id": "ATNSVBC.ca",
+      "type": "channel",
+      "title": "ATN SVBC",
+      "alternative_names": [
+        "SVBC Canada",
+        "ATN Asianet",
+        "ATN Malayalam"
+      ],
+      "network": null,
+      "owners": [
+        "Asian Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "religious"
+      ],
+      "launched": "2010-09-13",
+      "website": "https://www.asiantelevision.com/channel/svbc",
+      "logo_url": "https://www.asiantelevision.com/uploads/channel_logo/1507822812_ttd-svbc-bhakti-channel-web.png",
+      "poster_url": "https://www.asiantelevision.com/uploads/channel_logo/1507822812_ttd-svbc-bhakti-channel-web.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -278692,7 +278989,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-tamil-plus",
       "logo_url": "https://i.imgur.com/gqTWfYX.png",
@@ -278748,11 +279047,44 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "news"
+      ],
       "launched": "2011-02-17",
       "website": "http://asiantelevision.com/channel/atn-times-now",
       "logo_url": "https://i.imgur.com/Kw945KM.png",
       "poster_url": "https://i.imgur.com/Kw945KM.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ATNTV.ca",
+      "source": "iptv-org",
+      "source_id": "ATNTV.ca",
+      "type": "channel",
+      "title": "ATN &TV",
+      "alternative_names": [
+        "ATN & TV",
+        "ATN AND TV"
+      ],
+      "network": null,
+      "owners": [
+        "Asian Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "general"
+      ],
+      "launched": "2025-04-22",
+      "website": "https://www.asiantelevision.com/channel/atn-and-tv",
+      "logo_url": "https://www.asiantelevision.com/uploads/channel_logo/1749239330_atn-and-tv-web.png",
+      "poster_url": "https://www.asiantelevision.com/uploads/channel_logo/1749239330_atn-and-tv-web.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -278774,7 +279106,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2004-05-08",
       "website": "http://asiantelevision.com/channel/atn-urdu",
       "logo_url": "https://i.imgur.com/2nQMbv6.png",
@@ -278817,6 +279151,66 @@
       }
     },
     {
+      "id": "iptv-org:ATNVijayTV.ca",
+      "source": "iptv-org",
+      "source_id": "ATNVijayTV.ca",
+      "type": "channel",
+      "title": "ATN Vijay TV",
+      "alternative_names": [
+        "ATN Star Vijay"
+      ],
+      "network": null,
+      "owners": [
+        "Asian Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "general"
+      ],
+      "launched": "2023-09-29",
+      "website": "https://www.asiantelevision.com/channel/atn-vijay-tv",
+      "logo_url": "https://www.asiantelevision.com/uploads/channel_logo/1796322836_atn-vijay-tv.png",
+      "poster_url": "https://www.asiantelevision.com/uploads/channel_logo/1796322836_atn-vijay-tv.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ATNZeePunjabi.ca",
+      "source": "iptv-org",
+      "source_id": "ATNZeePunjabi.ca",
+      "type": "channel",
+      "title": "ATN Zee Punjabi",
+      "alternative_names": [
+        "Zee Punjabi Canada"
+      ],
+      "network": null,
+      "owners": [
+        "Asian Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "general"
+      ],
+      "launched": "2025-04-22",
+      "website": "https://www.asiantelevision.com/channel/atn-zee-punjabi",
+      "logo_url": "https://www.asiantelevision.com/uploads/channel_logo/1749242695_atn-zee-punjabi-web.png",
+      "poster_url": "https://www.asiantelevision.com/uploads/channel_logo/1749242695_atn-zee-punjabi-web.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:ATNZoom.ca",
       "source": "iptv-org",
       "source_id": "ATNZoom.ca",
@@ -278828,7 +279222,9 @@
         "Asian Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment"
+      ],
       "launched": null,
       "website": "http://asiantelevision.com/channel/atn-zoom",
       "logo_url": "https://i.imgur.com/rmE8DmN.png",
@@ -284692,8 +285088,8 @@
       ],
       "launched": null,
       "website": null,
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/AXN_Crime_-_Logo.png/960px-AXN_Crime_-_Logo.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/AXN_Crime_-_Logo.png/960px-AXN_Crime_-_Logo.png",
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/8/8c/AXN_Crime_%282026%29.svg/revision/latest?cb=20261217110017",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/8/8c/AXN_Crime_%282026%29.svg/revision/latest?cb=20261217110017",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -291482,7 +291878,9 @@
       "title": "Bantamba TV",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Mansour Ba"
+      ],
       "country": "SN",
       "categories": [
         "news"
@@ -302113,7 +302511,9 @@
       "title": "beIN Sports 9",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "beIN Media Group"
+      ],
       "country": "QA",
       "categories": [],
       "launched": null,
@@ -314976,6 +315376,34 @@
       }
     },
     {
+      "id": "iptv-org:BlippiFriends.uk",
+      "source": "iptv-org",
+      "source_id": "BlippiFriends.uk",
+      "type": "channel",
+      "title": "Blippi & Friends",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Moonbug Entertainment"
+      ],
+      "country": "UK",
+      "categories": [
+        "kids"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://i.imgur.com/ovzTfEm.png",
+      "poster_url": "https://i.imgur.com/ovzTfEm.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Blitstv.br",
       "source": "iptv-org",
       "source_id": "Blitstv.br",
@@ -327027,6 +327455,36 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:BTV.mz",
+      "source": "iptv-org",
+      "source_id": "BTV.mz",
+      "type": "channel",
+      "title": "BTV",
+      "alternative_names": [
+        "Bawito TV"
+      ],
+      "network": null,
+      "owners": [
+        "Salvador Pedro Maiaze"
+      ],
+      "country": "MZ",
+      "categories": [
+        "general"
+      ],
+      "launched": "2026-04-07",
+      "website": "https://bawitotv.co.mz/",
+      "logo_url": "https://i.imgur.com/Kpwnl6d.png",
+      "poster_url": "https://i.imgur.com/Kpwnl6d.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -348482,7 +348940,8 @@
       "type": "channel",
       "title": "Canal 9 La Union",
       "alternative_names": [
-        "Canal 9 La Unión"
+        "Canal 9 La Unión",
+        "Canal 9 Multicanal"
       ],
       "network": null,
       "owners": [],
@@ -350493,7 +350952,9 @@
         "Bell Media"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "documentary"
+      ],
       "launched": "1995-01-01",
       "website": "https://www.canald.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/5/55/CanalD.svg/960px-CanalD.svg.png",
@@ -368422,7 +368883,9 @@
         "Canadian Broadcasting Corporation"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "1952-09-06",
       "website": "https://www.cbc.ca/television",
       "logo_url": "https://i.imgur.com/xflShTG.png",
@@ -395827,7 +396290,9 @@
         "Rogers Sports & Media"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "1972-09-28",
       "website": "https://citytvplus.ca/",
       "logo_url": "https://i.imgur.com/L7vbROM.png",
@@ -408979,6 +409444,38 @@
       }
     },
     {
+      "id": "iptv-org:CommonwealthBroadcastingNetwork.ca",
+      "source": "iptv-org",
+      "source_id": "CommonwealthBroadcastingNetwork.ca",
+      "type": "channel",
+      "title": "Commonwealth Broadcasting Network",
+      "alternative_names": [
+        "CBN",
+        "CBN Commonwealth Broadcasting Network"
+      ],
+      "network": null,
+      "owners": [
+        "Asian Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "sports",
+        "general"
+      ],
+      "launched": "2005-04-19",
+      "website": "https://www.asiantelevision.com/channel/cbn",
+      "logo_url": "https://www.asiantelevision.com/uploads/channel_logo/1507822668_cbn-web.png",
+      "poster_url": "https://www.asiantelevision.com/uploads/channel_logo/1507822668_cbn-web.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:COMMUNE.us",
       "source": "iptv-org",
       "source_id": "COMMUNE.us",
@@ -413538,7 +414035,6 @@
       ],
       "country": "CA",
       "categories": [
-        "outdoor",
         "lifestyle"
       ],
       "launched": "2001-09-04",
@@ -419341,7 +419837,9 @@
         "Bell Media"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "1961-10-01",
       "website": "https://crave.ca/en/ctv",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/CTV_logo_2018.svg",
@@ -419551,7 +420049,9 @@
         "Bell Media"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2018-01-01",
       "website": "https://www.ctv.ca/shows/ctv2/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/CTV_2_2018.svg",
@@ -447082,7 +447582,7 @@
         "general"
       ],
       "launched": null,
-      "website": "https://djomatv.com/",
+      "website": "http://www.djomamedia.com/",
       "logo_url": "https://i.imgur.com/VDENl4H.png",
       "poster_url": "https://i.imgur.com/VDENl4H.png",
       "backdrop_url": null,
@@ -462314,22 +462814,22 @@
       }
     },
     {
-      "id": "iptv-org:eClutchAccess.ae",
+      "id": "iptv-org:eCLUTCHAcesss.fr",
       "source": "iptv-org",
-      "source_id": "eClutchAccess.ae",
+      "source_id": "eCLUTCHAcesss.fr",
       "type": "channel",
-      "title": "eClutch Access",
+      "title": "eCLUTCH Acesss",
       "alternative_names": [],
       "network": null,
       "owners": [
-        "eClutch"
+        "eCLUTCH"
       ],
-      "country": "AE",
+      "country": "FR",
       "categories": [
         "sports"
       ],
-      "launched": "2016-01-01",
-      "website": "https://www.eclutch.com/",
+      "launched": "2025-09-25",
+      "website": "https://eclutch.tv/",
       "logo_url": "https://cablevision.com.lb/Content/uploads/Channel/1768549957.png",
       "poster_url": "https://cablevision.com.lb/Content/uploads/Channel/1768549957.png",
       "backdrop_url": null,
@@ -462342,24 +462842,24 @@
       }
     },
     {
-      "id": "iptv-org:eClutchArabic.ae",
+      "id": "iptv-org:eCLUTCHArabic.fr",
       "source": "iptv-org",
-      "source_id": "eClutchArabic.ae",
+      "source_id": "eCLUTCHArabic.fr",
       "type": "channel",
-      "title": "eClutch Arabic",
+      "title": "eCLUTCH Arabic",
       "alternative_names": [
         "eClutch عربي"
       ],
       "network": null,
       "owners": [
-        "eClutch"
+        "eCLUTCH"
       ],
-      "country": "AE",
+      "country": "FR",
       "categories": [
         "sports"
       ],
       "launched": "2026-01-01",
-      "website": "https://www.eclutch.com/",
+      "website": "https://eclutch.tv/",
       "logo_url": "https://cablevision.com.lb/Content/uploads/Channel/1768473568.png",
       "poster_url": "https://cablevision.com.lb/Content/uploads/Channel/1768473568.png",
       "backdrop_url": null,
@@ -462372,11 +462872,39 @@
       }
     },
     {
-      "id": "iptv-org:eClutchLive1.ae",
+      "id": "iptv-org:eCLUTCHLive1.fr",
       "source": "iptv-org",
-      "source_id": "eClutchLive1.ae",
+      "source_id": "eCLUTCHLive1.fr",
       "type": "channel",
-      "title": "eClutch Live 1",
+      "title": "eCLUTCH Live 1",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "eCLUTCH"
+      ],
+      "country": "FR",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2024-06-18",
+      "website": "https://eclutch.tv/",
+      "logo_url": "https://cablevision.com.lb/Content/uploads/Channel/1768474158.png",
+      "poster_url": "https://cablevision.com.lb/Content/uploads/Channel/1768474158.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:eClutchLive2.ae",
+      "source": "iptv-org",
+      "source_id": "eClutchLive2.ae",
+      "type": "channel",
+      "title": "eClutch Live 2",
       "alternative_names": [],
       "network": null,
       "owners": [
@@ -462387,9 +462915,9 @@
         "sports"
       ],
       "launched": "2026-01-01",
-      "website": "https://www.eclutch.com/",
-      "logo_url": "https://cablevision.com.lb/Content/uploads/Channel/1768474158.png",
-      "poster_url": "https://cablevision.com.lb/Content/uploads/Channel/1768474158.png",
+      "website": "https://eclutch.tv/",
+      "logo_url": "https://cablevision.com.lb/Content/uploads/Channel/1768474196.png",
+      "poster_url": "https://cablevision.com.lb/Content/uploads/Channel/1768474196.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -487683,7 +488211,8 @@
       ],
       "country": "CA",
       "categories": [
-        "outdoor"
+        "lifestyle",
+        "travel"
       ],
       "launched": "2000-01-31",
       "website": "https://www.evasion.tv/",
@@ -530466,7 +530995,9 @@
         "Corus Entertainment"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "1974-01-06",
       "website": "https://www.globaltv.com/",
       "logo_url": "https://i.imgur.com/bhD2NeE.png",
@@ -540137,6 +540668,36 @@
       "website": "http://greekcinematv.com/",
       "logo_url": "https://i.imgur.com/q7lhXip.png",
       "poster_url": "https://i.imgur.com/q7lhXip.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:GreekMusicChannel.ca",
+      "source": "iptv-org",
+      "source_id": "GreekMusicChannel.ca",
+      "type": "channel",
+      "title": "Greek Music Channel",
+      "alternative_names": [
+        "GMC"
+      ],
+      "network": null,
+      "owners": [
+        "Ethnic Channels Group"
+      ],
+      "country": "CA",
+      "categories": [
+        "music"
+      ],
+      "launched": null,
+      "website": "https://www.ethnicchannels.com/channels/gmc.php",
+      "logo_url": "https://www.ethnicchannels.com/images/channeldetail/gmc/gmc-logo.png",
+      "poster_url": "https://www.ethnicchannels.com/images/channeldetail/gmc/gmc-logo.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -552711,7 +553272,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "tvguide.com",
+          "site_name": "HBO Drama",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -552957,7 +553525,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "tvguide.com",
+          "site_name": "HBO Hits",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -553164,7 +553739,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "tvguide.com",
+          "site_name": "HBO Movies",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -565557,6 +566139,34 @@
       "website": null,
       "logo_url": "https://i.imgur.com/q8lQzRj.png",
       "poster_url": "https://i.imgur.com/q8lQzRj.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:HogarTV.co",
+      "source": "iptv-org",
+      "source_id": "HogarTV.co",
+      "type": "channel",
+      "title": "Hogar TV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Global Media"
+      ],
+      "country": "CO",
+      "categories": [
+        "lifestyle"
+      ],
+      "launched": "2012-04-23",
+      "website": null,
+      "logo_url": "https://i.imgur.com/zqovMhf.png",
+      "poster_url": "https://i.imgur.com/zqovMhf.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -579296,7 +579906,9 @@
         "Canadian Broadcasting Corporation"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2013-06-05",
       "website": "https://ici.radio-canada.ca/tele",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ICI_Acadie_logo_2018.svg/960px-ICI_Acadie_logo_2018.svg.png",
@@ -604683,7 +605295,9 @@
       "title": "Joliba TV News",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Groupe Binthily"
+      ],
       "country": "ML",
       "categories": [
         "news"
@@ -611025,7 +611639,9 @@
       "title": "Kalac TV",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Lamine Guirassy"
+      ],
       "country": "GN",
       "categories": [
         "general"
@@ -654671,7 +655287,10 @@
       "source_id": "LegislativeAssemblyofOntario.ca",
       "type": "channel",
       "title": "Legislative Assembly of Ontario",
-      "alternative_names": [],
+      "alternative_names": [
+        "Ontario Parliamentary Network",
+        "OPN"
+      ],
       "network": null,
       "owners": [],
       "country": "CA",
@@ -664649,53 +665268,6 @@
       }
     },
     {
-      "id": "iptv-org:LondonLive.uk",
-      "source": "iptv-org",
-      "source_id": "LondonLive.uk",
-      "type": "channel",
-      "title": "London Live",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "ESTV"
-      ],
-      "country": "UK",
-      "categories": [
-        "general"
-      ],
-      "launched": "2014-03-31",
-      "website": "https://www.londonlive.co.uk/",
-      "logo_url": "https://i.imgur.com/qwgxxHa.png",
-      "poster_url": "https://i.imgur.com/qwgxxHa.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "freeview.co.uk",
-          "site_name": "London TV",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "mytelly.co.uk",
-          "site_name": "London Live",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "virgintvgo.virginmedia.com",
-          "site_name": "London Live",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:LondonTV.gh",
       "source": "iptv-org",
       "source_id": "LondonTV.gh",
@@ -666643,7 +667215,7 @@
       ],
       "country": "CA",
       "categories": [
-        "outdoor"
+        "documentary"
       ],
       "launched": "2006-03-12",
       "website": "https://tv.lovenature.com/",
@@ -683338,7 +683910,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2012-11-19",
       "website": "http://matv.ca/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/MAtv_%28en%29_logo.png/960px-MAtv_%28en%29_logo.png",
@@ -702064,6 +702638,36 @@
       }
     },
     {
+      "id": "iptv-org:MiskSyria.sy",
+      "source": "iptv-org",
+      "source_id": "MiskSyria.sy",
+      "type": "channel",
+      "title": "Misk Syria",
+      "alternative_names": [
+        "مسك سوريا"
+      ],
+      "network": null,
+      "owners": [
+        "Misk Media Network"
+      ],
+      "country": "SY",
+      "categories": [
+        "news"
+      ],
+      "launched": "2020-11-10",
+      "website": "https://miskmedia.com/",
+      "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpTD28eFBrkt-hqrwH5N6VGzyTMZXXqzu89qTz33SKmg&s=10",
+      "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpTD28eFBrkt-hqrwH5N6VGzyTMZXXqzu89qTz33SKmg&s=10",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:MisrAlBalad.eg",
       "source": "iptv-org",
       "source_id": "MisrAlBalad.eg",
@@ -702943,6 +703547,32 @@
       "website": "https://supertrendy.net/mix/",
       "logo_url": "https://i.imgur.com/Fcn5EH3.png",
       "poster_url": "https://i.imgur.com/Fcn5EH3.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:MixOne.eg",
+      "source": "iptv-org",
+      "source_id": "MixOne.eg",
+      "type": "channel",
+      "title": "Mix One",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "EG",
+      "categories": [
+        "entertainment"
+      ],
+      "launched": "2022-01-22",
+      "website": null,
+      "logo_url": "https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/277225837_134631645766228_3889156647454421731_n.jpg?stp=dst-webp_fr_q70&_nc_cat=1&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=kFRrEz9jc2UQ7kNvwGIAtX_&_nc_oc=AdoHsQx7tz23W4REn45miRcK4oo42U7AMq5U2EBpL9724IBXmEeb2XELQuG5Mng42n0&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=VmNZ5nyt-Lof-U1DQMyf_A&_nc_ss=7b389&oh=00_AQV0xoPjQzhlEKZ3hlWeevvqvWecFjA4gBqbBdf48z27Iw&oe=6B2A0875",
+      "poster_url": "https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/277225837_134631645766228_3889156647454421731_n.jpg?stp=dst-webp_fr_q70&_nc_cat=1&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=kFRrEz9jc2UQ7kNvwGIAtX_&_nc_oc=AdoHsQx7tz23W4REn45miRcK4oo42U7AMq5U2EBpL9724IBXmEeb2XELQuG5Mng42n0&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=VmNZ5nyt-Lof-U1DQMyf_A&_nc_ss=7b389&oh=00_AQV0xoPjQzhlEKZ3hlWeevvqvWecFjA4gBqbBdf48z27Iw&oe=6B2A0875",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -708116,6 +708746,34 @@
       "website": null,
       "logo_url": null,
       "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:MomoKids.ca",
+      "source": "iptv-org",
+      "source_id": "MomoKids.ca",
+      "type": "channel",
+      "title": "Momo Kids",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Ethnic Channels Group"
+      ],
+      "country": "CA",
+      "categories": [
+        "kids"
+      ],
+      "launched": null,
+      "website": "https://www.ethnicchannels.com/channels/momokids.php",
+      "logo_url": "https://www.ethnicchannels.com/images/channeldetail/momo-kids/momo-logo.png",
+      "poster_url": "https://www.ethnicchannels.com/images/channeldetail/momo-kids/momo-logo.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -719442,53 +720100,6 @@
           "site": "superguidatv.it",
           "site_name": "Mtv Music",
           "language": "it",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:MTVMusic.uk",
-      "source": "iptv-org",
-      "source_id": "MTVMusic.uk",
-      "type": "channel",
-      "title": "MTV Music",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Paramount Networks UK & Ireland"
-      ],
-      "country": "UK",
-      "categories": [
-        "music"
-      ],
-      "launched": "2011-02-01",
-      "website": "http://www.mtv.co.uk/mtv-music",
-      "logo_url": "https://i.imgur.com/hdyJ4PT.png",
-      "poster_url": "https://i.imgur.com/hdyJ4PT.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "mytelly.co.uk",
-          "site_name": "MTV Music",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "MTV Music",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "virgintvgo.virginmedia.com",
-          "site_name": "MTV MUSIC",
-          "language": "en",
           "sources": []
         }
       ],
@@ -745915,32 +746526,6 @@
           "sources": []
         }
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NepaliTV.uk",
-      "source": "iptv-org",
-      "source_id": "NepaliTV.uk",
-      "type": "channel",
-      "title": "Nepali TV",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "UK",
-      "categories": [
-        "general"
-      ],
-      "launched": null,
-      "website": "http://nepalitv.com/",
-      "logo_url": "https://i.imgur.com/htVqEgU.jpg",
-      "poster_url": "https://i.imgur.com/htVqEgU.jpg",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -776464,7 +777049,8 @@
       "type": "channel",
       "title": "NTV",
       "alternative_names": [
-        "CJON-DT"
+        "CJON-DT",
+        "Newfoundland TV"
       ],
       "network": null,
       "owners": [
@@ -779307,37 +779893,6 @@
       "website": "https://nus.edu.ws/",
       "logo_url": "https://i.imgur.com/dE1f7fN.jpg",
       "poster_url": "https://i.imgur.com/dE1f7fN.jpg",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NutaGold.pl",
-      "source": "iptv-org",
-      "source_id": "NutaGold.pl",
-      "type": "channel",
-      "title": "Nuta Gold",
-      "alternative_names": [
-        "Nuta Gold TV"
-      ],
-      "network": null,
-      "owners": [
-        "MWE Networks"
-      ],
-      "country": "PL",
-      "categories": [
-        "lifestyle",
-        "documentary"
-      ],
-      "launched": "2022-05-01",
-      "website": "http://www.totv.com.pl/",
-      "logo_url": "https://i.imgur.com/BEs160o.png",
-      "poster_url": "https://i.imgur.com/BEs160o.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -785543,7 +786098,9 @@
         "Rogers Sports & Media"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2002-09-16",
       "website": "https://www.omnitv.ca/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Omni_TV_2018.svg",
@@ -793959,7 +794516,7 @@
       "categories": [
         "general"
       ],
-      "launched": null,
+      "launched": "2011-12-31",
       "website": "https://www.ortm.ml/ortm2",
       "logo_url": "https://i.imgur.com/GQ4fHsv.png",
       "poster_url": "https://i.imgur.com/GQ4fHsv.png",
@@ -794467,6 +795024,34 @@
       }
     },
     {
+      "id": "iptv-org:OSNDocumentary.ae",
+      "source": "iptv-org",
+      "source_id": "OSNDocumentary.ae",
+      "type": "channel",
+      "title": "OSN Documentary",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "KIPCO"
+      ],
+      "country": "AE",
+      "categories": [
+        "documentary"
+      ],
+      "launched": "2026-01-01",
+      "website": "https://www.osn.com/en-ae/explore/channels/osntv-documentary",
+      "logo_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/OSNTV-DOCUMENTARY_ATV.png",
+      "poster_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/OSNTV-DOCUMENTARY_ATV.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:OSNFamily.ae",
       "source": "iptv-org",
       "source_id": "OSNFamily.ae",
@@ -794858,6 +795443,34 @@
       "website": "https://www.osn.com/en-ae/explore/channels/osntv-showcase-classics",
       "logo_url": "https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png",
       "poster_url": "https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:OSNtviQIYI.ae",
+      "source": "iptv-org",
+      "source_id": "OSNtviQIYI.ae",
+      "type": "channel",
+      "title": "OSNtv iQIYI",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "KIPCO"
+      ],
+      "country": "AE",
+      "categories": [
+        "entertainment"
+      ],
+      "launched": "2026-01-01",
+      "website": "https://www.osn.com/en-ae/explore/channels/osntv-iqiyi",
+      "logo_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/OSNtv-iQIYI_ATV.png",
+      "poster_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/OSNtv-iQIYI_ATV.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -815026,7 +815639,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "documentary"
+      ],
       "launched": "2002-06-19",
       "website": "http://www.planetepluscanada.ca/",
       "logo_url": "https://i.imgur.com/xmwKS1g.png",
@@ -839068,57 +839683,6 @@
       }
     },
     {
-      "id": "iptv-org:PopMax.uk",
-      "source": "iptv-org",
-      "source_id": "PopMax.uk",
-      "type": "channel",
-      "title": "Pop Max",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Narrative Entertainment UK Limited"
-      ],
-      "country": "UK",
-      "categories": [],
-      "launched": null,
-      "website": "https://www.popmax.co.uk/",
-      "logo_url": "https://i.imgur.com/Z7XTTod.png",
-      "poster_url": "https://i.imgur.com/Z7XTTod.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "mytelly.co.uk",
-          "site_name": "Pop Max",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "mytelly.co.uk",
-          "site_name": "Pop Max +1",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "Pop Max",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "Pop Max +1",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:PopMelody.rs",
       "source": "iptv-org",
       "source_id": "PopMelody.rs",
@@ -845237,7 +845801,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": null,
       "website": "http://primeasiatv.com/",
       "logo_url": "https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png",
@@ -846087,7 +846653,10 @@
         "Groupe TVA"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "classic",
+        "entertainment"
+      ],
       "launched": "2006-02-09",
       "website": "http://www.prise2.tv/",
       "logo_url": "https://i.imgur.com/5wnuHIg.png",
@@ -873458,7 +874027,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "sports"
+      ],
       "launched": "1989-09-01",
       "website": "https://www.rds.ca/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/RDS_logo.svg/960px-RDS_logo.svg.png",
@@ -873495,7 +874066,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "sports"
+      ],
       "launched": "2011-10-07",
       "website": "http://www.rds2.ca/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Reseau_Des_Sport_2.svg/960px-Reseau_Des_Sport_2.svg.png",
@@ -873536,7 +874109,10 @@
         "CTV Specialty Television"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "sports",
+        "news"
+      ],
       "launched": "2004-10-21",
       "website": "http://www.rdsinfo.ca/",
       "logo_url": "https://i.imgur.com/VC3c3WY.png",
@@ -883290,7 +883866,10 @@
         "REV Sports Entertainment Inc."
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "auto",
+        "sports"
+      ],
       "launched": "2020-05-01",
       "website": "http://revtv.ca/",
       "logo_url": null,
@@ -883321,7 +883900,10 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "classic",
+        "movies"
+      ],
       "launched": null,
       "website": null,
       "logo_url": "https://i.imgur.com/vHVoxQp.png",
@@ -883578,7 +884160,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "lifestyle"
+      ],
       "launched": null,
       "website": "https://rfdtvcanada.ca/",
       "logo_url": "https://i.imgur.com/pQoN31F.png",
@@ -900946,6 +901530,32 @@
       }
     },
     {
+      "id": "iptv-org:RTV21Sat.rs",
+      "source": "iptv-org",
+      "source_id": "RTV21Sat.rs",
+      "type": "channel",
+      "title": "RTV 21 Sat",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "RS",
+      "categories": [
+        "general"
+      ],
+      "launched": null,
+      "website": "https://rtv21.tv/",
+      "logo_url": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/RTV%2021%20Sat.jpeg",
+      "poster_url": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/RTV%2021%20Sat.jpeg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:RTV38.it",
       "source": "iptv-org",
       "source_id": "RTV38.it",
@@ -910479,7 +911089,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "outdoor"
+      ],
       "launched": null,
       "website": null,
       "logo_url": "https://i.imgur.com/HBCKYYL.png",
@@ -917207,7 +917819,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "education"
+      ],
       "launched": null,
       "website": "https://savoir.media/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png",
@@ -922203,7 +922817,9 @@
         "Ségou TV"
       ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Abdoul Galil Mansour Haïdara"
+      ],
       "country": "ML",
       "categories": [
         "general"
@@ -928363,6 +928979,34 @@
       }
     },
     {
+      "id": "iptv-org:SharjahSports2.ae",
+      "source": "iptv-org",
+      "source_id": "SharjahSports2.ae",
+      "type": "channel",
+      "title": "Sharjah Sports 2",
+      "alternative_names": [
+        "الشارقة الرياضية 2"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "AE",
+      "categories": [
+        "sports"
+      ],
+      "launched": null,
+      "website": "https://maraya.sba.net.ae/live/14",
+      "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdZWLGUFBRP4ZGXzEOkrsNZr4pTbjZxjFxyw&s",
+      "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdZWLGUFBRP4ZGXzEOkrsNZr4pTbjZxjFxyw&s",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:SharjahTV.ae",
       "source": "iptv-org",
       "source_id": "SharjahTV.ae",
@@ -931523,30 +932167,6 @@
       }
     },
     {
-      "id": "iptv-org:Shots.uk",
-      "source": "iptv-org",
-      "source_id": "Shots.uk",
-      "type": "channel",
-      "title": "Shots!",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "UK",
-      "categories": [],
-      "launched": null,
-      "website": "https://www.shotstv.com",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:ShotTV.ru",
       "source": "iptv-org",
       "source_id": "ShotTV.ru",
@@ -931707,7 +932327,10 @@
         "Corus Entertainment"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment",
+        "series"
+      ],
       "launched": "1995-01-01",
       "website": "http://showcase.ca/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Showcase_Logo_2015.png/960px-Showcase_Logo_2015.png",
@@ -939036,30 +939659,6 @@
       }
     },
     {
-      "id": "iptv-org:SkyArts.ie",
-      "source": "iptv-org",
-      "source_id": "SkyArts.ie",
-      "type": "channel",
-      "title": "Sky Arts",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "IE",
-      "categories": [],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png",
-      "poster_url": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:SkyArts.nz",
       "source": "iptv-org",
       "source_id": "SkyArts.nz",
@@ -939934,84 +940533,6 @@
         {
           "site": "virgintvgo.virginmedia.com",
           "site_name": "Sky Action HD",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:SkyCinemaAnimation.uk",
-      "source": "iptv-org",
-      "source_id": "SkyCinemaAnimation.uk",
-      "type": "channel",
-      "title": "Sky Cinema Animation",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Comcast Corporation"
-      ],
-      "country": "UK",
-      "categories": [
-        "movies",
-        "animation"
-      ],
-      "launched": null,
-      "website": "https://www.sky.com/tv/cinema",
-      "logo_url": "https://i.imgur.com/oWQ5qan.png",
-      "poster_url": "https://i.imgur.com/oWQ5qan.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "entertainment.ie",
-          "site_name": "Sky Cinema Animation",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "mytelly.co.uk",
-          "site_name": "Sky Cinema Animation",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "mytelly.co.uk",
-          "site_name": "Sky Cinema Animation HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "player.ee.co.uk",
-          "site_name": "Sky Cinema Animation HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "player.ee.co.uk",
-          "site_name": "Sky Cinema Animation",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "Sky Cinema Animation",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "Sky Cinema Animation HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "virgintvgo.virginmedia.com",
-          "site_name": "Sky Animation HD",
           "language": "en",
           "sources": []
         }
@@ -946440,85 +946961,6 @@
       }
     },
     {
-      "id": "iptv-org:SkyReplay.ie",
-      "source": "iptv-org",
-      "source_id": "SkyReplay.ie",
-      "type": "channel",
-      "title": "Sky Replay",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "IE",
-      "categories": [
-        "entertainment",
-        "series"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://i.imgur.com/CfiSsmS.png",
-      "poster_url": "https://i.imgur.com/CfiSsmS.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:SkyReplay.uk",
-      "source": "iptv-org",
-      "source_id": "SkyReplay.uk",
-      "type": "channel",
-      "title": "Sky Replay",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "UK",
-      "categories": [
-        "entertainment",
-        "series"
-      ],
-      "launched": "2002-12-09",
-      "website": "https://www.sky.com/watch/channel/sky-one",
-      "logo_url": "https://i.imgur.com/CfiSsmS.png",
-      "poster_url": "https://i.imgur.com/CfiSsmS.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "entertainment.ie",
-          "site_name": "Sky Replay",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "mytelly.co.uk",
-          "site_name": "Sky Replay",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "Sky Replay",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "virgintvgo.virginmedia.com",
-          "site_name": "Sky Replay",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:SkySciFi.uk",
       "source": "iptv-org",
       "source_id": "SkySciFi.uk",
@@ -951207,89 +951649,6 @@
       }
     },
     {
-      "id": "iptv-org:SkySportsArena.ie",
-      "source": "iptv-org",
-      "source_id": "SkySportsArena.ie",
-      "type": "channel",
-      "title": "Sky Sports Arena",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "IE",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png",
-      "poster_url": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:SkySportsArena.uk",
-      "source": "iptv-org",
-      "source_id": "SkySportsArena.uk",
-      "type": "channel",
-      "title": "Sky Sports Arena",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "UK",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://www.skysports.com/",
-      "logo_url": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png",
-      "poster_url": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "player.ee.co.uk",
-          "site_name": "Sky Sports + HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "player.ee.co.uk",
-          "site_name": "Sky Sports +",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "Sky Sports Arena",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "Sky Sports Arena HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "virgintvgo.virginmedia.com",
-          "site_name": "Sky Sports + HD",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:SkySportsBoxOffice.uk",
       "source": "iptv-org",
       "source_id": "SkySportsBoxOffice.uk",
@@ -953916,12 +954275,14 @@
       "title": "SLBC TV",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Government of Sierra Leone"
+      ],
       "country": "SL",
       "categories": [
         "general"
       ],
-      "launched": null,
+      "launched": "1963-04-27",
       "website": "https://www.slbc.gov.sl/",
       "logo_url": "https://i.imgur.com/nVTfqDJ.png",
       "poster_url": "https://i.imgur.com/nVTfqDJ.png",
@@ -954065,7 +954426,10 @@
         "Corus Entertainment"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment",
+        "lifestyle"
+      ],
       "launched": "1995-01-01",
       "website": "http://www.slice.ca/",
       "logo_url": "https://i.imgur.com/9UzQpum.png",
@@ -970051,6 +970415,34 @@
       }
     },
     {
+      "id": "iptv-org:SportPlus.ca",
+      "source": "iptv-org",
+      "source_id": "SportPlus.ca",
+      "type": "channel",
+      "title": "SportPlus",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Odyssey Television Network"
+      ],
+      "country": "CA",
+      "categories": [
+        "sports"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:SportPlus.fr",
       "source": "iptv-org",
       "source_id": "SportPlus.fr",
@@ -980368,7 +980760,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "https://www.starz.ca/",
       "logo_url": "https://i.imgur.com/Crc1DgP.png",
@@ -980411,7 +980805,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "https://www.starz.ca/",
       "logo_url": "https://i.imgur.com/dtbQzs4.png",
@@ -997956,7 +998352,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "https://www.crave.ca/fr/super-ecran",
       "logo_url": "https://i.imgur.com/uaQkxgr.png",
@@ -997995,7 +998393,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "https://www.crave.ca/fr/super-ecran",
       "logo_url": "https://i.imgur.com/0FWdZYk.png",
@@ -998034,7 +998434,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "https://www.crave.ca/fr/super-ecran",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Super_%C3%89cran_logo.png/960px-Super_%C3%89cran_logo.png",
@@ -998073,7 +998475,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "launched": null,
       "website": "https://www.crave.ca/fr/super-ecran",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Super_%C3%89cran_logo.png/960px-Super_%C3%89cran_logo.png",
@@ -1007521,8 +1007925,8 @@
       "categories": [
         "news"
       ],
-      "launched": null,
-      "website": "https://tvaes.malikurataasira.com/",
+      "launched": "2026-09-16",
+      "website": "https://tafouk.tv/",
       "logo_url": "https://i.imgur.com/bLxJMdT.png",
       "poster_url": "https://i.imgur.com/bLxJMdT.png",
       "backdrop_url": null,
@@ -1008213,7 +1008617,9 @@
         "TVB"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "1993-01-01",
       "website": "https://www.talentvisiontv.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/en/c/ca/Talentvision_2013.png",
@@ -1018151,7 +1018557,9 @@
         "TLN Media Group"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "kids"
+      ],
       "launched": "2014-12-04",
       "website": "http://telebimbi.ca",
       "logo_url": "https://upload.wikimedia.org/wikipedia/en/3/39/TeleBimbi.png",
@@ -1024586,7 +1024994,9 @@
         "TLN Media Group"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "kids"
+      ],
       "launched": "2011-11-01",
       "website": "http://teleninos.ca/",
       "logo_url": "https://i.imgur.com/lOuD2hh.png",
@@ -1026148,7 +1026558,9 @@
         "Government of Quebec"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "1996-08-19",
       "website": "https://www.telequebec.tv/",
       "logo_url": "https://i.imgur.com/FQNNvDD.png",
@@ -1036076,7 +1036488,10 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "education",
+        "kids"
+      ],
       "launched": null,
       "website": "https://www.tfo.org/",
       "logo_url": "https://i.imgur.com/Jy1XZpN.png",
@@ -1039491,7 +1039906,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "sports"
+      ],
       "launched": null,
       "website": "https://thecowboychannelcanada.ca/",
       "logo_url": "https://i.imgur.com/xwntWOP.png",
@@ -1047328,7 +1047745,9 @@
         "Televisão Independente de Cabo Verde"
       ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Sociedade de Comunicação para o Desenvolvimento"
+      ],
       "country": "CV",
       "categories": [
         "general"
@@ -1049295,7 +1049714,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": null,
       "website": "http://www.tln.ca/",
       "logo_url": "https://i.imgur.com/LgFpfX7.png",
@@ -1049770,7 +1050191,9 @@
       "title": "TM1 TV",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Mahamadou Camara"
+      ],
       "country": "ML",
       "categories": [
         "general"
@@ -1057757,7 +1058180,9 @@
       "title": "Touba TV",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Global Média"
+      ],
       "country": "SN",
       "categories": [
         "religious"
@@ -1062014,7 +1062439,9 @@
         "Corus Entertainment"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "kids"
+      ],
       "launched": "1997-11-01",
       "website": "http://www.treehousetv.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Treehouse_TV_2013.png",
@@ -1070787,6 +1071214,34 @@
       }
     },
     {
+      "id": "iptv-org:Turcorama.ae",
+      "source": "iptv-org",
+      "source_id": "Turcorama.ae",
+      "type": "channel",
+      "title": "Turcorama",
+      "alternative_names": [
+        "تركوراما"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "AE",
+      "categories": [
+        "series"
+      ],
+      "launched": "2026-11-09",
+      "website": "https://www.osn.com/ar-ae/explore/channels/turcorama",
+      "logo_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/TURCORAMA_ATV.png",
+      "poster_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/TURCORAMA_ATV.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:TurfMovil.cl",
       "source": "iptv-org",
       "source_id": "TurfMovil.cl",
@@ -1072379,39 +1072834,6 @@
       "banner_url": null,
       "language_codes": [],
       "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:TV1000.ru",
-      "source": "iptv-org",
-      "source_id": "TV1000.ru",
-      "type": "channel",
-      "title": "TV1000",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "RU",
-      "categories": [
-        "movies"
-      ],
-      "launched": null,
-      "website": "http://www.myviasat.ru/channels/films/foreign_tv1000_movie",
-      "logo_url": "https://i.imgur.com/GHNsctR.png",
-      "poster_url": "https://i.imgur.com/GHNsctR.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "tv.mail.ru",
-          "site_name": "DTV TV1000 HD",
-          "language": "ru",
-          "sources": []
-        }
-      ],
       "playback": {
         "available": false,
         "provider": null
@@ -1078563,7 +1078985,10 @@
         "Le Consortium de télévision Québec Canada"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "culture",
+        "general"
+      ],
       "launched": "1988-09-01",
       "website": "http://tv5unis.ca/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png",
@@ -1078654,7 +1079079,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2026-03-26",
       "website": "https://www.tv5plus.ca/",
       "logo_url": "https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg",
@@ -1081090,7 +1081517,9 @@
         "Quebecor Media"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "1971-09-12",
       "website": "https://tvaplus.ca/",
       "logo_url": "https://i.imgur.com/M9WTiBP.png",
@@ -1082585,7 +1083014,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": null,
       "website": null,
       "logo_url": "https://i.imgur.com/8V5hcMI.png",
@@ -1087624,6 +1088055,36 @@
       "website": "https://www.televisioncarmona.com/",
       "logo_url": "https://i.imgur.com/0QIls2H.jpg",
       "poster_url": "https://i.imgur.com/0QIls2H.jpg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:TVCB.ca",
+      "source": "iptv-org",
+      "source_id": "TVCB.ca",
+      "type": "channel",
+      "title": "TVCB",
+      "alternative_names": [
+        "Télévision communautaire de Beauceville"
+      ],
+      "network": null,
+      "owners": [
+        "Télévision communautaire de Beauceville"
+      ],
+      "country": "CA",
+      "categories": [
+        "general"
+      ],
+      "launched": null,
+      "website": "https://tvcb.ca/",
+      "logo_url": "https://tvcb.ca/pub/TVCB.jpg",
+      "poster_url": "https://tvcb.ca/pub/TVCB.jpg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1102267,6 +1102728,36 @@
       }
     },
     {
+      "id": "iptv-org:TVME.ca",
+      "source": "iptv-org",
+      "source_id": "TVME.ca",
+      "type": "channel",
+      "title": "TVME",
+      "alternative_names": [
+        "Télévision communautaire Montérégie-Estrie"
+      ],
+      "network": null,
+      "owners": [
+        "Cooptel"
+      ],
+      "country": "CA",
+      "categories": [
+        "general"
+      ],
+      "launched": null,
+      "website": "https://www.cooptel.ca/residentiel/television/",
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:TVMedvode.si",
       "source": "iptv-org",
       "source_id": "TVMedvode.si",
@@ -1106241,7 +1106732,9 @@
         "Government of Ontario"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "education"
+      ],
       "launched": "1992-01-01",
       "website": "https://tvo.me/",
       "logo_url": "https://static.wikia.nocookie.net/logopedia/images/2/28/TVOntario_2022.svg",
@@ -1134210,186 +1134703,6 @@
       }
     },
     {
-      "id": "iptv-org:UtsavBharat.uk",
-      "source": "iptv-org",
-      "source_id": "UtsavBharat.uk",
-      "type": "channel",
-      "title": "Utsav Bharat",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "The Walt Disney Company"
-      ],
-      "country": "UK",
-      "categories": [],
-      "launched": "2021-02-22",
-      "website": "https://www.hotstar.com/",
-      "logo_url": "https://i.imgur.com/IQ2n0WY.png",
-      "poster_url": "https://i.imgur.com/IQ2n0WY.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "mytelly.co.uk",
-          "site_name": "Utsav Bharat",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "sky.com",
-          "site_name": "Utsav Bharat",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tv.sfr.fr",
-          "site_name": "Utsav Bharat",
-          "language": "fr",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "Utsav Bharat",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "virgintvgo.virginmedia.com",
-          "site_name": "Utsav Bharat",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:UtsavGold.uk",
-      "source": "iptv-org",
-      "source_id": "UtsavGold.uk",
-      "type": "channel",
-      "title": "Utsav Gold",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "The Walt Disney Company"
-      ],
-      "country": "UK",
-      "categories": [
-        "movies"
-      ],
-      "launched": null,
-      "website": "https://www.hotstar.com/",
-      "logo_url": "https://i.imgur.com/7pTZm9O.png",
-      "poster_url": "https://i.imgur.com/7pTZm9O.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:UtsavPlus.uk",
-      "source": "iptv-org",
-      "source_id": "UtsavPlus.uk",
-      "type": "channel",
-      "title": "Utsav Plus",
-      "alternative_names": [
-        "Star Plus"
-      ],
-      "network": null,
-      "owners": [
-        "The Walt Disney Company India"
-      ],
-      "country": "UK",
-      "categories": [],
-      "launched": "2021-01-22",
-      "website": "https://www.hotstar.com/",
-      "logo_url": "https://i.imgur.com/TERVtWT.png",
-      "poster_url": "https://i.imgur.com/TERVtWT.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "mytelly.co.uk",
-          "site_name": "Utsav Plus",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "mytelly.co.uk",
-          "site_name": "Utsav Plus HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "player.ee.co.uk",
-          "site_name": "Utsav Plus HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "sky.com",
-          "site_name": "Utsav Plus HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "sky.com",
-          "site_name": "Utsav Plus",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tv.blue.ch",
-          "site_name": "Utsav Plus",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tv.sfr.fr",
-          "site_name": "Utsav Plus",
-          "language": "fr",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "Utsav Plus",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvireland.ie",
-          "site_name": "Utsav Plus HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "virgintvgo.virginmedia.com",
-          "site_name": "Utsav Plus HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "ziggogo.tv",
-          "site_name": "Utsav Plus",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:UTV.cl",
       "source": "iptv-org",
       "source_id": "UTV.cl",
@@ -1134901,7 +1135214,9 @@
         "Nunavut Independent Television Network"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2021-01-18",
       "website": "http://uvagut.tv/",
       "logo_url": "https://i.imgur.com/RR7ATr2.png",
@@ -1136772,6 +1137087,38 @@
       "website": "https://van65tv.com/live.php",
       "logo_url": "https://van65tv.com/assets/images/logo/logo.png",
       "poster_url": "https://van65tv.com/assets/images/logo/logo.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:VanakkamTV.ca",
+      "source": "iptv-org",
+      "source_id": "VanakkamTV.ca",
+      "type": "channel",
+      "title": "Vanakkam TV",
+      "alternative_names": [
+        "Vanakkam",
+        "Vanakkam HD"
+      ],
+      "network": null,
+      "owners": [
+        "Vanakkam Media"
+      ],
+      "country": "CA",
+      "categories": [
+        "general",
+        "news"
+      ],
+      "launched": null,
+      "website": "https://vanakkamtv.com/",
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1142258,11 +1142605,11 @@
       }
     },
     {
-      "id": "iptv-org:VH010.us",
+      "id": "iptv-org:VH010RobotMusicTelevision.us",
       "source": "iptv-org",
-      "source_id": "VH010.us",
+      "source_id": "VH010RobotMusicTelevision.us",
       "type": "channel",
-      "title": "VH010",
+      "title": "VH010 Robot Music Television",
       "alternative_names": [
         "Botflix VH010"
       ],
@@ -1149752,7 +1150099,10 @@
         "ZoomerMedia"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment",
+        "religious"
+      ],
       "launched": "1988-09-01",
       "website": "http://www.visiontv.ca/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/Vision_TV_logo.svg/500px-Vision_TV_logo.svg.png",
@@ -1155757,7 +1156107,7 @@
         "sports"
       ],
       "launched": null,
-      "website": "https://colascore1.com/",
+      "website": "https://thevsbet.vip/",
       "logo_url": "https://i.imgur.com/sMhL2Nl.png",
       "poster_url": "https://i.imgur.com/sMhL2Nl.png",
       "backdrop_url": null,
@@ -1162187,7 +1162537,9 @@
         "Wild TV Inc."
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "outdoor"
+      ],
       "launched": "2020-07-16",
       "website": "https://thewaterchannel.ca/",
       "logo_url": "https://i.imgur.com/gs42ACM.png",
@@ -1169508,7 +1169860,9 @@
         "Wild TV Inc."
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "outdoor"
+      ],
       "launched": "2004-09-01",
       "website": "https://wildtv.ca/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png",
@@ -1172428,7 +1172782,10 @@
         "Corus Entertainment"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment",
+        "lifestyle"
+      ],
       "launched": "2002-04-15",
       "website": "http://www.wnetwork.com/",
       "logo_url": "https://i.imgur.com/t7XdBh8.png",
@@ -1186412,7 +1186769,9 @@
         "Crossroads Christian Communications"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "2014-09-01",
       "website": "https://yestv.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/YesTV_Canada.svg",
@@ -1188768,7 +1189127,9 @@
         "Corus Entertainment"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "kids"
+      ],
       "launched": "1988-09-01",
       "website": "http://www.ytv.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/en/2/29/YTV_Canada_logo.png",
@@ -1190010,7 +1190371,9 @@
       "network": null,
       "owners": [],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment"
+      ],
       "launched": "2000-01-31",
       "website": "http://www.ztele.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Zt%C3%A9l%C3%A9_2014.svg/960px-Zt%C3%A9l%C3%A9_2014.svg.png",
@@ -1196196,7 +1196559,9 @@
         "Zee Entertainment Enterprises Limited"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "entertainment"
+      ],
       "launched": null,
       "website": "http://www.zeetvcanada.ca/",
       "logo_url": "https://i.imgur.com/mARKUZ9.png",
@@ -1196925,7 +1197290,9 @@
         "Groupe TVA"
       ],
       "country": "CA",
-      "categories": [],
+      "categories": [
+        "cooking"
+      ],
       "launched": "2010-03-22",
       "website": "http://www.zeste.tv/",
       "logo_url": "https://i.imgur.com/gS8BioG.png",
@@ -1204809,6 +1205176,23 @@
       "logo_url": "https://jiotvimages.cdn.jio.com/dare_images/images/Disha_tv.png",
       "poster_url": "https://jiotvimages.cdn.jio.com/dare_images/images/Disha_tv.png",
       "group": "Undefined",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
+      "id": "iptv-org-in:DisneyInternationalHD.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "DisneyInternationalHD.in@SD",
+      "type": "channel",
+      "title": "Disney International HD (1080p)",
+      "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD/images/LOGO_HD/image.png",
+      "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD/images/LOGO_HD/image.png",
+      "group": "Kids",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
