@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T21:34:57.245965+00:00",
+  "generated_at": "2026-12-20T05:26:47.836205+00:00",
   "source_count": 5,
-  "item_count": 36269,
+  "item_count": 36274,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31169
+    "channel": 31174
   },
   "sources": [
     {
@@ -23,12 +23,12 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30348
+      "count": 30352
     },
     {
       "name": "india_m3u",
       "status": "ok",
-      "count": 821
+      "count": 822
     },
     {
       "name": "tmdb_movies_tv_reviews",
@@ -3343,7 +3343,7 @@
         "Elizabeth Tabish"
       ],
       "crew": [],
-      "runtime": "60 min",
+      "runtime": "58 min",
       "country": "Canada, United States",
       "reviews": [],
       "review_count": null,
@@ -58720,15 +58720,15 @@
         "Sci-Fi",
         "Supernatural"
       ],
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198966-9Ji1GwIyRiiu.jpg",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198966-haEbqTzCjuim.jpg",
       "backdrop_url": null,
       "banner_url": null,
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/198966",
       "format": "TV",
       "status": "NOT_YET_RELEASED",
-      "season": null,
-      "season_year": null,
+      "season": "SUMMER",
+      "season_year": 2027,
       "episodes_count": null,
       "episode_duration_minutes": null,
       "reviews": [],
@@ -59292,6 +59292,7 @@
         "Adventure",
         "Drama",
         "Mystery",
+        "Sports",
         "Supernatural"
       ],
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210482-P1VNKbqdJ6Zj.jpg",
@@ -59779,7 +59780,7 @@
         "Romance",
         "Slice of Life"
       ],
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/6351.jpg",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6351-ibYQgxygTxJg.png",
       "backdrop_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6351-R7cIGGQDNUvR.jpg",
       "banner_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6351-R7cIGGQDNUvR.jpg",
       "logo_url": null,
@@ -93468,7 +93469,7 @@
       "romaji_title": "Chainsaw Man: Shikaku-hen",
       "overview": "Sequel to Chainsaw Man: Reze-hen .",
       "release_date": null,
-      "year": null,
+      "year": 2027,
       "rating": null,
       "vote_count": null,
       "genres": [
@@ -93482,10 +93483,10 @@
       "banner_url": null,
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/204429",
-      "format": null,
+      "format": "TV",
       "status": "NOT_YET_RELEASED",
-      "season": null,
-      "season_year": null,
+      "season": "SUMMER",
+      "season_year": 2027,
       "episodes_count": null,
       "episode_duration_minutes": null,
       "reviews": [],
@@ -118384,7 +118385,7 @@
       "title": "Haikyuu!!: VS Chiisana Kyojin",
       "original_title": "ハイキュー!! VS 小さな巨人",
       "romaji_title": "Haikyuu!!: VS Chiisana Kyojin",
-      "overview": "Sequel to Haikyuu!!: Gomi Suteba no Kessen . The second film of Haikyuu!! FINAL.",
+      "overview": "Sequel to Haikyuu!!: Gomi Suteba no Kessen . The Spring Nationals tournament advances with Karasuno High against Kamomedai High in the quarterfinals. The second film of Haikyuu!! FINAL.",
       "release_date": null,
       "year": 2027,
       "rating": null,
@@ -118401,8 +118402,8 @@
       "detail_url": "https://anilist.co/anime/174871",
       "format": "MOVIE",
       "status": "NOT_YET_RELEASED",
-      "season": null,
-      "season_year": null,
+      "season": "SPRING",
+      "season_year": 2027,
       "episodes_count": 1,
       "episode_duration_minutes": null,
       "reviews": [],
@@ -322775,6 +322776,32 @@
       }
     },
     {
+      "id": "iptv-org:Bravo.fr",
+      "source": "iptv-org",
+      "source_id": "Bravo.fr",
+      "type": "channel",
+      "title": "Bravo",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "NBCUniversal"
+      ],
+      "country": "FR",
+      "categories": [],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/2/22/Bravo_2024.svg/revision/latest?cb=20240508041547",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/2/22/Bravo_2024.svg/revision/latest?cb=20240508041547",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Bravo.nz",
       "source": "iptv-org",
       "source_id": "Bravo.nz",
@@ -422485,8 +422512,8 @@
       ],
       "launched": null,
       "website": "https://www.acontecerdelcibao.com/p/tv.html",
-      "logo_url": "https://imgur.com/a/k8rUQlm.jpg",
-      "poster_url": "https://imgur.com/a/k8rUQlm.jpg",
+      "logo_url": "https://i.imgur.com/vUWxvYw.jpeg",
+      "poster_url": "https://i.imgur.com/vUWxvYw.jpeg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -453242,6 +453269,36 @@
       }
     },
     {
+      "id": "iptv-org:DPWorldTour.uk",
+      "source": "iptv-org",
+      "source_id": "DPWorldTour.uk",
+      "type": "channel",
+      "title": "DP World Tour",
+      "alternative_names": [
+        "DP World Tour Channel"
+      ],
+      "network": null,
+      "owners": [
+        "C15 Studio"
+      ],
+      "country": "UK",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2025-01-31",
+      "website": "https://www.c15.studio/channels/dp-world-tour/",
+      "logo_url": "https://www.c15.studio/wp-content/uploads/2026/01/DP-World-Tour-Logo-Primary_White.svg",
+      "poster_url": "https://www.c15.studio/wp-content/uploads/2026/01/DP-World-Tour-Logo-Primary_White.svg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:DR1.dk",
       "source": "iptv-org",
       "source_id": "DR1.dk",
@@ -462897,21 +462954,21 @@
       }
     },
     {
-      "id": "iptv-org:eClutchLive2.ae",
+      "id": "iptv-org:eCLUTCHLive2.fr",
       "source": "iptv-org",
-      "source_id": "eClutchLive2.ae",
+      "source_id": "eCLUTCHLive2.fr",
       "type": "channel",
-      "title": "eClutch Live 2",
+      "title": "eCLUTCH Live 2",
       "alternative_names": [],
       "network": null,
       "owners": [
-        "eClutch"
+        "eCLUTCH"
       ],
-      "country": "AE",
+      "country": "FR",
       "categories": [
         "sports"
       ],
-      "launched": "2026-01-01",
+      "launched": "2025-05-14",
       "website": "https://eclutch.tv/",
       "logo_url": "https://cablevision.com.lb/Content/uploads/Channel/1768474196.png",
       "poster_url": "https://cablevision.com.lb/Content/uploads/Channel/1768474196.png",
@@ -710014,8 +710071,8 @@
       ],
       "launched": null,
       "website": "https://www.moonbug.com/channel",
-      "logo_url": "https://i.imgur.com/vZHtxQb.png",
-      "poster_url": "https://i.imgur.com/vZHtxQb.png",
+      "logo_url": "https://i.imgur.com/auecTS3.png",
+      "poster_url": "https://i.imgur.com/auecTS3.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -711821,6 +711878,37 @@
       "website": "https://mothersmediagh.com/",
       "logo_url": "https://i.imgur.com/6kNN3mG.png",
       "poster_url": "https://i.imgur.com/6kNN3mG.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:MotoGPChannel.uk",
+      "source": "iptv-org",
+      "source_id": "MotoGPChannel.uk",
+      "type": "channel",
+      "title": "MotoGP Channel",
+      "alternative_names": [
+        "MotoGP",
+        "Moto GP"
+      ],
+      "network": null,
+      "owners": [
+        "C15 Studio"
+      ],
+      "country": "UK",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2025-08-13",
+      "website": "https://www.c15.studio/channels/motogp/",
+      "logo_url": "https://www.c15.studio/wp-content/uploads/2026/01/MotoGP-Channel-Logo-WHT.svg",
+      "poster_url": "https://www.c15.studio/wp-content/uploads/2026/01/MotoGP-Channel-Logo-WHT.svg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -978233,6 +978321,39 @@
       }
     },
     {
+      "id": "iptv-org:STARRADIOSHOWTV.us",
+      "source": "iptv-org",
+      "source_id": "STARRADIOSHOWTV.us",
+      "type": "channel",
+      "title": "STAR RADIO SHOW TV",
+      "alternative_names": [
+        "Star Radio Show",
+        "Star Radio Show TV New York"
+      ],
+      "network": "STAR RADIO SHOW",
+      "owners": [
+        "Jose Santiago",
+        "Michy Santiago"
+      ],
+      "country": "US",
+      "categories": [
+        "music",
+        "entertainment"
+      ],
+      "launched": null,
+      "website": "https://starradioshow.com/",
+      "logo_url": "https://cbox.im/i/kE0Bz.png",
+      "poster_url": "https://cbox.im/i/kE0Bz.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:StarReligion.tz",
       "source": "iptv-org",
       "source_id": "StarReligion.tz",
@@ -1205156,6 +1205277,23 @@
       "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DHOOM_MUSIC/images/LOGO_HD/image.png",
       "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DHOOM_MUSIC/images/LOGO_HD/image.png",
       "group": "Music",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
+      "id": "iptv-org-in:DiscoveryScience.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "DiscoveryScience.in@SD",
+      "type": "channel",
+      "title": "Discovery Science (India) (576p)",
+      "logo_url": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
+      "poster_url": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
+      "group": "Science",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
