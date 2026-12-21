@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T21:52:27.782413+00:00",
+  "generated_at": "2026-12-21T06:00:16.862143+00:00",
   "source_count": 5,
-  "item_count": 36274,
+  "item_count": 36262,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31174
+    "channel": 31162
   },
   "sources": [
     {
@@ -23,12 +23,12 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30352
+      "count": 30339
     },
     {
       "name": "india_m3u",
       "status": "ok",
-      "count": 822
+      "count": 823
     },
     {
       "name": "tmdb_movies_tv_reviews",
@@ -240833,7 +240833,9 @@
         "Alizés"
       ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Robert Moy"
+      ],
       "country": "GP",
       "categories": [
         "general"
@@ -443315,6 +443317,59 @@
       }
     },
     {
+      "id": "iptv-org:DiscoveryScience.us",
+      "source": "iptv-org",
+      "source_id": "DiscoveryScience.us",
+      "type": "channel",
+      "title": "Discovery Science",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Skydance Corporation"
+      ],
+      "country": "US",
+      "categories": [
+        "science"
+      ],
+      "launched": null,
+      "website": "http://www.sciencechannel.com/",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [
+        {
+          "site": "epg.iptvx.one",
+          "site_name": "Discovery Science",
+          "language": "ru",
+          "sources": []
+        },
+        {
+          "site": "programetv.ro",
+          "site_name": "Discovery Science",
+          "language": "ro",
+          "sources": []
+        },
+        {
+          "site": "tvmusor.hu",
+          "site_name": "Discovery Science",
+          "language": "en",
+          "sources": []
+        },
+        {
+          "site": "webtv.delta.nl",
+          "site_name": "Discovery Science",
+          "language": "nl",
+          "sources": []
+        }
+      ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:DiscoveryScienceEurope.uk",
       "source": "iptv-org",
       "source_id": "DiscoveryScienceEurope.uk",
@@ -494155,37 +494210,6 @@
       }
     },
     {
-      "id": "iptv-org:FanDuelSportsNetworkDetroit.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkDetroit.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Detroit",
-      "alternative_names": [
-        "Bally Sports Detroit",
-        "Fox Sports Detroit"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1997-09-17",
-      "website": "http://fanduelsportsNetworknetwork.com/detroit",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/FanDuel_Sports_Network_Detroit_logo.svg",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/FanDuel_Sports_Network_Detroit_logo.svg",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FanDuelSportsNetworkDetroitExtra.us",
       "source": "iptv-org",
       "source_id": "FanDuelSportsNetworkDetroitExtra.us",
@@ -494206,38 +494230,6 @@
       "website": "http://fanduelsportsNetworknetwork.com/detroit",
       "logo_url": "https://i.imgur.com/FXw3v4u.png",
       "poster_url": "https://i.imgur.com/FXw3v4u.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkFlorida.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkFlorida.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Florida",
-      "alternative_names": [
-        "Bally Sports Florida",
-        "Fox Sports Florida",
-        "SportsChannel Florida"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1987-12-29",
-      "website": "https://fanduelsportsNetworknetwork.com/florida-sun/",
-      "logo_url": "https://i.imgur.com/V1XSgDr.png",
-      "poster_url": "https://i.imgur.com/V1XSgDr.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -494278,37 +494270,6 @@
       }
     },
     {
-      "id": "iptv-org:FanDuelSportsNetworkIndiana.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkIndiana.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Indiana",
-      "alternative_names": [
-        "Bally Sports Indiana",
-        "Fox Sports Indiana"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "2006-11-01",
-      "website": "https://fanduelsportsNetworknetwork.com/indiana/",
-      "logo_url": "https://i.imgur.com/HrtNQLu.png",
-      "poster_url": "https://i.imgur.com/HrtNQLu.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FanDuelSportsNetworkIndianaPlus.us",
       "source": "iptv-org",
       "source_id": "FanDuelSportsNetworkIndianaPlus.us",
@@ -494339,37 +494300,6 @@
       }
     },
     {
-      "id": "iptv-org:FanDuelSportsNetworkKansasCity.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkKansasCity.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Kansas City",
-      "alternative_names": [
-        "Bally Sports Kansas City",
-        "Fox Sports Kansas City"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "2008-03-31",
-      "website": "https://fanduelsportsNetworknetwork.com/kansas-city/",
-      "logo_url": "https://i.imgur.com/RKM4iKv.png",
-      "poster_url": "https://i.imgur.com/RKM4iKv.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FanDuelSportsNetworkKansasCityPlus.us",
       "source": "iptv-org",
       "source_id": "FanDuelSportsNetworkKansasCityPlus.us",
@@ -494390,38 +494320,6 @@
       "website": "https://fanduelsportsNetworknetwork.com/kansas-city/",
       "logo_url": "https://i.imgur.com/BjxESsw.png",
       "poster_url": "https://i.imgur.com/BjxESsw.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkMidwest.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkMidwest.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Midwest",
-      "alternative_names": [
-        "Bally Sports Midwest",
-        "Fox Sports Midwest",
-        "Prime Sports Midwest"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1989-11-01",
-      "website": "https://fanduelsportsNetworknetwork.com/midwest/",
-      "logo_url": "https://i.imgur.com/EjqmI1v.png",
-      "poster_url": "https://i.imgur.com/EjqmI1v.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -494642,38 +494540,6 @@
       }
     },
     {
-      "id": "iptv-org:FanDuelSportsNetworkNorth.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkNorth.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network North",
-      "alternative_names": [
-        "Bally Sports North",
-        "Fox Sports North",
-        "Midwest Sports Channel"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1989-03-01",
-      "website": "https://fanduelsportsNetworknetwork.com/north",
-      "logo_url": "https://i.imgur.com/VCy962a.png",
-      "poster_url": "https://i.imgur.com/VCy962a.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FanDuelSportsNetworkNorthExtra.us",
       "source": "iptv-org",
       "source_id": "FanDuelSportsNetworkNorthExtra.us",
@@ -494724,38 +494590,6 @@
       "website": "https://fanduelsportsNetworknetwork.com/north",
       "logo_url": "https://i.imgur.com/3YRyFMy.png",
       "poster_url": "https://i.imgur.com/3YRyFMy.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkOhio.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkOhio.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Ohio",
-      "alternative_names": [
-        "Bally Sports Ohio",
-        "Fox Sports Ohio",
-        "SportsChannel Ohio"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1989-02-09",
-      "website": "https://fanduelsportsNetworknetwork.com/ohio-greatlakes",
-      "logo_url": "https://i.imgur.com/dcNrFyg.png",
-      "poster_url": "https://i.imgur.com/dcNrFyg.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -494856,37 +494690,6 @@
       }
     },
     {
-      "id": "iptv-org:FanDuelSportsNetworkOklahoma.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkOklahoma.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Oklahoma",
-      "alternative_names": [
-        "Bally Sports Oklahoma",
-        "Fox Sports Oklahoma"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "2008-10-29",
-      "website": "https://fanduelsportsNetworknetwork.com/southwest/",
-      "logo_url": "https://i.imgur.com/iUZ7jIx.png",
-      "poster_url": "https://i.imgur.com/iUZ7jIx.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FanDuelSportsNetworkOklahomaPlus.us",
       "source": "iptv-org",
       "source_id": "FanDuelSportsNetworkOklahomaPlus.us",
@@ -494907,38 +494710,6 @@
       "website": "https://fanduelsportsNetworknetwork.com/southwest/",
       "logo_url": "https://i.imgur.com/MUfCsVE.png",
       "poster_url": "https://i.imgur.com/MUfCsVE.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoCal.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoCal.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network SoCal",
-      "alternative_names": [
-        "Bally Sports SoCal",
-        "Prime Ticket",
-        "Fox Sports West 2"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1997-01-27",
-      "website": "https://fanduelsportsNetworknetwork.com/west-socal/",
-      "logo_url": null,
-      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -494979,38 +494750,6 @@
       }
     },
     {
-      "id": "iptv-org:FanDuelSportsNetworkSouth.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouth.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network South",
-      "alternative_names": [
-        "Bally Sports South",
-        "Fox Sports South",
-        "SportSouth"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1990-08-29",
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/gU37xzJ.png",
-      "poster_url": "https://i.imgur.com/gU37xzJ.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FanDuelSportsNetworkSouthAlabama.us",
       "source": "iptv-org",
       "source_id": "FanDuelSportsNetworkSouthAlabama.us",
@@ -495031,39 +494770,6 @@
       "website": "https://fanduelsportsNetworknetwork.com/south/",
       "logo_url": "https://i.imgur.com/K0nmdtq.png",
       "poster_url": "https://i.imgur.com/K0nmdtq.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoutheast.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoutheast.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southeast",
-      "alternative_names": [
-        "Bally Sports Southeast",
-        "Fox Sports Southeast",
-        "SportSouth",
-        "Turner South"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "2006-10-13",
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/BUmngwB.png",
-      "poster_url": "https://i.imgur.com/BUmngwB.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -495524,39 +495230,6 @@
       }
     },
     {
-      "id": "iptv-org:FanDuelSportsNetworkSouthwest.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthwest.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southwest",
-      "alternative_names": [
-        "Bally Sports Southwest",
-        "Fox Sports Southwest",
-        "Prime Sports Southwest",
-        "Home Sports Entertainment"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1983-01-04",
-      "website": "https://fanduelsportsNetworknetwork.com/southwest/",
-      "logo_url": "https://i.imgur.com/fuGKMAP.png",
-      "poster_url": "https://i.imgur.com/fuGKMAP.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FanDuelSportsNetworkSouthwestArkansas.us",
       "source": "iptv-org",
       "source_id": "FanDuelSportsNetworkSouthwestArkansas.us",
@@ -495707,39 +495380,6 @@
       }
     },
     {
-      "id": "iptv-org:FanDuelSportsNetworkSun.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSun.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Sun",
-      "alternative_names": [
-        "Bally Sports Sun",
-        "Fox Sports Sun",
-        "Sun Sports",
-        "Sunshine Network"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1988-03-04",
-      "website": "https://fanduelsportsNetworknetwork.com/florida-sun/",
-      "logo_url": "https://i.imgur.com/TvrHLaH.png",
-      "poster_url": "https://i.imgur.com/TvrHLaH.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FanDuelSportsNetworkSunPlus.us",
       "source": "iptv-org",
       "source_id": "FanDuelSportsNetworkSunPlus.us",
@@ -495770,39 +495410,6 @@
       }
     },
     {
-      "id": "iptv-org:FanDuelSportsNetworkWest.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkWest.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network West",
-      "alternative_names": [
-        "Bally Sports West",
-        "Fox Sports West",
-        "Prime Sports West",
-        "Prime Ticket"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "1985-10-19",
-      "website": "https://fanduelsportsNetworknetwork.com/west-socal/",
-      "logo_url": "https://i.imgur.com/0s0Vc5X.png",
-      "poster_url": "https://i.imgur.com/0s0Vc5X.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FanDuelSportsNetworkWestPlus.us",
       "source": "iptv-org",
       "source_id": "FanDuelSportsNetworkWestPlus.us",
@@ -495823,37 +495430,6 @@
       "website": "https://fanduelsportsNetworknetwork.com/west-socal/",
       "logo_url": "https://i.imgur.com/FaMVqFa.png",
       "poster_url": "https://i.imgur.com/FaMVqFa.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkWisconsin.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkWisconsin.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Wisconsin",
-      "alternative_names": [
-        "Bally Sports Wisconsin",
-        "Fox Sports Wisconsin"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "2007-04-01",
-      "website": "https://fanduelsportsNetworknetwork.com/wisconsin",
-      "logo_url": "https://i.imgur.com/w7pVHNW.png",
-      "poster_url": "https://i.imgur.com/w7pVHNW.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -673944,7 +673520,9 @@
       "title": "Madras FM TV",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Jean Moutoussamy"
+      ],
       "country": "GP",
       "categories": [
         "music"
@@ -687834,6 +687412,34 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:MBCPluse.ae",
+      "source": "iptv-org",
+      "source_id": "MBCPluse.ae",
+      "type": "channel",
+      "title": "MBC+ e&",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "MBC Group"
+      ],
+      "country": "AE",
+      "categories": [
+        "general"
+      ],
+      "launched": "2017-04-01",
+      "website": "https://starzplay.com/ar/movies/mbc-etisalat/460049959967",
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/e/e3/AVODMBCPLUSELIFEHDY2023M-title-logo-en.png/revision/latest?cb=20261212205545",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/e/e3/AVODMBCPLUSELIFEHDY2023M-title-logo-en.png/revision/latest?cb=20261212205545",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -730527,7 +730133,9 @@
         "MyTV Caraïbes"
       ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Groupe Media Radio TV Caraïbes"
+      ],
       "country": "GP",
       "categories": [
         "general"
@@ -767935,34 +767543,6 @@
       }
     },
     {
-      "id": "iptv-org:NOTFM.gp",
-      "source": "iptv-org",
-      "source_id": "NOTFM.gp",
-      "type": "channel",
-      "title": "NOT' FM",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Open Media 1"
-      ],
-      "country": "GP",
-      "categories": [
-        "music"
-      ],
-      "launched": null,
-      "website": "https://notfm.fr/",
-      "logo_url": "https://i.imgur.com/89LI742.png",
-      "poster_url": "https://i.imgur.com/89LI742.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:NothingScripted.us",
       "source": "iptv-org",
       "source_id": "NothingScripted.us",
@@ -768319,6 +767899,34 @@
       "website": "https://notostv.gr/",
       "logo_url": "https://i.imgur.com/apYga7C.png",
       "poster_url": "https://i.imgur.com/apYga7C.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:NOTTV.gp",
+      "source": "iptv-org",
+      "source_id": "NOTTV.gp",
+      "type": "channel",
+      "title": "NOT'TV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Open Media 1"
+      ],
+      "country": "GP",
+      "categories": [
+        "music"
+      ],
+      "launched": null,
+      "website": "https://notfm.fr/",
+      "logo_url": "https://i.imgur.com/89LI742.png",
+      "poster_url": "https://i.imgur.com/89LI742.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -866189,37 +865797,28 @@
       }
     },
     {
-      "id": "iptv-org:RadioTicinoChannel.it",
+      "id": "iptv-org:RadioTicinoChannel.ch",
       "source": "iptv-org",
-      "source_id": "RadioTicinoChannel.it",
+      "source_id": "RadioTicinoChannel.ch",
       "type": "channel",
       "title": "Radio Ticino Channel",
       "alternative_names": [],
       "network": null,
-      "owners": [],
-      "country": "IT",
-      "categories": [],
+      "owners": [
+        "Radio Fiume Ticino SA"
+      ],
+      "country": "CH",
+      "categories": [
+        "music"
+      ],
       "launched": null,
-      "website": null,
+      "website": "https://radioticino.com/",
       "logo_url": "https://i.imgur.com/aY715xZ.png",
       "poster_url": "https://i.imgur.com/aY715xZ.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "teleboy.ch",
-          "site_name": "RADIO TICINO CHANNEL",
-          "language": "it",
-          "sources": []
-        },
-        {
-          "site": "tv.blue.ch",
-          "site_name": "Radio Ticino Channel",
-          "language": "it",
-          "sources": []
-        }
-      ],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -918678,7 +918277,9 @@
       "network": null,
       "owners": [],
       "country": "KR",
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "launched": "1991-12-09",
       "website": "https://www.sbs.co.kr/",
       "logo_url": "https://i.imgur.com/4LHX71N.png",
@@ -919089,7 +918690,9 @@
       "network": null,
       "owners": [],
       "country": "KR",
-      "categories": [],
+      "categories": [
+        "entertainment"
+      ],
       "launched": "2009-09-16",
       "website": "https://plus.sbs.co.kr/",
       "logo_url": "https://i.imgur.com/8pINOIM.png",
@@ -1036043,7 +1035646,9 @@
         "Télévision Marie-Galante"
       ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Association Le Ti Marie-Galantais"
+      ],
       "country": "GP",
       "categories": [
         "general"
@@ -1050406,10 +1050011,12 @@
       "title": "TMA",
       "alternative_names": [
         "Télévision Musicale Antillaise",
-        "TMA Caraibes"
+        "TMA Caraïbes"
       ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Daniel Dublin"
+      ],
       "country": "GP",
       "categories": [
         "music"
@@ -1207274,6 +1206881,23 @@
       "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV/images/LOGO_HD/image.png",
       "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV/images/LOGO_HD/image.png",
       "group": "News",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
+      "id": "iptv-org-in:IndiaTVAapKiAdalat.in@HD",
+      "source": "iptv-org India M3U",
+      "source_id": "IndiaTVAapKiAdalat.in@HD",
+      "type": "channel",
+      "title": "India TV Aap Ki Adalat (1080p) [Geo-blocked]",
+      "logo_url": "https://play-lh.googleusercontent.com/2IlBX3IQHna8g4g-56vwGWb14K38spcviIh3i7uJCJ32ydfhcKZdOsacgijPkPeerEA",
+      "poster_url": "https://play-lh.googleusercontent.com/2IlBX3IQHna8g4g-56vwGWb14K38spcviIh3i7uJCJ32ydfhcKZdOsacgijPkPeerEA",
+      "group": "Documentary;News",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
