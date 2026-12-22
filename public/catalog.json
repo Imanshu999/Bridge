@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T14:28:55.518349+00:00",
+  "generated_at": "2026-12-22T23:25:41.498424+00:00",
   "source_count": 5,
-  "item_count": 36269,
+  "item_count": 36256,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31169
+    "channel": 31156
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30346
+      "count": 30333
     },
     {
       "name": "india_m3u",
@@ -2255,6 +2255,42 @@
       }
     },
     {
+      "id": "cinemeta:series:tt37196475",
+      "source": "Cinemeta",
+      "source_id": "tt37196475",
+      "type": "series",
+      "title": "Frisco King",
+      "original_title": "Frisco King",
+      "overview": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
+      "release_date": null,
+      "year": "2027",
+      "rating": null,
+      "vote_count": null,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt37196475/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt37196475/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt37196475/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt37196475/img",
+      "detail_url": "https://www.imdb.com/title/tt37196475/",
+      "cast": [
+        "Jake Elliot Slaughter",
+        "Isabella Ecklund",
+        "Cosette Abinante"
+      ],
+      "crew": [],
+      "runtime": "40 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "cinemeta:series:tt26598805",
       "source": "Cinemeta",
       "source_id": "tt26598805",
@@ -3279,6 +3315,42 @@
       }
     },
     {
+      "id": "cinemeta:series:tt36881756",
+      "source": "Cinemeta",
+      "source_id": "tt36881756",
+      "type": "series",
+      "title": "Ted: The Animated Series",
+      "original_title": "Ted: The Animated Series",
+      "overview": null,
+      "release_date": null,
+      "year": "2026",
+      "rating": null,
+      "vote_count": null,
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt36881756/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt36881756/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt36881756/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt36881756/img",
+      "detail_url": "https://www.imdb.com/title/tt36881756/",
+      "cast": [
+        "Mark Wahlberg",
+        "Amanda Seyfried",
+        "Seth MacFarlane"
+      ],
+      "crew": [],
+      "runtime": "23 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "cinemeta:series:tt6151526",
       "source": "Cinemeta",
       "source_id": "tt6151526",
@@ -3890,80 +3962,6 @@
       ],
       "crew": [],
       "runtime": "22 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:series:tt14186672",
-      "source": "Cinemeta",
-      "source_id": "tt14186672",
-      "type": "series",
-      "title": "Landman",
-      "original_title": "Landman",
-      "overview": "A modern-day tale of fortune seeking in the world of West Texas oil rigs.",
-      "release_date": "2024-11-17T00:00:00.000Z",
-      "year": "2024",
-      "rating": 8.2,
-      "vote_count": null,
-      "genres": [
-        "Crime",
-        "Drama",
-        "Western"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt14186672/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt14186672/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt14186672/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt14186672/img",
-      "detail_url": "https://www.imdb.com/title/tt14186672/",
-      "cast": [
-        "Billy Bob Thornton",
-        "Ali Larter",
-        "Demi Moore"
-      ],
-      "crew": [],
-      "runtime": "55 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:series:tt1520211",
-      "source": "Cinemeta",
-      "source_id": "tt1520211",
-      "type": "series",
-      "title": "The Walking Dead",
-      "original_title": "The Walking Dead",
-      "overview": "Sheriff Deputy Rick Grimes wakes up from a coma to learn the world is in ruins and must lead a group of survivors to stay alive.",
-      "release_date": "2010-10-31T00:00:00.000Z",
-      "year": "2010",
-      "rating": 8.1,
-      "vote_count": null,
-      "genres": [
-        "Drama",
-        "Horror",
-        "Thriller"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt1520211/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt1520211/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt1520211/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt1520211/img",
-      "detail_url": "https://www.imdb.com/title/tt1520211/",
-      "cast": [
-        "Andrew Lincoln",
-        "Norman Reedus",
-        "Melissa McBride"
-      ],
-      "crew": [],
-      "runtime": "46 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -53640,7 +53638,7 @@
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/207329",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "season": "FALL",
       "season_year": 2026,
       "episodes_count": 12,
@@ -268008,8 +268006,8 @@
       ],
       "launched": "1997-02-03",
       "website": "https://www.arirang.com/",
-      "logo_url": "https://i.imgur.com/kk2MdNC.png",
-      "poster_url": "https://i.imgur.com/kk2MdNC.png",
+      "logo_url": "https://i.imgur.com/Asu5pE9.png",
+      "poster_url": "https://i.imgur.com/Asu5pE9.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -268114,142 +268112,6 @@
           "site": "vodafone.pt",
           "site_name": "Arirang TV",
           "language": "pt",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:ArirangUN.kr",
-      "source": "iptv-org",
-      "source_id": "ArirangUN.kr",
-      "type": "channel",
-      "title": "Arirang UN",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Korea International Broadcasting Foundation"
-      ],
-      "country": "KR",
-      "categories": [
-        "news"
-      ],
-      "launched": "2015-07-14",
-      "website": "https://www.arirang.com/",
-      "logo_url": "https://i.imgur.com/Jdy3WNm.png",
-      "poster_url": "https://i.imgur.com/Jdy3WNm.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "arirang.com",
-          "site_name": "UN",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:ArirangWorld.kr",
-      "source": "iptv-org",
-      "source_id": "ArirangWorld.kr",
-      "type": "channel",
-      "title": "Arirang World",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Korea International Broadcasting Foundation"
-      ],
-      "country": "KR",
-      "categories": [
-        "news"
-      ],
-      "launched": "1998-08-12",
-      "website": "https://www.arirang.com/",
-      "logo_url": "https://i.imgur.com/5Aoithj.png",
-      "poster_url": "https://i.imgur.com/5Aoithj.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "arirang.com",
-          "site_name": "WORLD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "canalplus.com",
-          "site_name": "ARIRANG TV",
-          "language": "fr",
-          "sources": []
-        },
-        {
-          "site": "m.tv.sms.cz",
-          "site_name": "Arirang",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "mncvision.id",
-          "site_name": "Arirang",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "mncvision.id",
-          "site_name": "Arirang",
-          "language": "id",
-          "sources": []
-        },
-        {
-          "site": "programtv.onet.pl",
-          "site_name": "Arirang TV",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "sat.tv",
-          "site_name": "Arirang World",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "sky.com",
-          "site_name": "Arirang HD",
-          "language": "de",
-          "sources": []
-        },
-        {
-          "site": "sky.com",
-          "site_name": "Arirang TV HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "teleboy.ch",
-          "site_name": "Arirang TV",
-          "language": "kr",
-          "sources": []
-        },
-        {
-          "site": "tv.blue.ch",
-          "site_name": "Arirang",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "tvtv.us",
-          "site_name": "Arirang World",
-          "language": "en",
           "sources": []
         }
       ],
@@ -375739,7 +375601,9 @@
         "ЦТВ"
       ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "TV Centr"
+      ],
       "country": "RU",
       "categories": [
         "general"
@@ -459600,11 +459464,11 @@
       }
     },
     {
-      "id": "iptv-org:DZBBTV71.ph",
+      "id": "iptv-org:DZBBSuperRadyo594.ph",
       "source": "iptv-org",
-      "source_id": "DZBBTV71.ph",
+      "source_id": "DZBBSuperRadyo594.ph",
       "type": "channel",
-      "title": "DZBB-TV 7.1",
+      "title": "DZBB Super Radyo 594",
       "alternative_names": [
         "GMA TV 7"
       ],
@@ -531516,7 +531380,9 @@
       "title": "Gloom Channel",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Faizal António"
+      ],
       "country": "MZ",
       "categories": [
         "culture"
@@ -532086,110 +531952,6 @@
         },
         {
           "site": "tvtv.us",
-          "site_name": "GMA Pinoy TV",
-          "language": "en",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:GMAPinoyTVAsiaPacific.ph",
-      "source": "iptv-org",
-      "source_id": "GMAPinoyTVAsiaPacific.ph",
-      "type": "channel",
-      "title": "GMA Pinoy TV Asia-Pacific",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "GMA Network Inc"
-      ],
-      "country": "PH",
-      "categories": [
-        "general"
-      ],
-      "launched": "2005-03-14",
-      "website": "http://www.gmanetwork.com/international",
-      "logo_url": "https://i.imgur.com/A6wa6vK.png",
-      "poster_url": "https://i.imgur.com/A6wa6vK.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "nowplayer.now.com",
-          "site_name": "GMA Pinoy TV",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "nowplayer.now.com",
-          "site_name": "GMA Pinoy TV",
-          "language": "zh",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:GMAPinoyTVMiddleEast.ph",
-      "source": "iptv-org",
-      "source_id": "GMAPinoyTVMiddleEast.ph",
-      "type": "channel",
-      "title": "GMA Pinoy TV Middle East",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "GMA Network Inc"
-      ],
-      "country": "PH",
-      "categories": [
-        "general"
-      ],
-      "launched": "2005-03-14",
-      "website": "http://www.gmanetwork.com/international",
-      "logo_url": "https://i.imgur.com/UvWAqDM.png",
-      "poster_url": "https://i.imgur.com/UvWAqDM.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:GMAPinoyTVUSACanada.ph",
-      "source": "iptv-org",
-      "source_id": "GMAPinoyTVUSACanada.ph",
-      "type": "channel",
-      "title": "GMA Pinoy TV USA & Canada",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "GMA Network Inc"
-      ],
-      "country": "PH",
-      "categories": [
-        "general"
-      ],
-      "launched": "2005-03-14",
-      "website": "http://www.gmanetwork.com/international",
-      "logo_url": "https://i.imgur.com/nWbJCc0.png",
-      "poster_url": "https://i.imgur.com/nWbJCc0.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "streamingtvguides.com",
           "site_name": "GMA Pinoy TV",
           "language": "en",
           "sources": []
@@ -533721,34 +533483,6 @@
       }
     },
     {
-      "id": "iptv-org:GODTV.au",
-      "source": "iptv-org",
-      "source_id": "GODTV.au",
-      "type": "channel",
-      "title": "GOD TV",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Angel Christian Television Trust"
-      ],
-      "country": "AU",
-      "categories": [
-        "religious"
-      ],
-      "launched": "2005-01-01",
-      "website": "https://www.god.tv/live-au/",
-      "logo_url": "https://i.imgur.com/hW4g2oe.png",
-      "poster_url": "https://i.imgur.com/hW4g2oe.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:GODTV.uk",
       "source": "iptv-org",
       "source_id": "GODTV.uk",
@@ -533820,62 +533554,6 @@
           "sources": []
         }
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:GODTVAfrica.za",
-      "source": "iptv-org",
-      "source_id": "GODTVAfrica.za",
-      "type": "channel",
-      "title": "GOD TV Africa",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Angel Christian Television Trust"
-      ],
-      "country": "ZA",
-      "categories": [
-        "religious"
-      ],
-      "launched": "2002-05-31",
-      "website": "https://www.god.tv/",
-      "logo_url": "https://i.imgur.com/hW4g2oe.png",
-      "poster_url": "https://i.imgur.com/hW4g2oe.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:GODTVAsia.uk",
-      "source": "iptv-org",
-      "source_id": "GODTVAsia.uk",
-      "type": "channel",
-      "title": "GOD TV Asia",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Angel Christian Television Trust"
-      ],
-      "country": "UK",
-      "categories": [
-        "religious"
-      ],
-      "launched": "1995-01-01",
-      "website": "https://www.god.tv/",
-      "logo_url": "https://i.imgur.com/hW4g2oe.png",
-      "poster_url": "https://i.imgur.com/hW4g2oe.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -660304,15 +659982,19 @@
       "source_id": "LimpopoChannel.mz",
       "type": "channel",
       "title": "Limpopo Channel",
-      "alternative_names": [],
+      "alternative_names": [
+        "Limpopo TV"
+      ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Alberto Niquice"
+      ],
       "country": "MZ",
       "categories": [
         "general"
       ],
       "launched": null,
-      "website": null,
+      "website": "https://limpopochanneltv.co.mz/",
       "logo_url": "https://i.imgur.com/FO4I2rj.png",
       "poster_url": "https://i.imgur.com/FO4I2rj.png",
       "backdrop_url": null,
@@ -719782,7 +719464,8 @@
       ],
       "network": null,
       "owners": [
-        "MTV Entertainment Group"
+        "Viacom International Inc.",
+        "Paramount Skydance Corporation"
       ],
       "country": "US",
       "categories": [
@@ -964889,8 +964572,8 @@
       "categories": [],
       "launched": null,
       "website": "https://canalspacela.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Space_logo_2013.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Space_logo_2013.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -993648,7 +993331,7 @@
       "categories": [
         "news"
       ],
-      "launched": null,
+      "launched": "2014-03-18",
       "website": "https://stv.co.mz/",
       "logo_url": "https://i.imgur.com/Enr4sz7.png",
       "poster_url": "https://i.imgur.com/Enr4sz7.png",
@@ -1040434,182 +1040117,23 @@
       }
     },
     {
-      "id": "iptv-org:TheFilipinoChannelAsia.us",
+      "id": "iptv-org:TheFilipinoChannel.ph",
       "source": "iptv-org",
-      "source_id": "TheFilipinoChannelAsia.us",
+      "source_id": "TheFilipinoChannel.ph",
       "type": "channel",
-      "title": "The Filipino Channel Asia",
+      "title": "The Filipino Channel",
       "alternative_names": [
         "TFC"
       ],
       "network": null,
-      "owners": [],
-      "country": "US",
-      "categories": [],
-      "launched": null,
-      "website": "https://mytfc.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "nowplayer.now.com",
-          "site_name": "TFC",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "nowplayer.now.com",
-          "site_name": "TFC",
-          "language": "zh",
-          "sources": []
-        },
-        {
-          "site": "nzxmltv.com",
-          "site_name": "TFC",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "singtel.com",
-          "site_name": "The Filipino Channel",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "sky.co.nz",
-          "site_name": "The Filipino Channel",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "starhubtvplus.com",
-          "site_name": "The Filipino Channel HD",
-          "language": "en",
-          "sources": []
-        },
-        {
-          "site": "starhubtvplus.com",
-          "site_name": "The Filipino Channel",
-          "language": "zh",
-          "sources": []
-        }
+      "owners": [
+        "ABS-CBN Corporation"
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:TheFilipinoChannelEurope.us",
-      "source": "iptv-org",
-      "source_id": "TheFilipinoChannelEurope.us",
-      "type": "channel",
-      "title": "The Filipino Channel Europe",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "US",
-      "categories": [],
-      "launched": null,
-      "website": "https://mytfc.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:TheFilipinoChannelGuam.us",
-      "source": "iptv-org",
-      "source_id": "TheFilipinoChannelGuam.us",
-      "type": "channel",
-      "title": "The Filipino Channel Guam",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "US",
-      "categories": [],
-      "launched": null,
-      "website": "https://mytfc.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:TheFilipinoChannelJapan.jp",
-      "source": "iptv-org",
-      "source_id": "TheFilipinoChannelJapan.jp",
-      "type": "channel",
-      "title": "The Filipino Channel Japan",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "JP",
-      "categories": [],
-      "launched": null,
-      "website": "https://mytfc.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:TheFilipinoChannelMiddleEast.us",
-      "source": "iptv-org",
-      "source_id": "TheFilipinoChannelMiddleEast.us",
-      "type": "channel",
-      "title": "The Filipino Channel Middle East",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "US",
-      "categories": [],
-      "launched": null,
-      "website": "https://mytfc.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:TheFilipinoChannelNorthAmerica.us",
-      "source": "iptv-org",
-      "source_id": "TheFilipinoChannelNorthAmerica.us",
-      "type": "channel",
-      "title": "The Filipino Channel North America",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "US",
-      "categories": [],
-      "launched": null,
+      "country": "PH",
+      "categories": [
+        "general"
+      ],
+      "launched": "1994-09-24",
       "website": "https://mytfc.com/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
       "poster_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
@@ -1088329,7 +1087853,8 @@
       ],
       "network": null,
       "owners": [
-        "Government of Moscow"
+        "Government of Moscow",
+        "TV Centr"
       ],
       "country": "RU",
       "categories": [],
@@ -1088429,8 +1087954,7 @@
       ],
       "network": null,
       "owners": [
-        "ТВ Центр International",
-        "ТВЦ"
+        "TV Centr"
       ],
       "country": "RU",
       "categories": [],
@@ -1201741,7 +1201265,7 @@
       ],
       "network": null,
       "owners": [
-        "Zvezda",
+        "Russian Ministry of Defence",
         "Red Media"
       ],
       "country": "RU",
