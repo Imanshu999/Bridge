@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T14:12:30.658624+00:00",
+  "generated_at": "2026-12-23T23:22:19.485933+00:00",
   "source_count": 5,
-  "item_count": 36258,
+  "item_count": 36266,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31158
+    "channel": 31166
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30333
+      "count": 30341
     },
     {
       "name": "india_m3u",
@@ -1129,6 +1129,48 @@
       }
     },
     {
+      "id": "cinemeta:movie:tt36408401",
+      "source": "Cinemeta",
+      "source_id": "tt36408401",
+      "type": "movie",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "original_title": "The Further Mis-Adventures of Cliff Booth",
+      "overview": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
+      "release_date": "2026-12-23T00:00:00.000Z",
+      "year": "2026",
+      "rating": null,
+      "vote_count": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt36408401/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt36408401/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt36408401/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt36408401/img",
+      "detail_url": "https://www.imdb.com/title/tt36408401/",
+      "cast": [
+        "Brad Pitt",
+        "Timothy Olyphant",
+        "Elizabeth Debicki"
+      ],
+      "crew": [
+        {
+          "name": "David Fincher",
+          "job": "Director"
+        }
+      ],
+      "runtime": "141 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "cinemeta:movie:tt6611324",
       "source": "Cinemeta",
       "source_id": "tt6611324",
@@ -2095,47 +2137,6 @@
       ],
       "runtime": "179 min",
       "country": "New Zealand, United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt34374553",
-      "source": "Cinemeta",
-      "source_id": "tt34374553",
-      "type": "movie",
-      "title": "Victorian Psycho",
-      "original_title": "Victorian Psycho",
-      "overview": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new gove...",
-      "release_date": "2026-11-13T00:00:00.000Z",
-      "year": "2026",
-      "rating": 6.1,
-      "vote_count": null,
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt34374553/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt34374553/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt34374553/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt34374553/img",
-      "detail_url": "https://www.imdb.com/title/tt34374553/",
-      "cast": [
-        "Maika Monroe",
-        "Jason Isaacs",
-        "Thomasin McKenzie"
-      ],
-      "crew": [
-        {
-          "name": "Zachary Wigon",
-          "job": "Director"
-        }
-      ],
-      "runtime": "102 min",
-      "country": "United Kingdom, Ireland, United States",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -80482,7 +80483,7 @@
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/172192",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "season": "FALL",
       "season_year": 2026,
       "episodes_count": 12,
@@ -167662,7 +167663,7 @@
       "status": "NOT_YET_RELEASED",
       "season": "WINTER",
       "season_year": 2027,
-      "episodes_count": null,
+      "episodes_count": 13,
       "episode_duration_minutes": null,
       "reviews": [],
       "review_count": null,
@@ -207582,31 +207583,31 @@
       }
     },
     {
-      "id": "iptv-org:1Plus2.lv",
+      "id": "iptv-org:1Plus2.ee",
       "source": "iptv-org",
-      "source_id": "1Plus2.lv",
+      "source_id": "1Plus2.ee",
       "type": "channel",
       "title": "1+2",
-      "alternative_names": [],
+      "alternative_names": [
+        "1+2 international"
+      ],
       "network": null,
-      "owners": [],
-      "country": "LV",
-      "categories": [],
-      "launched": null,
+      "owners": [
+        "Gazprom Media",
+        " Global Media"
+      ],
+      "country": "EE",
+      "categories": [
+        "entertainment"
+      ],
+      "launched": "2020-10-01",
       "website": null,
       "logo_url": "https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512",
       "poster_url": "https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "epg.iptvx.one",
-          "site_name": "1+2",
-          "language": "ru",
-          "sources": []
-        }
-      ],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -214094,6 +214095,32 @@
       }
     },
     {
+      "id": "iptv-org:5Kids.eg",
+      "source": "iptv-org",
+      "source_id": "5Kids.eg",
+      "type": "channel",
+      "title": "5Kids",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "EG",
+      "categories": [
+        "kids"
+      ],
+      "launched": "2025-08-14",
+      "website": null,
+      "logo_url": "https://yt3.googleusercontent.com/kwloDgpPvjmoShr8MBzLcHFyc8uKqMkTyjqJPCIli-oidbNH-r9fQusRLNxjtd-3_QAsaFeQuQ=s900-c-k-c0x00ffffff-no-rj",
+      "poster_url": "https://yt3.googleusercontent.com/kwloDgpPvjmoShr8MBzLcHFyc8uKqMkTyjqJPCIli-oidbNH-r9fQusRLNxjtd-3_QAsaFeQuQ=s900-c-k-c0x00ffffff-no-rj",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:5Live.il",
       "source": "iptv-org",
       "source_id": "5Live.il",
@@ -214168,6 +214195,32 @@
       "website": "https://www.ntv.ru/serial/5_minut_tishiny",
       "logo_url": "https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg",
       "poster_url": "https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:5Movies.eg",
+      "source": "iptv-org",
+      "source_id": "5Movies.eg",
+      "type": "channel",
+      "title": "5Movies",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "EG",
+      "categories": [
+        "movies"
+      ],
+      "launched": "2026-07-16",
+      "website": null,
+      "logo_url": "https://yt3.googleusercontent.com/NqW6zBD8Ji9rIrGzc05_3YcTH2zXG_6rAz2zHQrsVHMA04ScHKSsKGrz--_PjjfOO3rbhC1zag=s900-c-k-c0x00ffffff-no-rj",
+      "poster_url": "https://yt3.googleusercontent.com/NqW6zBD8Ji9rIrGzc05_3YcTH2zXG_6rAz2zHQrsVHMA04ScHKSsKGrz--_PjjfOO3rbhC1zag=s900-c-k-c0x00ffffff-no-rj",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -293655,6 +293708,7 @@
       "alternative_names": [],
       "network": null,
       "owners": [
+        "BBC",
         "MG Alba"
       ],
       "country": "UK",
@@ -311900,6 +311954,32 @@
       "website": null,
       "logo_url": "https://i.imgur.com/7OD7YhQ.png",
       "poster_url": "https://i.imgur.com/7OD7YhQ.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:BigBrotherVIP1LIVE.al",
+      "source": "iptv-org",
+      "source_id": "BigBrotherVIP1LIVE.al",
+      "type": "channel",
+      "title": "Big Brother VIP 1 LIVE",
+      "alternative_names": [],
+      "network": "Digitalb",
+      "owners": [
+        "Digitalb"
+      ],
+      "country": "AL",
+      "categories": [],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://bbvipalbania.cc/img/eye.svg",
+      "poster_url": "https://bbvipalbania.cc/img/eye.svg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -387716,6 +387796,32 @@
       }
     },
     {
+      "id": "iptv-org:Cine5TV.tr",
+      "source": "iptv-org",
+      "source_id": "Cine5TV.tr",
+      "type": "channel",
+      "title": "Cine 5 TV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "TR",
+      "categories": [
+        "general"
+      ],
+      "launched": null,
+      "website": "https://www.cine5tv.com/",
+      "logo_url": "https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png",
+      "poster_url": "https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Cine666byPlutoTV.de",
       "source": "iptv-org",
       "source_id": "Cine666byPlutoTV.de",
@@ -442692,6 +442798,34 @@
       }
     },
     {
+      "id": "iptv-org:DiscoveryKids.ec",
+      "source": "iptv-org",
+      "source_id": "DiscoveryKids.ec",
+      "type": "channel",
+      "title": "Discovery Kids",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Skydance Corporation"
+      ],
+      "country": "EC",
+      "categories": [
+        "kids"
+      ],
+      "launched": null,
+      "website": "http://www.discoverykidsplus.com/",
+      "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+      "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:DiscoveryKids.in",
       "source": "iptv-org",
       "source_id": "DiscoveryKids.in",
@@ -488049,7 +488183,9 @@
       "title": "Eurovision Sport",
       "alternative_names": [],
       "network": null,
-      "owners": [],
+      "owners": [
+        "European Broadcasting Union"
+      ],
       "country": "UK",
       "categories": [
         "sports"
@@ -657125,6 +657261,32 @@
       }
     },
     {
+      "id": "iptv-org:LibyaTripoly.ly",
+      "source": "iptv-org",
+      "source_id": "LibyaTripoly.ly",
+      "type": "channel",
+      "title": "Libya Tripoly",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "LY",
+      "categories": [
+        "news"
+      ],
+      "launched": "2026-08-15",
+      "website": null,
+      "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpfoMImVkp9l_fD6h4MFmkl7w6hJSPC-1DtwozmpNRDti5HLQKNJPrIF6W&s=10",
+      "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpfoMImVkp9l_fD6h4MFmkl7w6hJSPC-1DtwozmpNRDti5HLQKNJPrIF6W&s=10",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:LiceumTV.hu",
       "source": "iptv-org",
       "source_id": "LiceumTV.hu",
@@ -665055,6 +665217,32 @@
       "website": "https://lookuptv.co.ke/",
       "logo_url": "https://i.imgur.com/SKkulCM.jpg",
       "poster_url": "https://i.imgur.com/SKkulCM.jpg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:LooLooKidsTV.ro",
+      "source": "iptv-org",
+      "source_id": "LooLooKidsTV.ro",
+      "type": "channel",
+      "title": "LooLoo Kids TV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "RO",
+      "categories": [
+        "kids"
+      ],
+      "launched": "2023-05-01",
+      "website": "https://tv.loolookids.com/",
+      "logo_url": "https://tv.loolookids.com/assets/identity/logo.png",
+      "poster_url": "https://tv.loolookids.com/assets/identity/logo.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -690539,6 +690727,34 @@
       "website": "https://antenaplay.ro/live/medicool-tv",
       "logo_url": "https://i.imgur.com/Xe7x1k2.png",
       "poster_url": "https://i.imgur.com/Xe7x1k2.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:MedikaTV.ro",
+      "source": "iptv-org",
+      "source_id": "MedikaTV.ro",
+      "type": "channel",
+      "title": "Medika TV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Clever Group"
+      ],
+      "country": "RO",
+      "categories": [
+        "lifestyle"
+      ],
+      "launched": "2018-10-22",
+      "website": "https://www.medikatv.ro/",
+      "logo_url": "https://www.medikatv.ro/wp-content/uploads/2023/08/logo-medikatv.jpg",
+      "poster_url": "https://www.medikatv.ro/wp-content/uploads/2023/08/logo-medikatv.jpg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -940326,8 +940542,8 @@
       ],
       "launched": "2011-03-01",
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/en/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -940463,8 +940679,8 @@
       ],
       "launched": null,
       "website": "https://tg24.sky.it/spettacolo/skycinema/home.html",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/en/1/14/Sky_Cinema_Drama_-_2021_logo.svg",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/14/Sky_Cinema_Drama_-_2021_logo.svg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -942809,8 +943025,8 @@
       "categories": [],
       "launched": "2021-07-01",
       "website": "https://www.sky.it/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sky_Investigation_-_Logo_2021.svg",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sky_Investigation_-_Logo_2021.svg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
