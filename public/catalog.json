@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T23:22:19.485933+00:00",
+  "generated_at": "2026-12-24T06:31:25.264128+00:00",
   "source_count": 5,
   "item_count": 36266,
   "counts": {
@@ -1129,48 +1129,6 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt36408401",
-      "source": "Cinemeta",
-      "source_id": "tt36408401",
-      "type": "movie",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "original_title": "The Further Mis-Adventures of Cliff Booth",
-      "overview": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
-      "release_date": "2026-12-23T00:00:00.000Z",
-      "year": "2026",
-      "rating": null,
-      "vote_count": null,
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt36408401/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt36408401/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt36408401/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt36408401/img",
-      "detail_url": "https://www.imdb.com/title/tt36408401/",
-      "cast": [
-        "Brad Pitt",
-        "Timothy Olyphant",
-        "Elizabeth Debicki"
-      ],
-      "crew": [
-        {
-          "name": "David Fincher",
-          "job": "Director"
-        }
-      ],
-      "runtime": "141 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "cinemeta:movie:tt6611324",
       "source": "Cinemeta",
       "source_id": "tt6611324",
@@ -2137,6 +2095,47 @@
       ],
       "runtime": "179 min",
       "country": "New Zealand, United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt34374553",
+      "source": "Cinemeta",
+      "source_id": "tt34374553",
+      "type": "movie",
+      "title": "Victorian Psycho",
+      "original_title": "Victorian Psycho",
+      "overview": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new gove...",
+      "release_date": "2026-11-13T00:00:00.000Z",
+      "year": "2026",
+      "rating": 6.1,
+      "vote_count": null,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt34374553/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt34374553/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt34374553/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt34374553/img",
+      "detail_url": "https://www.imdb.com/title/tt34374553/",
+      "cast": [
+        "Maika Monroe",
+        "Jason Isaacs",
+        "Thomasin McKenzie"
+      ],
+      "crew": [
+        {
+          "name": "Zachary Wigon",
+          "job": "Director"
+        }
+      ],
+      "runtime": "102 min",
+      "country": "United Kingdom, Ireland, United States",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -177652,7 +177651,7 @@
         "Supernatural",
         "Thriller"
       ],
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206874-dGqGJ00CHk7Q.png",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206874-I8qWXitOSEP0.png",
       "backdrop_url": null,
       "banner_url": null,
       "logo_url": null,
@@ -177661,7 +177660,7 @@
       "status": "NOT_YET_RELEASED",
       "season": "WINTER",
       "season_year": 2027,
-      "episodes_count": null,
+      "episodes_count": 14,
       "episode_duration_minutes": null,
       "reviews": [],
       "review_count": null,
@@ -179179,8 +179178,8 @@
       "detail_url": "https://anilist.co/anime/213131",
       "format": "TV",
       "status": "NOT_YET_RELEASED",
-      "season": null,
-      "season_year": null,
+      "season": "SPRING",
+      "season_year": 2027,
       "episodes_count": null,
       "episode_duration_minutes": null,
       "reviews": [],
