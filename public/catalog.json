@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T13:34:20.158912+00:00",
+  "generated_at": "2026-12-26T22:14:18.069325+00:00",
   "source_count": 5,
-  "item_count": 36272,
+  "item_count": 36274,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31172
+    "channel": 31174
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30345
+      "count": 30347
     },
     {
       "name": "india_m3u",
@@ -3137,6 +3137,46 @@
       }
     },
     {
+      "id": "cinemeta:series:tt36634761",
+      "source": "Cinemeta",
+      "source_id": "tt36634761",
+      "type": "series",
+      "title": "Unaccustomed Earth",
+      "original_title": "Unaccustomed Earth",
+      "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+      "release_date": null,
+      "year": "2026",
+      "rating": 6.1,
+      "vote_count": null,
+      "genres": [
+        "Drama"
+      ],
+      "poster_url": "https://live.metahub.space/poster/small/tt36634761/img",
+      "backdrop_url": "https://live.metahub.space/background/medium/tt36634761/img",
+      "banner_url": "https://live.metahub.space/background/medium/tt36634761/img",
+      "logo_url": "https://live.metahub.space/logo/medium/tt36634761/img",
+      "detail_url": "https://www.imdb.com/title/tt36634761/",
+      "cast": [
+        "Freida Pinto",
+        "Siddharth",
+        "Indraneil Sengupta"
+      ],
+      "crew": [
+        {
+          "name": "Ritesh Batra",
+          "job": "Director"
+        }
+      ],
+      "runtime": null,
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "cinemeta:series:tt27497448",
       "source": "Cinemeta",
       "source_id": "tt27497448",
@@ -3933,41 +3973,6 @@
       "crew": [],
       "runtime": "58 min",
       "country": "Canada, United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:series:tt0386676",
-      "source": "Cinemeta",
-      "source_id": "tt0386676",
-      "type": "series",
-      "title": "The Office",
-      "original_title": "The Office",
-      "overview": "A mockumentary on a group of typical office workers, where the workday consists of ego clashes, inappropriate behavior, tedium and romance.",
-      "release_date": "2005-03-24T00:00:00.000Z",
-      "year": "2005",
-      "rating": 9.0,
-      "vote_count": null,
-      "genres": [
-        "Comedy"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0386676/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0386676/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0386676/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0386676/img",
-      "detail_url": "https://www.imdb.com/title/tt0386676/",
-      "cast": [
-        "Steve Carell",
-        "Jenna Fischer",
-        "John Krasinski"
-      ],
-      "crew": [],
-      "runtime": "22 min",
-      "country": "United States",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -28864,7 +28869,7 @@
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/195604",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "season": "FALL",
       "season_year": 2026,
       "episodes_count": 13,
@@ -51021,7 +51026,7 @@
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/191656",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "season": "FALL",
       "season_year": 2026,
       "episodes_count": 12,
@@ -137349,8 +137354,8 @@
         "Supernatural"
       ],
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203880-lnruKftb27Nr.png",
-      "backdrop_url": null,
-      "banner_url": null,
+      "backdrop_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203880-AYGSndecoh69.jpg",
+      "banner_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203880-AYGSndecoh69.jpg",
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/203880",
       "format": "TV",
@@ -154535,7 +154540,7 @@
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/199007",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "season": "FALL",
       "season_year": 2026,
       "episodes_count": 12,
@@ -193259,7 +193264,7 @@
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/203473",
       "format": "TV",
-      "status": "RELEASING",
+      "status": "FINISHED",
       "season": "FALL",
       "season_year": 2026,
       "episodes_count": 12,
@@ -207608,8 +207613,8 @@
       ],
       "launched": "2020-10-01",
       "website": null,
-      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512",
-      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/d/d9/1%2B2.svg/revision/latest/scale-to-width-down/512",
+      "logo_url": "https://i.ibb.co/k2v2v9TM/1-2-2023.png",
+      "poster_url": "https://i.ibb.co/k2v2v9TM/1-2-2023.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -218903,39 +218908,6 @@
       }
     },
     {
-      "id": "iptv-org:A7TV.ro",
-      "source": "iptv-org",
-      "source_id": "A7TV.ro",
-      "type": "channel",
-      "title": "A7TV",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "RO",
-      "categories": [
-        "general"
-      ],
-      "launched": null,
-      "website": "https://www.a7tv.ro/",
-      "logo_url": "https://i.imgur.com/RmFg8BN.png",
-      "poster_url": "https://i.imgur.com/RmFg8BN.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "programetv.ro",
-          "site_name": "A7TV",
-          "language": "ro",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:AABCTV.us",
       "source": "iptv-org",
       "source_id": "AABCTV.us",
@@ -220152,36 +220124,6 @@
       "website": "https://www.abante.com.ph/",
       "logo_url": "https://i.imgur.com/1h0XQlb.png",
       "poster_url": "https://i.imgur.com/1h0XQlb.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:AbanteTV.ph",
-      "source": "iptv-org",
-      "source_id": "AbanteTV.ph",
-      "type": "channel",
-      "title": "Abante TV",
-      "alternative_names": [
-        "Abante TeleTabloid"
-      ],
-      "network": null,
-      "owners": [
-        "Prage Management Corporation"
-      ],
-      "country": "PH",
-      "categories": [
-        "news"
-      ],
-      "launched": "2024-10-01",
-      "website": "https://www.abante.com.ph/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Abante_masthead.svg",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Abante_masthead.svg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -249806,6 +249748,34 @@
       }
     },
     {
+      "id": "iptv-org:AMC.bo",
+      "source": "iptv-org",
+      "source_id": "AMC.bo",
+      "type": "channel",
+      "title": "AMC",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "AMC Global Media"
+      ],
+      "country": "BO",
+      "categories": [
+        "movies"
+      ],
+      "launched": null,
+      "website": "http://www.amctv.la/",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:AMC.us",
       "source": "iptv-org",
       "source_id": "AMC.us",
@@ -263943,6 +263913,32 @@
       "website": "https://www.arabel.fm/",
       "logo_url": "https://www.arabel.fm/wp-content/uploads/2021/10/Logo-AraBel.png",
       "poster_url": "https://www.arabel.fm/wp-content/uploads/2021/10/Logo-AraBel.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:arabi.lb",
+      "source": "iptv-org",
+      "source_id": "arabi.lb",
+      "type": "channel",
+      "title": "arab-i",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "LB",
+      "categories": [
+        "news"
+      ],
+      "launched": "2026-12-15",
+      "website": null,
+      "logo_url": "https://pbs.twimg.com/profile_images/2114798118050902016/AU-bDt2g_400x400.jpg",
+      "poster_url": "https://pbs.twimg.com/profile_images/2114798118050902016/AU-bDt2g_400x400.jpg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -323296,7 +323292,7 @@
         "entertainment",
         "lifestyle"
       ],
-      "launched": "1997-10-17",
+      "launched": "2024-09-01",
       "website": "https://citytvplus.ca/brands/bravo",
       "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png",
       "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png",
@@ -365420,6 +365416,34 @@
       }
     },
     {
+      "id": "iptv-org:Cartoonito.co",
+      "source": "iptv-org",
+      "source_id": "Cartoonito.co",
+      "type": "channel",
+      "title": "Cartoonito",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Skydance Corporation"
+      ],
+      "country": "CO",
+      "categories": [
+        "kids"
+      ],
+      "launched": null,
+      "website": "https://cartoonitola.com/",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:Cartoonito.it",
       "source": "iptv-org",
       "source_id": "Cartoonito.it",
@@ -371605,7 +371629,9 @@
       "source_id": "CBSSportsGolazoNetwork.us",
       "type": "channel",
       "title": "CBS Sports Golazo Network",
-      "alternative_names": [],
+      "alternative_names": [
+        "Golazo Network"
+      ],
       "network": "CBS Sports",
       "owners": [
         "CBS Broadcasting Inc.",
@@ -386971,6 +386997,34 @@
       "website": "https://www.christmandate.or.tz/cm-tv",
       "logo_url": "https://i.imgur.com/QVehzSy.jpg",
       "poster_url": "https://i.imgur.com/QVehzSy.jpg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:ChristmasMagic.ro",
+      "source": "iptv-org",
+      "source_id": "ChristmasMagic.ro",
+      "type": "channel",
+      "title": "Christmas Magic",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Antena TV Group"
+      ],
+      "country": "RO",
+      "categories": [
+        "movies"
+      ],
+      "launched": null,
+      "website": "https://antenaplay.ro/live/christmas-magic",
+      "logo_url": "https://assets.antenaplay.ro/2026/11/26/oefLYSiJ1WU7E06MZBin.png",
+      "poster_url": "https://assets.antenaplay.ro/2026/11/26/oefLYSiJ1WU7E06MZBin.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -430868,32 +430922,6 @@
       }
     },
     {
-      "id": "iptv-org:DCN.us",
-      "source": "iptv-org",
-      "source_id": "DCN.us",
-      "type": "channel",
-      "title": "DCN",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "US",
-      "categories": [
-        "general"
-      ],
-      "launched": null,
-      "website": "https://video.oct.dc.gov/DCN/jw.html",
-      "logo_url": "https://i.imgur.com/DIau0GB.png",
-      "poster_url": "https://i.imgur.com/DIau0GB.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:dctptv.de",
       "source": "iptv-org",
       "source_id": "dctptv.de",
@@ -435079,6 +435107,35 @@
       "website": "https://demos.com.ar/",
       "logo_url": "https://i.imgur.com/Z5rgmdP.png",
       "poster_url": "https://i.imgur.com/Z5rgmdP.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:DEMTV.uk",
+      "source": "iptv-org",
+      "source_id": "DEMTV.uk",
+      "type": "channel",
+      "title": "DEM TV",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Dem Medya"
+      ],
+      "country": "UK",
+      "categories": [
+        "music",
+        "culture"
+      ],
+      "launched": null,
+      "website": "https://tvdem.com",
+      "logo_url": "https://stream.tvdem.com/dem-tv.png",
+      "poster_url": "https://stream.tvdem.com/dem-tv.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -447324,7 +447381,9 @@
       "source_id": "DistrictofColumbiaNetwork.us",
       "type": "channel",
       "title": "District of Columbia Network",
-      "alternative_names": [],
+      "alternative_names": [
+        "DCN"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
@@ -447333,8 +447392,8 @@
       ],
       "launched": null,
       "website": "https://entertainment.dc.gov/page/district-columbia-network-dcn",
-      "logo_url": "https://i.imgur.com/GGZ8BQ8.png",
-      "poster_url": "https://i.imgur.com/GGZ8BQ8.png",
+      "logo_url": "https://i.imgur.com/DIau0GB.png",
+      "poster_url": "https://i.imgur.com/DIau0GB.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -471081,36 +471140,6 @@
       }
     },
     {
-      "id": "iptv-org:ElSembradorNuevaEvangelizacionESNE.us",
-      "source": "iptv-org",
-      "source_id": "ElSembradorNuevaEvangelizacionESNE.us",
-      "type": "channel",
-      "title": "El Sembrador Nueva Evangelizacion ESNE",
-      "alternative_names": [
-        "El Sembrador Nueva Evangelización ESNE"
-      ],
-      "network": null,
-      "owners": [
-        "El Sembrador Ministries"
-      ],
-      "country": "US",
-      "categories": [
-        "religious"
-      ],
-      "launched": null,
-      "website": "https://elsembradorministries.com/esne_deployment/",
-      "logo_url": "https://i.imgur.com/APhSi1Y.jpg",
-      "poster_url": "https://i.imgur.com/APhSi1Y.jpg",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:ElshaddaiTelevisionNetwork.uk",
       "source": "iptv-org",
       "source_id": "ElshaddaiTelevisionNetwork.uk",
@@ -478930,7 +478959,10 @@
       "source_id": "ESNETV.us",
       "type": "channel",
       "title": "ESNE TV",
-      "alternative_names": [],
+      "alternative_names": [
+        "El Sembrador Nueva Evangelizacion ESNE",
+        "El Sembrador Nueva Evangelización ESNE"
+      ],
       "network": null,
       "owners": [
         "El Sembrador Ministries"
@@ -478941,8 +478973,8 @@
       ],
       "launched": "2002-01-01",
       "website": "https://elsembradorministries.com/",
-      "logo_url": "https://i.imgur.com/B50i65o.png",
-      "poster_url": "https://i.imgur.com/B50i65o.png",
+      "logo_url": "https://i.imgur.com/APhSi1Y.jpg",
+      "poster_url": "https://i.imgur.com/APhSi1Y.jpg",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -494392,34 +494424,6 @@
       }
     },
     {
-      "id": "iptv-org:FamilyEntertainmentTV.us",
-      "source": "iptv-org",
-      "source_id": "FamilyEntertainmentTV.us",
-      "type": "channel",
-      "title": "Family Entertainment TV",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Family Broadcasting Corporation"
-      ],
-      "country": "US",
-      "categories": [
-        "family"
-      ],
-      "launched": "2013-01-01",
-      "website": "https://fetv.tv/",
-      "logo_url": "https://i.imgur.com/EpDi2ry.png",
-      "poster_url": "https://i.imgur.com/EpDi2ry.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:FamilyGekijyo.jp",
       "source": "iptv-org",
       "source_id": "FamilyGekijyo.jp",
@@ -500859,7 +500863,10 @@
       "source_id": "FETV.us",
       "type": "channel",
       "title": "FETV",
-      "alternative_names": [],
+      "alternative_names": [
+        "Family Entertainment Television",
+        "Family Entertainment TV"
+      ],
       "network": null,
       "owners": [
         "Family Broadcasting Corporation"
@@ -500869,9 +500876,9 @@
         "family"
       ],
       "launched": "2013-01-01",
-      "website": "https://fetv.tv/contact/",
-      "logo_url": "https://i.imgur.com/Z9xclnE.png",
-      "poster_url": "https://i.imgur.com/Z9xclnE.png",
+      "website": "https://fetv.tv/",
+      "logo_url": "https://i.imgur.com/EpDi2ry.png",
+      "poster_url": "https://i.imgur.com/EpDi2ry.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -584123,7 +584130,9 @@
       "network": null,
       "owners": [],
       "country": "IR",
-      "categories": [],
+      "categories": [
+        "religious"
+      ],
       "launched": null,
       "website": "https://imamhusseintv.com/",
       "logo_url": "https://live.imamhussein.tv/streamassest/images/1.png",
@@ -602288,7 +602297,10 @@
       "source_id": "JewishLifeTelevision.us",
       "type": "channel",
       "title": "Jewish Life Television",
-      "alternative_names": [],
+      "alternative_names": [
+        "Jewish Life TV",
+        "JLTV"
+      ],
       "network": null,
       "owners": [
         "JLTV LLC"
@@ -602300,8 +602312,8 @@
       ],
       "launched": "2007-01-01",
       "website": "http://www.jltv.tv",
-      "logo_url": "https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj",
-      "poster_url": "https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj",
+      "logo_url": "https://i.imgur.com/0eFt69c.png",
+      "poster_url": "https://i.imgur.com/0eFt69c.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -602319,35 +602331,6 @@
           "sources": []
         }
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:JewishLifeTV.us",
-      "source": "iptv-org",
-      "source_id": "JewishLifeTV.us",
-      "type": "channel",
-      "title": "Jewish Life TV",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "JLTV LLC"
-      ],
-      "country": "US",
-      "categories": [
-        "culture",
-        "religious"
-      ],
-      "launched": "2007-01-01",
-      "website": "http://www.jewishlifetv.com/",
-      "logo_url": "https://i.imgur.com/0eFt69c.png",
-      "poster_url": "https://i.imgur.com/0eFt69c.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -750907,6 +750890,93 @@
       }
     },
     {
+      "id": "iptv-org:News24OnlineLivestream1.au",
+      "source": "iptv-org",
+      "source_id": "News24OnlineLivestream1.au",
+      "type": "channel",
+      "title": "News24 Online Livestream 1",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Australian News Channel Pty Ltd",
+        "News Corp Australia"
+      ],
+      "country": "AU",
+      "categories": [
+        "news"
+      ],
+      "launched": null,
+      "website": "https://www.news24.com.au/",
+      "logo_url": "https://i.imgur.com/yRni2rT.png",
+      "poster_url": "https://i.imgur.com/yRni2rT.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:News24OnlineLivestream2.au",
+      "source": "iptv-org",
+      "source_id": "News24OnlineLivestream2.au",
+      "type": "channel",
+      "title": "News24 Online Livestream 2",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Australian News Channel Pty Ltd",
+        "News Corp Australia"
+      ],
+      "country": "AU",
+      "categories": [
+        "news"
+      ],
+      "launched": null,
+      "website": "https://www.news24.com.au/",
+      "logo_url": "https://i.imgur.com/yRni2rT.png",
+      "poster_url": "https://i.imgur.com/yRni2rT.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:News24OnlineLivestream3.au",
+      "source": "iptv-org",
+      "source_id": "News24OnlineLivestream3.au",
+      "type": "channel",
+      "title": "News24 Online Livestream 3",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "Australian News Channel Pty Ltd",
+        "News Corp Australia"
+      ],
+      "country": "AU",
+      "categories": [
+        "news"
+      ],
+      "launched": null,
+      "website": "https://www.news24.com.au/",
+      "logo_url": "https://i.imgur.com/yRni2rT.png",
+      "poster_url": "https://i.imgur.com/yRni2rT.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:News24Tass.in",
       "source": "iptv-org",
       "source_id": "News24Tass.in",
@@ -875635,7 +875705,10 @@
       "source_id": "RealAmericasVoice.us",
       "type": "channel",
       "title": "Real America's Voice",
-      "alternative_names": [],
+      "alternative_names": [
+        "America's Voice",
+        "America's Voice News"
+      ],
       "network": null,
       "owners": [
         "Robert J. Sigg"
@@ -875646,8 +875719,8 @@
       ],
       "launched": null,
       "website": "https://americasvoice.news/",
-      "logo_url": "https://i.imgur.com/l7tmTjX.png",
-      "poster_url": "https://i.imgur.com/l7tmTjX.png",
+      "logo_url": "https://i.imgur.com/C4w0eYC.png",
+      "poster_url": "https://i.imgur.com/C4w0eYC.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -917301,6 +917374,34 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:SapteTV.ro",
+      "source": "iptv-org",
+      "source_id": "SapteTV.ro",
+      "type": "channel",
+      "title": "Sapte TV",
+      "alternative_names": [
+        "7TV"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "RO",
+      "categories": [
+        "general"
+      ],
+      "launched": "2026-12-23",
+      "website": "https://saptetv.ro/",
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/a/a3/Sapte_TV.svg/revision/latest?cb=20261224192551",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/a/a3/Sapte_TV.svg/revision/latest?cb=20261224192551",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -1129384,32 +1129485,6 @@
       }
     },
     {
-      "id": "iptv-org:ULFN.us",
-      "source": "iptv-org",
-      "source_id": "ULFN.us",
-      "type": "channel",
-      "title": "ULFN",
-      "alternative_names": [],
-      "network": "Universal Living Faith Network",
-      "owners": [],
-      "country": "US",
-      "categories": [
-        "religious"
-      ],
-      "launched": null,
-      "website": "https://ulfn.org/",
-      "logo_url": "https://ulfn.org/wp-content/uploads/2023/03/Untitled-200-%C3%97-200-px-e1677949149961.png",
-      "poster_url": "https://ulfn.org/wp-content/uploads/2023/03/Untitled-200-%C3%97-200-px-e1677949149961.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:UlkeTV.tr",
       "source": "iptv-org",
       "source_id": "UlkeTV.tr",
@@ -1133292,11 +1133367,15 @@
       "source_id": "UniversalLivingFaithNetwork.us",
       "type": "channel",
       "title": "Universal Living Faith Network",
-      "alternative_names": [],
+      "alternative_names": [
+        "ULFN"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
-      "categories": [],
+      "categories": [
+        "religious"
+      ],
       "launched": null,
       "website": "https://ulfn.org/",
       "logo_url": "https://i.imgur.com/Yb4ILR8.png",
@@ -1171003,7 +1171082,10 @@
       "source_id": "WGNTV91.us",
       "type": "channel",
       "title": "WGN-TV 9.1",
-      "alternative_names": [],
+      "alternative_names": [
+        "WGN-HD",
+        "WGN"
+      ],
       "network": null,
       "owners": [],
       "country": "US",
