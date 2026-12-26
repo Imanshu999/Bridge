@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T18:55:47.401048+00:00",
+  "generated_at": "2026-12-26T06:22:56.591358+00:00",
   "source_count": 5,
-  "item_count": 36276,
+  "item_count": 36272,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31176
+    "channel": 31172
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30349
+      "count": 30345
     },
     {
       "name": "india_m3u",
@@ -2286,7 +2286,7 @@
         "Cosette Abinante"
       ],
       "crew": [],
-      "runtime": "40 min",
+      "runtime": "41 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -175966,10 +175966,10 @@
       "source": "AniList",
       "source_id": 206874,
       "type": "anime",
-      "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+      "title": "Lord of Mysteries Season 2",
       "original_title": "诡秘之主 无面人篇​",
       "romaji_title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-      "overview": "The second season of Guimi Zhi Zhu .",
+      "overview": "Klein Moretti returns against more plots between the warring Churches. (Source: Crunchyroll)",
       "release_date": null,
       "year": 2027,
       "rating": null,
@@ -186515,7 +186515,7 @@
       "rating": null,
       "vote_count": null,
       "genres": [],
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b186743-9PkeVPQRs2b4.jpg",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186743-Lxc5JeVBclj8.jpg",
       "backdrop_url": null,
       "banner_url": null,
       "logo_url": null,
@@ -322138,7 +322138,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "botflix.tv",
+          "site_name": "Botflix Kids",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -322166,7 +322173,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "botflix.tv",
+          "site_name": "Botflix News Network",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -322192,7 +322206,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "botflix.tv",
+          "site_name": "Botflix Radioo",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -322219,7 +322240,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "botflix.tv",
+          "site_name": "Botflix TV",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -351670,32 +351698,6 @@
       "website": "https://canaldelafe.live/",
       "logo_url": "https://i.imgur.com/n3FffgF.png",
       "poster_url": "https://i.imgur.com/n3FffgF.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:CanaldelAssemblee.ca",
-      "source": "iptv-org",
-      "source_id": "CanaldelAssemblee.ca",
-      "type": "channel",
-      "title": "Canal de l'Assemblee",
-      "alternative_names": [
-        "Canal de l'Assemblée"
-      ],
-      "network": null,
-      "owners": [],
-      "country": "CA",
-      "categories": [],
-      "launched": null,
-      "website": "http://www.assnat.qc.ca/",
-      "logo_url": "https://i.imgur.com/jAtq0U8.png",
-      "poster_url": "https://i.imgur.com/jAtq0U8.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -516258,8 +516260,8 @@
       ],
       "launched": "1977-04-29",
       "website": "https://www.freeform.com/",
-      "logo_url": "https://i.ibb.co/qYtLJt8Q/IMG-2280.png",
-      "poster_url": "https://i.ibb.co/qYtLJt8Q/IMG-2280.png",
+      "logo_url": "https://i.imgur.com/BGAGeIf.png",
+      "poster_url": "https://i.imgur.com/BGAGeIf.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -590493,8 +590495,8 @@
       ],
       "launched": "2009-04-01",
       "website": "http://www.investigationdiscovery.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/0/01/ID_%28Print%29.svg/revision/latest?cb=20210101125600",
+      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/0/01/ID_%28Print%29.svg/revision/latest?cb=20210101125600",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -748776,36 +748778,6 @@
       }
     },
     {
-      "id": "iptv-org:NewfoundlandTV.ca",
-      "source": "iptv-org",
-      "source_id": "NewfoundlandTV.ca",
-      "type": "channel",
-      "title": "Newfoundland TV",
-      "alternative_names": [
-        "CJON-DT"
-      ],
-      "network": null,
-      "owners": [
-        "Stirling Communications International"
-      ],
-      "country": "CA",
-      "categories": [
-        "general"
-      ],
-      "launched": "1955-09-06",
-      "website": "http://ntv.ca/",
-      "logo_url": "https://i.imgur.com/GXjWaOo.png",
-      "poster_url": "https://i.imgur.com/GXjWaOo.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:NewFrontiersTV.ng",
       "source": "iptv-org",
       "source_id": "NewFrontiersTV.ng",
@@ -767076,64 +767048,6 @@
           "sources": []
         }
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NoovoEstrie.ca",
-      "source": "iptv-org",
-      "source_id": "NoovoEstrie.ca",
-      "type": "channel",
-      "title": "Noovo Estrie",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Bell Media"
-      ],
-      "country": "CA",
-      "categories": [
-        "general"
-      ],
-      "launched": null,
-      "website": "https://noovo.ca/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noovo_logo.png/960px-Noovo_logo.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noovo_logo.png/960px-Noovo_logo.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NoovoQuebec.ca",
-      "source": "iptv-org",
-      "source_id": "NoovoQuebec.ca",
-      "type": "channel",
-      "title": "Noovo Quebec",
-      "alternative_names": [
-        "Noovo Québec"
-      ],
-      "network": null,
-      "owners": [
-        "Bell Media"
-      ],
-      "country": "CA",
-      "categories": [
-        "general"
-      ],
-      "launched": null,
-      "website": "https://noovo.ca/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noovo_logo.png/960px-Noovo_logo.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Noovo_logo.png/960px-Noovo_logo.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -818388,7 +818302,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "botflix.tv",
+          "site_name": "Pleasant Programming - The Robot Meditation Channel",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -879804,6 +879725,12 @@
       "epg_sources": [
         {
           "site": "mi.tv",
+          "site_name": "Rede Século 21",
+          "language": "pt",
+          "sources": []
+        },
+        {
+          "site": "redeseculo21.com.br",
           "site_name": "Rede Século 21",
           "language": "pt",
           "sources": []
@@ -1063710,8 +1063637,8 @@
       ],
       "launched": "1987-02-08",
       "website": "http://www.travelchannel.com/",
-      "logo_url": "https://i.imgur.com/RmHGeP1.png",
-      "poster_url": "https://i.imgur.com/RmHGeP1.png",
+      "logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/1920px-2018_Travel_Channel_logo.svg.png",
+      "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/1920px-2018_Travel_Channel_logo.svg.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1088042,6 +1087969,12 @@
           "site_name": "TV Brasil",
           "language": "pt",
           "sources": []
+        },
+        {
+          "site": "tvbrasil.ebc.com.br",
+          "site_name": "TV Brasil",
+          "language": "pt",
+          "sources": []
         }
       ],
       "playback": {
@@ -1089483,7 +1089416,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "saopaulo.sp.leg.br",
+          "site_name": "TV Câmara São Paulo",
+          "language": "pt",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -1144937,7 +1144877,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "botflix.tv",
+          "site_name": "VH010 Robot Music Television",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
