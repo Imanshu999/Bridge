@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T22:14:18.069325+00:00",
+  "generated_at": "2026-12-27T06:10:36.764099+00:00",
   "source_count": 5,
-  "item_count": 36274,
+  "item_count": 36278,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31174
+    "channel": 31178
   },
   "sources": [
     {
@@ -23,12 +23,12 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30347
+      "count": 30346
     },
     {
       "name": "india_m3u",
       "status": "ok",
-      "count": 827
+      "count": 832
     },
     {
       "name": "tmdb_movies_tv_reviews",
@@ -551,7 +551,7 @@
       "overview": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
       "release_date": "2026-11-20T00:00:00.000Z",
       "year": "2026",
-      "rating": 6.9,
+      "rating": 7.0,
       "vote_count": null,
       "genres": [
         "Crime",
@@ -921,48 +921,6 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt37969426",
-      "source": "Cinemeta",
-      "source_id": "tt37969426",
-      "type": "movie",
-      "title": "The Muppet Show",
-      "original_title": "The Muppet Show",
-      "overview": "Kermit and friends return in a modern take on their classic variety show format, mixing nostalgic charm with new comedy bits while staying true to the Muppets' timeless spirit.",
-      "release_date": "2026-02-04T00:00:00.000Z",
-      "year": "2026",
-      "rating": 8.0,
-      "vote_count": null,
-      "genres": [
-        "Comedy",
-        "Family",
-        "Music"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt37969426/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt37969426/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt37969426/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt37969426/img",
-      "detail_url": "https://www.imdb.com/title/tt37969426/",
-      "cast": [
-        "Bill Barretta",
-        "Dave Goelz",
-        "Eric Jacobson"
-      ],
-      "crew": [
-        {
-          "name": "Alex Timbers",
-          "job": "Director"
-        }
-      ],
-      "runtime": "32 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "cinemeta:movie:tt0170016",
       "source": "Cinemeta",
       "source_id": "tt0170016",
@@ -1165,7 +1123,7 @@
           "job": "Director"
         }
       ],
-      "runtime": "141 min",
+      "runtime": "143 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -2141,6 +2099,47 @@
       ],
       "runtime": "179 min",
       "country": "New Zealand, United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt34374553",
+      "source": "Cinemeta",
+      "source_id": "tt34374553",
+      "type": "movie",
+      "title": "Victorian Psycho",
+      "original_title": "Victorian Psycho",
+      "overview": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new gove...",
+      "release_date": "2026-11-13T00:00:00.000Z",
+      "year": "2026",
+      "rating": 6.1,
+      "vote_count": null,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt34374553/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt34374553/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt34374553/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt34374553/img",
+      "detail_url": "https://www.imdb.com/title/tt34374553/",
+      "cast": [
+        "Maika Monroe",
+        "Jason Isaacs",
+        "Thomasin McKenzie"
+      ],
+      "crew": [
+        {
+          "name": "Zachary Wigon",
+          "job": "Director"
+        }
+      ],
+      "runtime": "102 min",
+      "country": "United Kingdom, Ireland, United States",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -3143,31 +3142,28 @@
       "type": "series",
       "title": "Unaccustomed Earth",
       "original_title": "Unaccustomed Earth",
-      "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+      "overview": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
       "release_date": null,
       "year": "2026",
-      "rating": 6.1,
+      "rating": null,
       "vote_count": null,
       "genres": [
-        "Drama"
+        "Drama",
+        "Family",
+        "Romance"
       ],
-      "poster_url": "https://live.metahub.space/poster/small/tt36634761/img",
-      "backdrop_url": "https://live.metahub.space/background/medium/tt36634761/img",
-      "banner_url": "https://live.metahub.space/background/medium/tt36634761/img",
-      "logo_url": "https://live.metahub.space/logo/medium/tt36634761/img",
+      "poster_url": "https://images.metahub.space/poster/small/tt36634761/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt36634761/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt36634761/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt36634761/img",
       "detail_url": "https://www.imdb.com/title/tt36634761/",
       "cast": [
         "Freida Pinto",
-        "Siddharth",
-        "Indraneil Sengupta"
+        "Sanath Saji",
+        "Imani Pullum"
       ],
-      "crew": [
-        {
-          "name": "Ritesh Batra",
-          "job": "Director"
-        }
-      ],
-      "runtime": null,
+      "crew": [],
+      "runtime": "46 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -409363,35 +409359,6 @@
       "website": "https://pluto.tv/it/live-tv/comedy-central-animation",
       "logo_url": "https://i.imgur.com/uENch0P.png",
       "poster_url": "https://i.imgur.com/uENch0P.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:ComedyCentralBrasil.br",
-      "source": "iptv-org",
-      "source_id": "ComedyCentralBrasil.br",
-      "type": "channel",
-      "title": "Comedy Central Brasil",
-      "alternative_names": [
-        "C.C",
-        "Comedy Central WebTV"
-      ],
-      "network": null,
-      "owners": [],
-      "country": "BR",
-      "categories": [
-        "comedy"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png",
-      "poster_url": "https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1217967,6 +1217934,23 @@
       }
     },
     {
+      "id": "iptv-org-in:ZeeBanglaSonar.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "ZeeBanglaSonar.in@SD",
+      "type": "channel",
+      "title": "Zee Bangla Sonar (576p)",
+      "logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540",
+      "poster_url": "https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540",
+      "group": "Entertainment",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
       "id": "iptv-org-in:ZeeBharat.in@SD",
       "source": "iptv-org India M3U",
       "source_id": "ZeeBharat.in@SD",
@@ -1217992,6 +1217976,23 @@
       "logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png?lock=720x540",
       "poster_url": "https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png?lock=720x540",
       "group": "News",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
+      "id": "iptv-org-in:ZeeBollywood.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "ZeeBollywood.in@SD",
+      "type": "channel",
+      "title": "Zee Bollywood (576p)",
+      "logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540",
+      "poster_url": "https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540",
+      "group": "Movies",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
@@ -1218043,6 +1218044,23 @@
       "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
       "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
       "group": "Movies",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
+      "id": "iptv-org-in:ZeeClassic.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "ZeeClassic.in@SD",
+      "type": "channel",
+      "title": "Zee Classic (576p)",
+      "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CLASSIC/images/LOGO_HD/LOGO_HD_image.png",
+      "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CLASSIC/images/LOGO_HD/LOGO_HD_image.png",
+      "group": "Classic",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
@@ -1218256,6 +1218274,23 @@
       }
     },
     {
+      "id": "iptv-org-in:ZeeTalkies.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "ZeeTalkies.in@SD",
+      "type": "channel",
+      "title": "Zee Talkies (1080p)",
+      "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png",
+      "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png",
+      "group": "Movies",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
       "id": "iptv-org-in:ZeeTelugu.in@HD",
       "source": "iptv-org India M3U",
       "source_id": "ZeeTelugu.in@HD",
@@ -1218281,6 +1218316,23 @@
       "logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png?lock=720x540",
       "poster_url": "https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png?lock=720x540",
       "group": "News",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
+      "id": "iptv-org-in:ZeeTV.in@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "ZeeTV.in@SD",
+      "type": "channel",
+      "title": "Zee TV (576p)",
+      "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png",
+      "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png",
+      "group": "Entertainment",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
