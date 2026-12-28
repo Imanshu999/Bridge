@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T22:34:23.680747+00:00",
+  "generated_at": "2026-12-28T07:05:39.712493+00:00",
   "source_count": 5,
-  "item_count": 36279,
+  "item_count": 36274,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31179
+    "channel": 31174
   },
   "sources": [
     {
@@ -28,7 +28,7 @@
     {
       "name": "india_m3u",
       "status": "ok",
-      "count": 832
+      "count": 827
     },
     {
       "name": "tmdb_movies_tv_reviews",
@@ -248424,11 +248424,11 @@
       }
     },
     {
-      "id": "iptv-org:AlZahraTVTurkic.tr",
+      "id": "iptv-org:AlZahraTVTurkish.tr",
       "source": "iptv-org",
-      "source_id": "AlZahraTVTurkic.tr",
+      "source_id": "AlZahraTVTurkish.tr",
       "type": "channel",
-      "title": "Al-Zahra TV Turkic",
+      "title": "Al Zahra TV Turkish",
       "alternative_names": [],
       "network": null,
       "owners": [],
@@ -337312,7 +337312,9 @@
       "network": null,
       "owners": [],
       "country": "MX",
-      "categories": [],
+      "categories": [
+        "culture"
+      ],
       "launched": null,
       "website": "https://www.canal22.org.mx/",
       "logo_url": "https://i.imgur.com/D9aO5do.png",
@@ -352787,7 +352789,10 @@
         "National Polytechnic Institute"
       ],
       "country": "MX",
-      "categories": [],
+      "categories": [
+        "culture",
+        "education"
+      ],
       "launched": "2013-01-01",
       "website": "http://canalonce.mx/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png",
@@ -387843,6 +387848,18 @@
           "site_name": "Cinemax Action - Pacific",
           "language": "en",
           "sources": []
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "Cinemax Action East",
+          "language": "en",
+          "sources": []
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "Cinemax Action West",
+          "language": "en",
+          "sources": []
         }
       ],
       "playback": {
@@ -387974,6 +387991,12 @@
               "format": "GZIP"
             }
           ]
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "Cinemax Classics East",
+          "language": "en",
+          "sources": []
         }
       ],
       "playback": {
@@ -388020,6 +388043,12 @@
               "format": "GZIP"
             }
           ]
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "Cinemax Hits West",
+          "language": "en",
+          "sources": []
         }
       ],
       "playback": {
@@ -548109,6 +548138,18 @@
           "site_name": "HBO Drama",
           "language": "en",
           "sources": []
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "HBO Drama East",
+          "language": "en",
+          "sources": []
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "HBO Drama West",
+          "language": "en",
+          "sources": []
         }
       ],
       "playback": {
@@ -548362,6 +548403,18 @@
           "site_name": "HBO Hits",
           "language": "en",
           "sources": []
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "HBO Hits East",
+          "language": "en",
+          "sources": []
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "HBO Hits West",
+          "language": "en",
+          "sources": []
         }
       ],
       "playback": {
@@ -548574,6 +548627,18 @@
         {
           "site": "tvguide.com",
           "site_name": "HBO Movies",
+          "language": "en",
+          "sources": []
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "HBO Movies East",
+          "language": "en",
+          "sources": []
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "HBO Movies West",
           "language": "en",
           "sources": []
         }
@@ -578099,11 +578164,11 @@
       }
     },
     {
-      "id": "iptv-org:IMAMHUSSEINTV1.ir",
+      "id": "iptv-org:ImamHusseinTV1Farsi.ir",
       "source": "iptv-org",
-      "source_id": "IMAMHUSSEINTV1.ir",
+      "source_id": "ImamHusseinTV1Farsi.ir",
       "type": "channel",
-      "title": "IMAMHUSSEINTV1",
+      "title": "Imam Hussein TV1 Farsi",
       "alternative_names": [],
       "network": null,
       "owners": [],
@@ -578125,11 +578190,11 @@
       }
     },
     {
-      "id": "iptv-org:ImamHusseinTV2.iq",
+      "id": "iptv-org:ImamHusseinTV2Arabic.iq",
       "source": "iptv-org",
-      "source_id": "ImamHusseinTV2.iq",
+      "source_id": "ImamHusseinTV2Arabic.iq",
       "type": "channel",
-      "title": "Imam Hussein TV 2",
+      "title": "Imam Hussein TV2 Arabic",
       "alternative_names": [],
       "network": null,
       "owners": [],
@@ -578144,25 +578209,18 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "sat.tv",
-          "site_name": "Imam Hussein TV 2",
-          "language": "en",
-          "sources": []
-        }
-      ],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
       }
     },
     {
-      "id": "iptv-org:ImamHusseinTV3.iq",
+      "id": "iptv-org:ImamHusseinTV3English.iq",
       "source": "iptv-org",
-      "source_id": "ImamHusseinTV3.iq",
+      "source_id": "ImamHusseinTV3English.iq",
       "type": "channel",
-      "title": "Imam Hussein TV 3",
+      "title": "Imam Hussein TV3 English",
       "alternative_names": [],
       "network": null,
       "owners": [],
@@ -578184,11 +578242,11 @@
       }
     },
     {
-      "id": "iptv-org:ImamHusseinTV4.iq",
+      "id": "iptv-org:ImamHusseinTV4Urdu.iq",
       "source": "iptv-org",
-      "source_id": "ImamHusseinTV4.iq",
+      "source_id": "ImamHusseinTV4Urdu.iq",
       "type": "channel",
-      "title": "Imam Hussein TV 4",
+      "title": "Imam Hussein TV4 Urdu",
       "alternative_names": [],
       "network": null,
       "owners": [],
@@ -602999,6 +603057,36 @@
       "website": null,
       "logo_url": "https://i.imgur.com/WiQoNrh.png",
       "poster_url": "https://i.imgur.com/WiQoNrh.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:JustGospelTV.za",
+      "source": "iptv-org",
+      "source_id": "JustGospelTV.za",
+      "type": "channel",
+      "title": "JustGospel TV",
+      "alternative_names": [
+        "JustGospel"
+      ],
+      "network": null,
+      "owners": [
+        "JustGospel (Pty) Ltd"
+      ],
+      "country": "ZA",
+      "categories": [
+        "religious"
+      ],
+      "launched": null,
+      "website": "https://justgospelrtv.co.za",
+      "logo_url": "https://tv.justgospelrtv.co.za/logo",
+      "poster_url": "https://tv.justgospelrtv.co.za/logo",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -740824,37 +740912,6 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:News12Conneticut.us",
-      "source": "iptv-org",
-      "source_id": "News12Conneticut.us",
-      "type": "channel",
-      "title": "News12 Conneticut",
-      "alternative_names": [
-        "News 12 Connecticut",
-        "News12 Connecticut"
-      ],
-      "network": null,
-      "owners": [
-        "Altice USA"
-      ],
-      "country": "US",
-      "categories": [
-        "news"
-      ],
-      "launched": "1995-06-01",
-      "website": "https://connecticut.news12.com/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
       "epg_sources": [
         {
           "site": "tvtv.us",
@@ -766009,7 +766066,9 @@
         "TelevisaUnivision"
       ],
       "country": "MX",
-      "categories": [],
+      "categories": [
+        "news"
+      ],
       "launched": "2024-09-13",
       "website": "https://www.nmas.com.mx/foro-tv/",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/N%2B_Foro_2024.svg",
@@ -770886,6 +770945,36 @@
       "website": "https://nublevision.cl/",
       "logo_url": "https://i.imgur.com/nkQyR1X.png",
       "poster_url": "https://i.imgur.com/nkQyR1X.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:NuceTV.sy",
+      "source": "iptv-org",
+      "source_id": "NuceTV.sy",
+      "type": "channel",
+      "title": "NuceTV",
+      "alternative_names": [
+        "Nuce TV",
+        "Nuce TV Kurdish",
+        "Nu TV"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "SY",
+      "categories": [
+        "news"
+      ],
+      "launched": null,
+      "website": "https://nucetv.net/",
+      "logo_url": "https://nucetv.net/uploads/logo/logo_68ecf57b34eac2-88884691.png",
+      "poster_url": "https://nucetv.net/uploads/logo/logo_68ecf57b34eac2-88884691.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -779936,8 +780025,7 @@
       "type": "channel",
       "title": "One",
       "alternative_names": [
-        "Einsfestival",
-        "EinsFestival"
+        "Einsfestival"
       ],
       "network": "ARD",
       "owners": [
@@ -796749,35 +796837,6 @@
           "sources": []
         }
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:PBSKID.us",
-      "source": "iptv-org",
-      "source_id": "PBSKID.us",
-      "type": "channel",
-      "title": "PBSKI-D",
-      "alternative_names": [],
-      "network": "PBS Kids",
-      "owners": [
-        "PBS Member Public Television Stations"
-      ],
-      "country": "US",
-      "categories": [
-        "education",
-        "kids"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -865323,7 +865382,25 @@
         },
         {
           "site": "i.mjh.nz",
+          "site_name": "America's Voice News",
+          "language": "en",
+          "sources": []
+        },
+        {
+          "site": "i.mjh.nz",
+          "site_name": "America's Voice",
+          "language": "en",
+          "sources": []
+        },
+        {
+          "site": "i.mjh.nz",
           "site_name": "Real America's Voice",
+          "language": "en",
+          "sources": []
+        },
+        {
+          "site": "pluto.tv",
+          "site_name": "America's Voice News",
           "language": "en",
           "sources": []
         }
@@ -965665,7 +965742,6 @@
       "type": "channel",
       "title": "STAR Channel",
       "alternative_names": [
-        "Fox",
         "FOX"
       ],
       "network": null,
@@ -1016464,7 +1016540,9 @@
       "network": null,
       "owners": [],
       "country": "MX",
-      "categories": [],
+      "categories": [
+        "music"
+      ],
       "launched": null,
       "website": "https://www.multimedios.com/television",
       "logo_url": "https://i.imgur.com/AAlSJfz.png",
@@ -1039025,7 +1039103,7 @@
       "type": "channel",
       "title": "TL+ Santa Ana",
       "alternative_names": [],
-      "network": null,
+      "network": "Multistar Internacional",
       "owners": [],
       "country": "SV",
       "categories": [
@@ -1133876,7 +1133954,9 @@
       "network": null,
       "owners": [],
       "country": "MX",
-      "categories": [],
+      "categories": [
+        "music"
+      ],
       "launched": null,
       "website": "https://www.videorola.com/",
       "logo_url": "https://i.imgur.com/qGoxWCA.png",
@@ -1155546,7 +1155626,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "tvhebdo.com",
+          "site_name": "WGN9 HD",
+          "language": "fr",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -1191605,23 +1191692,6 @@
       }
     },
     {
-      "id": "iptv-org-in:DiscoveryScience.in@SD",
-      "source": "iptv-org India M3U",
-      "source_id": "DiscoveryScience.in@SD",
-      "type": "channel",
-      "title": "Discovery Science (India) (1080p)",
-      "logo_url": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
-      "poster_url": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
-      "group": "Science",
-      "language": null,
-      "country": "India",
-      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
-      "playback": {
-        "available": false,
-        "provider": "Open original iptv-org India playlist"
-      }
-    },
-    {
       "id": "iptv-org-in:DishaTV.in@SD",
       "source": "iptv-org India M3U",
       "source_id": "DishaTV.in@SD",
@@ -1193279,6 +1193349,23 @@
       "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_IBC24/images/LOGO_HD/image.png",
       "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_IBC24/images/LOGO_HD/image.png",
       "group": "News",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
+      "id": "iptv-org-in:ImamHusseinTV4.iq@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "ImamHusseinTV4.iq@SD",
+      "type": "channel",
+      "title": "Imam Hussein TV 4 (1080p)",
+      "logo_url": "https://i.imgur.com/0UYcylY.png",
+      "poster_url": "https://i.imgur.com/0UYcylY.png",
+      "group": "Religious",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
@@ -1201958,23 +1202045,6 @@
       }
     },
     {
-      "id": "iptv-org-in:ZeeBanglaSonar.in@SD",
-      "source": "iptv-org India M3U",
-      "source_id": "ZeeBanglaSonar.in@SD",
-      "type": "channel",
-      "title": "Zee Bangla Sonar (576p)",
-      "logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540",
-      "poster_url": "https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540",
-      "group": "Entertainment",
-      "language": null,
-      "country": "India",
-      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
-      "playback": {
-        "available": false,
-        "provider": "Open original iptv-org India playlist"
-      }
-    },
-    {
       "id": "iptv-org-in:ZeeBharat.in@SD",
       "source": "iptv-org India M3U",
       "source_id": "ZeeBharat.in@SD",
@@ -1202000,23 +1202070,6 @@
       "logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png?lock=720x540",
       "poster_url": "https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png?lock=720x540",
       "group": "News",
-      "language": null,
-      "country": "India",
-      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
-      "playback": {
-        "available": false,
-        "provider": "Open original iptv-org India playlist"
-      }
-    },
-    {
-      "id": "iptv-org-in:ZeeBollywood.in@SD",
-      "source": "iptv-org India M3U",
-      "source_id": "ZeeBollywood.in@SD",
-      "type": "channel",
-      "title": "Zee Bollywood (576p)",
-      "logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540",
-      "poster_url": "https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540",
-      "group": "Movies",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
@@ -1202068,23 +1202121,6 @@
       "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
       "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
       "group": "Movies",
-      "language": null,
-      "country": "India",
-      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
-      "playback": {
-        "available": false,
-        "provider": "Open original iptv-org India playlist"
-      }
-    },
-    {
-      "id": "iptv-org-in:ZeeClassic.in@SD",
-      "source": "iptv-org India M3U",
-      "source_id": "ZeeClassic.in@SD",
-      "type": "channel",
-      "title": "Zee Classic (576p)",
-      "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CLASSIC/images/LOGO_HD/LOGO_HD_image.png",
-      "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CLASSIC/images/LOGO_HD/LOGO_HD_image.png",
-      "group": "Classic",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
@@ -1202298,23 +1202334,6 @@
       }
     },
     {
-      "id": "iptv-org-in:ZeeTalkies.in@SD",
-      "source": "iptv-org India M3U",
-      "source_id": "ZeeTalkies.in@SD",
-      "type": "channel",
-      "title": "Zee Talkies (1080p)",
-      "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png",
-      "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png",
-      "group": "Movies",
-      "language": null,
-      "country": "India",
-      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
-      "playback": {
-        "available": false,
-        "provider": "Open original iptv-org India playlist"
-      }
-    },
-    {
       "id": "iptv-org-in:ZeeTelugu.in@HD",
       "source": "iptv-org India M3U",
       "source_id": "ZeeTelugu.in@HD",
@@ -1202340,23 +1202359,6 @@
       "logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png?lock=720x540",
       "poster_url": "https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png?lock=720x540",
       "group": "News",
-      "language": null,
-      "country": "India",
-      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
-      "playback": {
-        "available": false,
-        "provider": "Open original iptv-org India playlist"
-      }
-    },
-    {
-      "id": "iptv-org-in:ZeeTV.in@SD",
-      "source": "iptv-org India M3U",
-      "source_id": "ZeeTV.in@SD",
-      "type": "channel",
-      "title": "Zee TV (576p)",
-      "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png",
-      "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png",
-      "group": "Entertainment",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
