@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T22:52:37.569962+00:00",
+  "generated_at": "2026-12-29T07:31:50.544677+00:00",
   "source_count": 5,
-  "item_count": 36283,
+  "item_count": 36284,
   "counts": {
     "movie": 50,
     "series": 50,
     "anime": 5000,
-    "channel": 31183
+    "channel": 31184
   },
   "sources": [
     {
@@ -28,7 +28,7 @@
     {
       "name": "india_m3u",
       "status": "ok",
-      "count": 833
+      "count": 834
     },
     {
       "name": "tmdb_movies_tv_reviews",
@@ -37,6 +37,48 @@
     }
   ],
   "items": [
+    {
+      "id": "cinemeta:movie:tt36408401",
+      "source": "Cinemeta",
+      "source_id": "tt36408401",
+      "type": "movie",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "original_title": "The Further Mis-Adventures of Cliff Booth",
+      "overview": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
+      "release_date": "2026-12-23T00:00:00.000Z",
+      "year": "2026",
+      "rating": 7.7,
+      "vote_count": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt36408401/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt36408401/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt36408401/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt36408401/img",
+      "detail_url": "https://www.imdb.com/title/tt36408401/",
+      "cast": [
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan"
+      ],
+      "crew": [
+        {
+          "name": "David Fincher",
+          "job": "Director"
+        }
+      ],
+      "runtime": "143 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
     {
       "id": "cinemeta:movie:tt18270542",
       "source": "Cinemeta",
@@ -162,6 +204,214 @@
       }
     },
     {
+      "id": "cinemeta:movie:tt0099785",
+      "source": "Cinemeta",
+      "source_id": "tt0099785",
+      "type": "movie",
+      "title": "Home Alone",
+      "original_title": "Home Alone",
+      "overview": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve.",
+      "release_date": "1990-11-16T00:00:00.000Z",
+      "year": "1990",
+      "rating": 7.8,
+      "vote_count": null,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt0099785/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0099785/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0099785/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0099785/img",
+      "detail_url": "https://www.imdb.com/title/tt0099785/",
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern"
+      ],
+      "crew": [
+        {
+          "name": "Chris Columbus",
+          "job": "Director"
+        }
+      ],
+      "runtime": "103 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt33764258",
+      "source": "Cinemeta",
+      "source_id": "tt33764258",
+      "type": "movie",
+      "title": "The Odyssey",
+      "original_title": "The Odyssey",
+      "overview": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
+      "release_date": "2026-07-17T00:00:00.000Z",
+      "year": "2026",
+      "rating": 8.4,
+      "vote_count": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt33764258/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt33764258/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt33764258/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt33764258/img",
+      "detail_url": "https://www.imdb.com/title/tt33764258/",
+      "cast": [
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway"
+      ],
+      "crew": [
+        {
+          "name": "Christopher Nolan",
+          "job": "Director"
+        }
+      ],
+      "runtime": "173 min",
+      "country": "United Kingdom, United States, Canada, New Zealand, Iceland",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt38686316",
+      "source": "Cinemeta",
+      "source_id": "tt38686316",
+      "type": "movie",
+      "title": "Archangel",
+      "original_title": "Archangel",
+      "overview": "A weapon systems engineer and former Green Beret protects his Wyoming neighbors against a ruthless corporation threatening their rural community.",
+      "release_date": "2026-11-06T00:00:00.000Z",
+      "year": "2026",
+      "rating": null,
+      "vote_count": null,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt38686316/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt38686316/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt38686316/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt38686316/img",
+      "detail_url": "https://www.imdb.com/title/tt38686316/",
+      "cast": [
+        "Alexej Manvelov",
+        "Jim Caviezel",
+        "Garret Dillahunt"
+      ],
+      "crew": [
+        {
+          "name": "William Eubank",
+          "job": "Director"
+        }
+      ],
+      "runtime": "90 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt0314331",
+      "source": "Cinemeta",
+      "source_id": "tt0314331",
+      "type": "movie",
+      "title": "Love Actually",
+      "original_title": "Love Actually",
+      "overview": "Follows the lives of eight very different couples in dealing with their love lives in various loosely interrelated tales all set during a frantic month before Christmas in London, England.",
+      "release_date": "2003-11-14T00:00:00.000Z",
+      "year": "2003",
+      "rating": 7.5,
+      "vote_count": null,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt0314331/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0314331/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0314331/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0314331/img",
+      "detail_url": "https://www.imdb.com/title/tt0314331/",
+      "cast": [
+        "Hugh Grant",
+        "Martine McCutcheon",
+        "Liam Neeson"
+      ],
+      "crew": [
+        {
+          "name": "Richard Curtis",
+          "job": "Director"
+        }
+      ],
+      "runtime": "135 min",
+      "country": "United Kingdom, France, United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt0241527",
+      "source": "Cinemeta",
+      "source_id": "tt0241527",
+      "type": "movie",
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "original_title": "Harry Potter and the Sorcerer's Stone",
+      "overview": "An orphaned boy enrolls in a school of wizardry, where he learns the truth about himself, his family and the terrible evil that haunts the magical world.",
+      "release_date": "2001-11-16T00:00:00.000Z",
+      "year": "2001",
+      "rating": 7.7,
+      "vote_count": null,
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt0241527/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0241527/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0241527/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0241527/img",
+      "detail_url": "https://www.imdb.com/title/tt0241527/",
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson"
+      ],
+      "crew": [
+        {
+          "name": "Chris Columbus",
+          "job": "Director"
+        }
+      ],
+      "runtime": "152 min",
+      "country": "United Kingdom, United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "cinemeta:movie:tt15239678",
       "source": "Cinemeta",
       "source_id": "tt15239678",
@@ -196,6 +446,88 @@
       ],
       "runtime": "167 min",
       "country": "United States, Canada, United Arab Emirates, Hungary, Italy, New Zealand, Jordan",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt0097958",
+      "source": "Cinemeta",
+      "source_id": "tt0097958",
+      "type": "movie",
+      "title": "National Lampoon's Christmas Vacation",
+      "original_title": "National Lampoon's Christmas Vacation",
+      "overview": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
+      "release_date": "1989-12-01T00:00:00.000Z",
+      "year": "1989",
+      "rating": 7.5,
+      "vote_count": null,
+      "genres": [
+        "Comedy"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt0097958/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0097958/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0097958/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0097958/img",
+      "detail_url": "https://www.imdb.com/title/tt0097958/",
+      "cast": [
+        "Chevy Chase",
+        "Beverly D&apos;Angelo",
+        "Juliette Lewis"
+      ],
+      "crew": [
+        {
+          "name": "Jeremiah S. Chechik",
+          "job": "Director"
+        }
+      ],
+      "runtime": "97 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt32261958",
+      "source": "Cinemeta",
+      "source_id": "tt32261958",
+      "type": "movie",
+      "title": "Verity",
+      "original_title": "Verity",
+      "overview": "Lowen Ashleigh gets hired by Jeremy Crawford to ghostwrite novels for his bestselling author wife Verity, who's unable to finish after an accident. Lowen uncovers Verity's disturbing truths while residing at the Crawfords' home to...",
+      "release_date": "2026-10-02T00:00:00.000Z",
+      "year": "2026",
+      "rating": null,
+      "vote_count": null,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt32261958/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt32261958/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt32261958/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt32261958/img",
+      "detail_url": "https://www.imdb.com/title/tt32261958/",
+      "cast": [
+        "Anne Hathaway",
+        "Dakota Johnson",
+        "Josh Hartnett"
+      ],
+      "crew": [
+        {
+          "name": "Michael Showalter",
+          "job": "Director"
+        }
+      ],
+      "runtime": "117 min",
+      "country": "United States",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -290,40 +622,40 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt33764258",
+      "id": "cinemeta:movie:tt7526136",
       "source": "Cinemeta",
-      "source_id": "tt33764258",
+      "source_id": "tt7526136",
       "type": "movie",
-      "title": "The Odyssey",
-      "original_title": "The Odyssey",
-      "overview": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
-      "release_date": "2026-07-17T00:00:00.000Z",
+      "title": "Heart of the Beast",
+      "original_title": "Heart of the Beast",
+      "overview": "After a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "release_date": "2026-09-25T00:00:00.000Z",
       "year": "2026",
-      "rating": 8.4,
+      "rating": 7.1,
       "vote_count": null,
       "genres": [
         "Action",
         "Adventure",
         "Drama"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt33764258/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt33764258/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt33764258/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt33764258/img",
-      "detail_url": "https://www.imdb.com/title/tt33764258/",
+      "poster_url": "https://images.metahub.space/poster/small/tt7526136/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt7526136/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt7526136/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt7526136/img",
+      "detail_url": "https://www.imdb.com/title/tt7526136/",
       "cast": [
-        "Matt Damon",
-        "Tom Holland",
-        "Anne Hathaway"
+        "Brad Pitt",
+        "J.K. Simmons",
+        "Anna Lambe"
       ],
       "crew": [
         {
-          "name": "Christopher Nolan",
+          "name": "David Ayer",
           "job": "Director"
         }
       ],
-      "runtime": "173 min",
-      "country": "United Kingdom, United States, Canada, New Zealand, Iceland",
+      "runtime": "102 min",
+      "country": "United States, New Zealand, Canada",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -332,43 +664,80 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt4154796",
+      "id": "cinemeta:movie:tt0038650",
       "source": "Cinemeta",
-      "source_id": "tt4154796",
+      "source_id": "tt0038650",
       "type": "movie",
-      "title": "Avengers: Endgame",
-      "original_title": "Avengers: Endgame",
-      "overview": "After the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
-      "release_date": "2019-04-26T00:00:00.000Z",
-      "year": "2019",
-      "rating": 8.4,
+      "title": "It's a Wonderful Life",
+      "original_title": "It's a Wonderful Life",
+      "overview": "An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life.",
+      "release_date": "1947-01-07T00:00:00.000Z",
+      "year": "1947",
+      "rating": 8.6,
+      "vote_count": null,
+      "genres": [
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt0038650/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0038650/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0038650/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0038650/img",
+      "detail_url": "https://www.imdb.com/title/tt0038650/",
+      "cast": [
+        "James Stewart",
+        "Donna Reed",
+        "Lionel Barrymore"
+      ],
+      "crew": [
+        {
+          "name": "Frank Capra",
+          "job": "Director"
+        }
+      ],
+      "runtime": "131 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt0095016",
+      "source": "Cinemeta",
+      "source_id": "tt0095016",
+      "type": "movie",
+      "title": "Die Hard",
+      "original_title": "Die Hard",
+      "overview": "A New York City cop tries to save his wife and several others taken hostage by terrorists during a Christmas party in a Los Angeles skyscraper.",
+      "release_date": "1988-07-20T00:00:00.000Z",
+      "year": "1988",
+      "rating": 8.2,
       "vote_count": null,
       "genres": [
         "Action",
-        "Adventure",
-        "Sci-Fi"
+        "Thriller"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt4154796/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt4154796/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt4154796/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt4154796/img",
-      "detail_url": "https://www.imdb.com/title/tt4154796/",
+      "poster_url": "https://images.metahub.space/poster/small/tt0095016/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0095016/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0095016/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0095016/img",
+      "detail_url": "https://www.imdb.com/title/tt0095016/",
       "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Mark Ruffalo"
+        "Bruce Willis",
+        "Alan Rickman",
+        "Bonnie Bedelia"
       ],
       "crew": [
         {
-          "name": "Anthony Russo",
-          "job": "Director"
-        },
-        {
-          "name": "Joe Russo",
+          "name": "John McTiernan",
           "job": "Director"
         }
       ],
-      "runtime": "181 min",
+      "runtime": "132 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -378,81 +747,39 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt0099785",
+      "id": "cinemeta:movie:tt7131622",
       "source": "Cinemeta",
-      "source_id": "tt0099785",
+      "source_id": "tt7131622",
       "type": "movie",
-      "title": "Home Alone",
-      "original_title": "Home Alone",
-      "overview": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve.",
-      "release_date": "1990-11-16T00:00:00.000Z",
-      "year": "1990",
-      "rating": 7.8,
-      "vote_count": null,
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0099785/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0099785/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0099785/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0099785/img",
-      "detail_url": "https://www.imdb.com/title/tt0099785/",
-      "cast": [
-        "Macaulay Culkin",
-        "Joe Pesci",
-        "Daniel Stern"
-      ],
-      "crew": [
-        {
-          "name": "Chris Columbus",
-          "job": "Director"
-        }
-      ],
-      "runtime": "103 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt32558705",
-      "source": "Cinemeta",
-      "source_id": "tt32558705",
-      "type": "movie",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "original_title": "The Hunger Games: Sunrise on the Reaping",
-      "overview": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "release_date": "2026-11-20T00:00:00.000Z",
-      "year": "2026",
+      "title": "Once Upon a Time in... Hollywood",
+      "original_title": "Once Upon a Time in... Hollywood",
+      "overview": "As Hollywood's Golden Age is winding down, a television actor and his stunt double endeavor to achieve lasting success.",
+      "release_date": "2019-07-26T00:00:00.000Z",
+      "year": "2019",
       "rating": 7.6,
       "vote_count": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
+        "Comedy",
+        "Drama"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt32558705/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt32558705/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt32558705/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt32558705/img",
-      "detail_url": "https://www.imdb.com/title/tt32558705/",
+      "poster_url": "https://images.metahub.space/poster/small/tt7131622/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt7131622/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt7131622/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt7131622/img",
+      "detail_url": "https://www.imdb.com/title/tt7131622/",
       "cast": [
-        "Joseph Zada",
-        "Jesse Plemons",
-        "Ralph Fiennes"
+        "Leonardo DiCaprio",
+        "Brad Pitt",
+        "Margot Robbie"
       ],
       "crew": [
         {
-          "name": "Francis Lawrence",
+          "name": "Quentin Tarantino",
           "job": "Director"
         }
       ],
-      "runtime": "159 min",
-      "country": "United States",
+      "runtime": "162 min",
+      "country": "United States, United Kingdom, China",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -502,79 +829,39 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt0314331",
+      "id": "cinemeta:movie:tt0104431",
       "source": "Cinemeta",
-      "source_id": "tt0314331",
+      "source_id": "tt0104431",
       "type": "movie",
-      "title": "Love Actually",
-      "original_title": "Love Actually",
-      "overview": "Follows the lives of eight very different couples in dealing with their love lives in various loosely interrelated tales all set during a frantic month before Christmas in London, England.",
-      "release_date": "2003-11-14T00:00:00.000Z",
-      "year": "2003",
-      "rating": 7.5,
+      "title": "Home Alone 2: Lost in New York",
+      "original_title": "Home Alone 2: Lost in New York",
+      "overview": "Kevin is separated from his family again when he accidentally boards a flight to New York City during a Christmas trip to Miami. However he crosses paths with the same burglars, who now plan to rob a toy store on Christmas Eve.",
+      "release_date": "1992-11-20T00:00:00.000Z",
+      "year": "1992",
+      "rating": 6.9,
       "vote_count": null,
       "genres": [
+        "Adventure",
         "Comedy",
-        "Drama",
-        "Romance"
+        "Crime"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0314331/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0314331/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0314331/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0314331/img",
-      "detail_url": "https://www.imdb.com/title/tt0314331/",
+      "poster_url": "https://images.metahub.space/poster/small/tt0104431/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0104431/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0104431/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0104431/img",
+      "detail_url": "https://www.imdb.com/title/tt0104431/",
       "cast": [
-        "Hugh Grant",
-        "Martine McCutcheon",
-        "Liam Neeson"
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern"
       ],
       "crew": [
         {
-          "name": "Richard Curtis",
+          "name": "Chris Columbus",
           "job": "Director"
         }
       ],
-      "runtime": "135 min",
-      "country": "United Kingdom, France, United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt0097958",
-      "source": "Cinemeta",
-      "source_id": "tt0097958",
-      "type": "movie",
-      "title": "National Lampoon's Christmas Vacation",
-      "original_title": "National Lampoon's Christmas Vacation",
-      "overview": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
-      "release_date": "1989-12-01T00:00:00.000Z",
-      "year": "1989",
-      "rating": 7.5,
-      "vote_count": null,
-      "genres": [
-        "Comedy"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0097958/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0097958/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0097958/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0097958/img",
-      "detail_url": "https://www.imdb.com/title/tt0097958/",
-      "cast": [
-        "Chevy Chase",
-        "Beverly D&apos;Angelo",
-        "Juliette Lewis"
-      ],
-      "crew": [
-        {
-          "name": "Jeremiah S. Chechik",
-          "job": "Director"
-        }
-      ],
-      "runtime": "97 min",
+      "runtime": "120 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -584,79 +871,38 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt34385689",
+      "id": "cinemeta:movie:tt37287335",
       "source": "Cinemeta",
-      "source_id": "tt34385689",
+      "source_id": "tt37287335",
       "type": "movie",
-      "title": "Paper Tiger",
-      "original_title": "Paper Tiger",
-      "overview": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
-      "release_date": "2026-11-20T00:00:00.000Z",
+      "title": "Obsession",
+      "original_title": "Obsession",
+      "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "release_date": "2026-05-15T00:00:00.000Z",
       "year": "2026",
-      "rating": 6.7,
+      "rating": 7.8,
       "vote_count": null,
       "genres": [
-        "Crime",
-        "Drama",
+        "Horror",
         "Thriller"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt34385689/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt34385689/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt34385689/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt34385689/img",
-      "detail_url": "https://www.imdb.com/title/tt34385689/",
+      "poster_url": "https://images.metahub.space/poster/small/tt37287335/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt37287335/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt37287335/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt37287335/img",
+      "detail_url": "https://www.imdb.com/title/tt37287335/",
       "cast": [
-        "Adam Driver",
-        "Scarlett Johansson",
-        "Miles Teller"
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson"
       ],
       "crew": [
         {
-          "name": "James Gray",
+          "name": "Curry Barker",
           "job": "Director"
         }
       ],
-      "runtime": "115 min",
-      "country": "France, United States, Poland, Italy",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt38884617",
-      "source": "Cinemeta",
-      "source_id": "tt38884617",
-      "type": "movie",
-      "title": "'Tis So Sweet",
-      "original_title": "'Tis So Sweet",
-      "overview": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
-      "release_date": null,
-      "year": "2026",
-      "rating": null,
-      "vote_count": null,
-      "genres": [
-        "Drama"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt38884617/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt38884617/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt38884617/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt38884617/img",
-      "detail_url": "https://www.imdb.com/title/tt38884617/",
-      "cast": [
-        "Kai N. Ture",
-        "Steven Rho",
-        "Taraji P. Henson"
-      ],
-      "crew": [
-        {
-          "name": "Tasha Smith",
-          "job": "Director"
-        }
-      ],
-      "runtime": "99 min",
+      "runtime": "109 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -708,303 +954,6 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt34890576",
-      "source": "Cinemeta",
-      "source_id": "tt34890576",
-      "type": "movie",
-      "title": "Clayface",
-      "original_title": "Clayface",
-      "overview": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
-      "release_date": "2026-10-23T00:00:00.000Z",
-      "year": "2026",
-      "rating": 7.4,
-      "vote_count": null,
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt34890576/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt34890576/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt34890576/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt34890576/img",
-      "detail_url": "https://www.imdb.com/title/tt34890576/",
-      "cast": [
-        "Tom Rhys Harries",
-        "Tim Faraday",
-        "Naomi Todd"
-      ],
-      "crew": [
-        {
-          "name": "James Watkins",
-          "job": "Director"
-        }
-      ],
-      "runtime": "109 min",
-      "country": "United Kingdom, United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt2056785",
-      "source": "Cinemeta",
-      "source_id": "tt2056785",
-      "type": "movie",
-      "title": "Wildwood",
-      "original_title": "Wildwood",
-      "overview": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
-      "release_date": "2026-10-23T00:00:00.000Z",
-      "year": "2026",
-      "rating": 8.7,
-      "vote_count": null,
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt2056785/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt2056785/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt2056785/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt2056785/img",
-      "detail_url": "https://www.imdb.com/title/tt2056785/",
-      "cast": [
-        "Peyton Elizabeth Lee",
-        "Jacob Tremblay",
-        "Carey Mulligan"
-      ],
-      "crew": [
-        {
-          "name": "Travis Knight",
-          "job": "Director"
-        }
-      ],
-      "runtime": "132 min",
-      "country": "United States, United Kingdom, Canada",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt4154756",
-      "source": "Cinemeta",
-      "source_id": "tt4154756",
-      "type": "movie",
-      "title": "Avengers: Infinity War",
-      "original_title": "Avengers: Infinity War",
-      "overview": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
-      "release_date": "2018-04-27T00:00:00.000Z",
-      "year": "2018",
-      "rating": 8.4,
-      "vote_count": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt4154756/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt4154756/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt4154756/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt4154756/img",
-      "detail_url": "https://www.imdb.com/title/tt4154756/",
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Hemsworth",
-        "Mark Ruffalo"
-      ],
-      "crew": [
-        {
-          "name": "Anthony Russo",
-          "job": "Director"
-        },
-        {
-          "name": "Joe Russo",
-          "job": "Director"
-        }
-      ],
-      "runtime": "149 min",
-      "country": "United States, Norway",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt10676052",
-      "source": "Cinemeta",
-      "source_id": "tt10676052",
-      "type": "movie",
-      "title": "The Fantastic Four: First Steps",
-      "original_title": "The Fantastic Four: First Steps",
-      "overview": "Forced to balance their roles as heroes with the strength of their family bond, the Fantastic Four must defend Earth from a ravenous space god called Galactus and his enigmatic herald, the Silver Surfer.",
-      "release_date": "2025-07-25T00:00:00.000Z",
-      "year": "2025",
-      "rating": 6.8,
-      "vote_count": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt10676052/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt10676052/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt10676052/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt10676052/img",
-      "detail_url": "https://www.imdb.com/title/tt10676052/",
-      "cast": [
-        "Pedro Pascal",
-        "Vanessa Kirby",
-        "Ebon Moss-Bachrach"
-      ],
-      "crew": [
-        {
-          "name": "Matt Shakman",
-          "job": "Director"
-        }
-      ],
-      "runtime": "115 min",
-      "country": "United Kingdom, United States, Canada, New Zealand",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt36482679",
-      "source": "Cinemeta",
-      "source_id": "tt36482679",
-      "type": "movie",
-      "title": "The Only Living Pickpocket in New York",
-      "original_title": "The Only Living Pickpocket in New York",
-      "overview": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
-      "release_date": "2026-01-27T00:00:00.000Z",
-      "year": "2026",
-      "rating": null,
-      "vote_count": null,
-      "genres": [
-        "Crime",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt36482679/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt36482679/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt36482679/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt36482679/img",
-      "detail_url": "https://www.imdb.com/title/tt36482679/",
-      "cast": [
-        "Karina Arroyave",
-        "Tommy Bayiokos",
-        "Steve Buscemi"
-      ],
-      "crew": [
-        {
-          "name": "Noah Segan",
-          "job": "Director"
-        }
-      ],
-      "runtime": "89 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt0095016",
-      "source": "Cinemeta",
-      "source_id": "tt0095016",
-      "type": "movie",
-      "title": "Die Hard",
-      "original_title": "Die Hard",
-      "overview": "A New York City cop tries to save his wife and several others taken hostage by terrorists during a Christmas party in a Los Angeles skyscraper.",
-      "release_date": "1988-07-20T00:00:00.000Z",
-      "year": "1988",
-      "rating": 8.2,
-      "vote_count": null,
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0095016/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0095016/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0095016/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0095016/img",
-      "detail_url": "https://www.imdb.com/title/tt0095016/",
-      "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Bonnie Bedelia"
-      ],
-      "crew": [
-        {
-          "name": "John McTiernan",
-          "job": "Director"
-        }
-      ],
-      "runtime": "132 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt0170016",
-      "source": "Cinemeta",
-      "source_id": "tt0170016",
-      "type": "movie",
-      "title": "How the Grinch Stole Christmas",
-      "original_title": "How the Grinch Stole Christmas",
-      "overview": "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin Christmas for all of the citizens of the town.",
-      "release_date": "2000-11-17T00:00:00.000Z",
-      "year": "2000",
-      "rating": 6.4,
-      "vote_count": null,
-      "genres": [
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0170016/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0170016/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0170016/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0170016/img",
-      "detail_url": "https://www.imdb.com/title/tt0170016/",
-      "cast": [
-        "Jim Carrey",
-        "Taylor Momsen",
-        "Kelley"
-      ],
-      "crew": [
-        {
-          "name": "Ron Howard",
-          "job": "Director"
-        }
-      ],
-      "runtime": "105 min",
-      "country": "Germany, United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "cinemeta:movie:tt0457939",
       "source": "Cinemeta",
       "source_id": "tt0457939",
@@ -1038,89 +987,6 @@
       ],
       "runtime": "136 min",
       "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt37287335",
-      "source": "Cinemeta",
-      "source_id": "tt37287335",
-      "type": "movie",
-      "title": "Obsession",
-      "original_title": "Obsession",
-      "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-      "release_date": "2026-05-15T00:00:00.000Z",
-      "year": "2026",
-      "rating": 7.8,
-      "vote_count": null,
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt37287335/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt37287335/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt37287335/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt37287335/img",
-      "detail_url": "https://www.imdb.com/title/tt37287335/",
-      "cast": [
-        "Michael Johnston",
-        "Inde Navarrette",
-        "Cooper Tomlinson"
-      ],
-      "crew": [
-        {
-          "name": "Curry Barker",
-          "job": "Director"
-        }
-      ],
-      "runtime": "109 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt38773219",
-      "source": "Cinemeta",
-      "source_id": "tt38773219",
-      "type": "movie",
-      "title": "Ebenezer",
-      "original_title": "Ebenezer",
-      "overview": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-      "release_date": "2026-11-13T00:00:00.000Z",
-      "year": "2026",
-      "rating": 7.2,
-      "vote_count": null,
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Drama"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt38773219/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt38773219/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt38773219/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt38773219/img",
-      "detail_url": "https://www.imdb.com/title/tt38773219/",
-      "cast": [
-        "Johnny Depp",
-        "Rupert Grint",
-        "Ian McKellen"
-      ],
-      "crew": [
-        {
-          "name": "Ti West",
-          "job": "Director"
-        }
-      ],
-      "runtime": "115 min",
-      "country": "United Kingdom, United States, Canada",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -1175,39 +1041,39 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt36408401",
+      "id": "cinemeta:movie:tt32558705",
       "source": "Cinemeta",
-      "source_id": "tt36408401",
+      "source_id": "tt32558705",
       "type": "movie",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "original_title": "The Further Mis-Adventures of Cliff Booth",
-      "overview": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
-      "release_date": "2026-12-23T00:00:00.000Z",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "overview": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "release_date": "2026-11-20T00:00:00.000Z",
       "year": "2026",
-      "rating": 7.7,
+      "rating": 7.6,
       "vote_count": null,
       "genres": [
         "Action",
-        "Comedy",
-        "Crime"
+        "Adventure",
+        "Fantasy"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt36408401/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt36408401/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt36408401/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt36408401/img",
-      "detail_url": "https://www.imdb.com/title/tt36408401/",
+      "poster_url": "https://images.metahub.space/poster/small/tt32558705/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt32558705/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt32558705/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt32558705/img",
+      "detail_url": "https://www.imdb.com/title/tt32558705/",
       "cast": [
-        "Brad Pitt",
-        "Elizabeth Debicki",
-        "Scott Caan"
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Ralph Fiennes"
       ],
       "crew": [
         {
-          "name": "David Fincher",
+          "name": "Francis Lawrence",
           "job": "Director"
         }
       ],
-      "runtime": "143 min",
+      "runtime": "159 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -1217,39 +1083,332 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt6611324",
+      "id": "cinemeta:movie:tt38773219",
       "source": "Cinemeta",
-      "source_id": "tt6611324",
+      "source_id": "tt38773219",
       "type": "movie",
-      "title": "The Bodyguard",
-      "original_title": "The Bodyguard",
-      "overview": "A skilled bodyguard is assigned to protect a reclusive movie star from a stalker and must pose as his girlfriend to keep the threat hidden. On his family ranch, the assignment blurs lines as proximity complicates the job.",
+      "title": "Ebenezer",
+      "original_title": "Ebenezer",
+      "overview": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
+      "release_date": "2026-11-13T00:00:00.000Z",
+      "year": "2026",
+      "rating": 7.2,
+      "vote_count": null,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt38773219/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt38773219/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt38773219/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt38773219/img",
+      "detail_url": "https://www.imdb.com/title/tt38773219/",
+      "cast": [
+        "Johnny Depp",
+        "Rupert Grint",
+        "Ian McKellen"
+      ],
+      "crew": [
+        {
+          "name": "Ti West",
+          "job": "Director"
+        }
+      ],
+      "runtime": "115 min",
+      "country": "United Kingdom, United States, Canada",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt0170016",
+      "source": "Cinemeta",
+      "source_id": "tt0170016",
+      "type": "movie",
+      "title": "How the Grinch Stole Christmas",
+      "original_title": "How the Grinch Stole Christmas",
+      "overview": "On the outskirts of Whoville lives a green, revenge-seeking Grinch who plans to ruin Christmas for all of the citizens of the town.",
+      "release_date": "2000-11-17T00:00:00.000Z",
+      "year": "2000",
+      "rating": 6.4,
+      "vote_count": null,
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt0170016/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0170016/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0170016/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0170016/img",
+      "detail_url": "https://www.imdb.com/title/tt0170016/",
+      "cast": [
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Kelley"
+      ],
+      "crew": [
+        {
+          "name": "Ron Howard",
+          "job": "Director"
+        }
+      ],
+      "runtime": "105 min",
+      "country": "Germany, United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt0085334",
+      "source": "Cinemeta",
+      "source_id": "tt0085334",
+      "type": "movie",
+      "title": "A Christmas Story",
+      "original_title": "A Christmas Story",
+      "overview": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
+      "release_date": "1983-11-18T00:00:00.000Z",
+      "year": "1983",
+      "rating": 7.9,
+      "vote_count": null,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt0085334/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0085334/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0085334/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0085334/img",
+      "detail_url": "https://www.imdb.com/title/tt0085334/",
+      "cast": [
+        "Peter Billingsley",
+        "Melinda Dillon",
+        "Darren McGavin"
+      ],
+      "crew": [
+        {
+          "name": "Bob Clark",
+          "job": "Director"
+        }
+      ],
+      "runtime": "93 min",
+      "country": "United States, Canada",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt38884617",
+      "source": "Cinemeta",
+      "source_id": "tt38884617",
+      "type": "movie",
+      "title": "'Tis So Sweet",
+      "original_title": "'Tis So Sweet",
+      "overview": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
       "release_date": null,
       "year": "2026",
       "rating": null,
       "vote_count": null,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
+        "Drama"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt6611324/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt6611324/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt6611324/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt6611324/img",
-      "detail_url": "https://www.imdb.com/title/tt6611324/",
+      "poster_url": "https://images.metahub.space/poster/small/tt38884617/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt38884617/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt38884617/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt38884617/img",
+      "detail_url": "https://www.imdb.com/title/tt38884617/",
       "cast": [
-        "Leighton Meester",
-        "Jared Padalecki",
-        "Andie MacDowell"
+        "Kai N. Ture",
+        "Steven Rho",
+        "Taraji P. Henson"
       ],
       "crew": [
         {
-          "name": "Elizabeth Allen Rosenbaum",
+          "name": "Tasha Smith",
           "job": "Director"
         }
       ],
-      "runtime": "109 min",
+      "runtime": "99 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt0105695",
+      "source": "Cinemeta",
+      "source_id": "tt0105695",
+      "type": "movie",
+      "title": "Unforgiven",
+      "original_title": "Unforgiven",
+      "overview": "Retired Old West gunslinger Will Munny reluctantly takes on one last job to avenge an injustice with the help of his old partner and a young would-be gunman calling himself \"The Schofield Kid\".",
+      "release_date": "1992-08-07T00:00:00.000Z",
+      "year": "1992",
+      "rating": 8.2,
+      "vote_count": null,
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt0105695/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0105695/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0105695/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0105695/img",
+      "detail_url": "https://www.imdb.com/title/tt0105695/",
+      "cast": [
+        "Clint Eastwood",
+        "Gene Hackman",
+        "Morgan Freeman"
+      ],
+      "crew": [
+        {
+          "name": "Clint Eastwood",
+          "job": "Director"
+        }
+      ],
+      "runtime": "130 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt2056785",
+      "source": "Cinemeta",
+      "source_id": "tt2056785",
+      "type": "movie",
+      "title": "Wildwood",
+      "original_title": "Wildwood",
+      "overview": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
+      "release_date": "2026-10-23T00:00:00.000Z",
+      "year": "2026",
+      "rating": 8.7,
+      "vote_count": null,
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt2056785/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt2056785/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt2056785/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt2056785/img",
+      "detail_url": "https://www.imdb.com/title/tt2056785/",
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan"
+      ],
+      "crew": [
+        {
+          "name": "Travis Knight",
+          "job": "Director"
+        }
+      ],
+      "runtime": "132 min",
+      "country": "United States, United Kingdom, Canada",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt4154796",
+      "source": "Cinemeta",
+      "source_id": "tt4154796",
+      "type": "movie",
+      "title": "Avengers: Endgame",
+      "original_title": "Avengers: Endgame",
+      "overview": "After the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+      "release_date": "2019-04-26T00:00:00.000Z",
+      "year": "2019",
+      "rating": 8.4,
+      "vote_count": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt4154796/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt4154796/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt4154796/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt4154796/img",
+      "detail_url": "https://www.imdb.com/title/tt4154796/",
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Mark Ruffalo"
+      ],
+      "crew": [
+        {
+          "name": "Anthony Russo",
+          "job": "Director"
+        },
+        {
+          "name": "Joe Russo",
+          "job": "Director"
+        }
+      ],
+      "runtime": "181 min",
+      "country": "United States",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt38058097",
+      "source": "Cinemeta",
+      "source_id": "tt38058097",
+      "type": "movie",
+      "title": "Club Kid",
+      "original_title": "Club Kid",
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "release_date": "2026-11-04T00:00:00.000Z",
+      "year": "2026",
+      "rating": 8.0,
+      "vote_count": null,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt38058097/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt38058097/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt38058097/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt38058097/img",
+      "detail_url": "https://www.imdb.com/title/tt38058097/",
+      "cast": [
+        "Jordan Firstman",
+        "Cara Delevingne",
+        "Kirby Howell-Baptiste"
+      ],
+      "crew": [
+        {
+          "name": "Jordan Firstman",
+          "job": "Director"
+        }
+      ],
+      "runtime": "122 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -1301,40 +1460,40 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt20969586",
+      "id": "cinemeta:movie:tt34890576",
       "source": "Cinemeta",
-      "source_id": "tt20969586",
+      "source_id": "tt34890576",
       "type": "movie",
-      "title": "Thunderbolts*",
-      "original_title": "Thunderbolts*",
-      "overview": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
-      "release_date": "2025-05-02T00:00:00.000Z",
-      "year": "2025",
-      "rating": 7.1,
+      "title": "Clayface",
+      "original_title": "Clayface",
+      "overview": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
+      "release_date": "2026-10-23T00:00:00.000Z",
+      "year": "2026",
+      "rating": 7.4,
       "vote_count": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Crime"
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt20969586/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt20969586/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt20969586/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt20969586/img",
-      "detail_url": "https://www.imdb.com/title/tt20969586/",
+      "poster_url": "https://images.metahub.space/poster/small/tt34890576/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt34890576/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt34890576/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt34890576/img",
+      "detail_url": "https://www.imdb.com/title/tt34890576/",
       "cast": [
-        "Florence Pugh",
-        "Sebastian Stan",
-        "Julia Louis-Dreyfus"
+        "Tom Rhys Harries",
+        "Tim Faraday",
+        "Naomi Todd"
       ],
       "crew": [
         {
-          "name": "Jake Schreier",
+          "name": "James Watkins",
           "job": "Director"
         }
       ],
-      "runtime": "127 min",
-      "country": "United States, Australia, Canada",
+      "runtime": "109 min",
+      "country": "United Kingdom, United States",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -1343,35 +1502,35 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt0104431",
+      "id": "cinemeta:movie:tt0047673",
       "source": "Cinemeta",
-      "source_id": "tt0104431",
+      "source_id": "tt0047673",
       "type": "movie",
-      "title": "Home Alone 2: Lost in New York",
-      "original_title": "Home Alone 2: Lost in New York",
-      "overview": "Kevin is separated from his family again when he accidentally boards a flight to New York City during a Christmas trip to Miami. However he crosses paths with the same burglars, who now plan to rob a toy store on Christmas Eve.",
-      "release_date": "1992-11-20T00:00:00.000Z",
-      "year": "1992",
-      "rating": 6.9,
+      "title": "White Christmas",
+      "original_title": "White Christmas",
+      "overview": "A successful song-and-dance team become romantically involved with a sister act and team up to save the failing Vermont inn of their former commanding general.",
+      "release_date": "1954-11-05T00:00:00.000Z",
+      "year": "1954",
+      "rating": 7.6,
       "vote_count": null,
       "genres": [
-        "Adventure",
         "Comedy",
-        "Crime"
+        "Musical",
+        "Romance"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0104431/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0104431/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0104431/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0104431/img",
-      "detail_url": "https://www.imdb.com/title/tt0104431/",
+      "poster_url": "https://images.metahub.space/poster/small/tt0047673/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0047673/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0047673/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0047673/img",
+      "detail_url": "https://www.imdb.com/title/tt0047673/",
       "cast": [
-        "Macaulay Culkin",
-        "Joe Pesci",
-        "Daniel Stern"
+        "Bing Crosby",
+        "Danny Kaye",
+        "Rosemary Clooney"
       ],
       "crew": [
         {
-          "name": "Chris Columbus",
+          "name": "Michael Curtiz",
           "job": "Director"
         }
       ],
@@ -1385,40 +1544,40 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt21285562",
+      "id": "cinemeta:movie:tt0096061",
       "source": "Cinemeta",
-      "source_id": "tt21285562",
+      "source_id": "tt0096061",
       "type": "movie",
-      "title": "The Dog Stars",
-      "original_title": "The Dog Stars",
-      "overview": "In a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers. Protagonist Hig, a pilot, survived the flu but lost his wife.",
-      "release_date": "2026-08-28T00:00:00.000Z",
-      "year": "2026",
-      "rating": 6.2,
+      "title": "Scrooged",
+      "original_title": "Scrooged",
+      "overview": "A selfish, cynical television executive is haunted by three spirits bearing lessons on Christmas Eve.",
+      "release_date": "1988-11-23T00:00:00.000Z",
+      "year": "1988",
+      "rating": 6.9,
       "vote_count": null,
       "genres": [
-        "Action",
-        "Sci-Fi",
-        "Thriller"
+        "Comedy",
+        "Drama",
+        "Fantasy"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt21285562/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt21285562/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt21285562/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt21285562/img",
-      "detail_url": "https://www.imdb.com/title/tt21285562/",
+      "poster_url": "https://images.metahub.space/poster/small/tt0096061/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0096061/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0096061/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0096061/img",
+      "detail_url": "https://www.imdb.com/title/tt0096061/",
       "cast": [
-        "Jacob Elordi",
-        "Margaret Qualley",
-        "Josh Brolin"
+        "Bill Murray",
+        "Karen Allen",
+        "John Forsythe"
       ],
       "crew": [
         {
-          "name": "Ridley Scott",
+          "name": "Richard Donner",
           "job": "Director"
         }
       ],
-      "runtime": "119 min",
-      "country": "United Kingdom, United States",
+      "runtime": "101 min",
+      "country": "United States",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -1427,39 +1586,80 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt0038650",
+      "id": "cinemeta:movie:tt34385689",
       "source": "Cinemeta",
-      "source_id": "tt0038650",
+      "source_id": "tt34385689",
       "type": "movie",
-      "title": "It's a Wonderful Life",
-      "original_title": "It's a Wonderful Life",
-      "overview": "An angel is sent from Heaven to help a desperately frustrated businessman see the value of his own life.",
-      "release_date": "1947-01-07T00:00:00.000Z",
-      "year": "1947",
-      "rating": 8.6,
+      "title": "Paper Tiger",
+      "original_title": "Paper Tiger",
+      "overview": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
+      "release_date": "2026-11-20T00:00:00.000Z",
+      "year": "2026",
+      "rating": 6.7,
       "vote_count": null,
       "genres": [
+        "Crime",
         "Drama",
-        "Family",
-        "Fantasy"
+        "Thriller"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0038650/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0038650/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0038650/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0038650/img",
-      "detail_url": "https://www.imdb.com/title/tt0038650/",
+      "poster_url": "https://images.metahub.space/poster/small/tt34385689/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt34385689/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt34385689/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt34385689/img",
+      "detail_url": "https://www.imdb.com/title/tt34385689/",
       "cast": [
-        "James Stewart",
-        "Donna Reed",
-        "Lionel Barrymore"
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Miles Teller"
       ],
       "crew": [
         {
-          "name": "Frank Capra",
+          "name": "James Gray",
           "job": "Director"
         }
       ],
-      "runtime": "131 min",
+      "runtime": "115 min",
+      "country": "France, United States, Poland, Italy",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt14849194",
+      "source": "Cinemeta",
+      "source_id": "tt14849194",
+      "type": "movie",
+      "title": "The Holdovers",
+      "original_title": "The Holdovers",
+      "overview": "In 1970, a curmudgeonly history teacher at a New England boarding school remains on campus during Christmas break to supervise held over students, and ends up forming an unlikely bond with a brainy but damaged troublemaker.",
+      "release_date": "2023-11-10T00:00:00.000Z",
+      "year": "2023",
+      "rating": 7.9,
+      "vote_count": null,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt14849194/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt14849194/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt14849194/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt14849194/img",
+      "detail_url": "https://www.imdb.com/title/tt14849194/",
+      "cast": [
+        "Paul Giamatti",
+        "Da&apos;Vine Joy Randolph",
+        "Dominic Sessa"
+      ],
+      "crew": [
+        {
+          "name": "Alexander Payne",
+          "job": "Director"
+        }
+      ],
+      "runtime": "133 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -1511,84 +1711,39 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt2709692",
+      "id": "cinemeta:movie:tt6611324",
       "source": "Cinemeta",
-      "source_id": "tt2709692",
+      "source_id": "tt6611324",
       "type": "movie",
-      "title": "The Grinch",
-      "original_title": "The Grinch",
-      "overview": "A grumpy Grinch plots to ruin Christmas for the village of Whoville.",
-      "release_date": "2018-11-09T00:00:00.000Z",
-      "year": "2018",
-      "rating": 6.4,
+      "title": "The Bodyguard",
+      "original_title": "The Bodyguard",
+      "overview": "A skilled bodyguard is assigned to protect a reclusive movie star from a stalker and must pose as his girlfriend to keep the threat hidden. On his family ranch, the assignment blurs lines as proximity complicates the job.",
+      "release_date": null,
+      "year": "2026",
+      "rating": null,
       "vote_count": null,
       "genres": [
-        "Animation",
         "Comedy",
-        "Family"
+        "Drama",
+        "Romance"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt2709692/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt2709692/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt2709692/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt2709692/img",
-      "detail_url": "https://www.imdb.com/title/tt2709692/",
+      "poster_url": "https://images.metahub.space/poster/small/tt6611324/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt6611324/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt6611324/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt6611324/img",
+      "detail_url": "https://www.imdb.com/title/tt6611324/",
       "cast": [
-        "Benedict Cumberbatch",
-        "Cameron Seely",
-        "Rashida Jones"
+        "Leighton Meester",
+        "Jared Padalecki",
+        "Andie MacDowell"
       ],
       "crew": [
         {
-          "name": "Yarrow Cheney",
-          "job": "Director"
-        },
-        {
-          "name": "Scott Mosier",
+          "name": "Elizabeth Allen Rosenbaum",
           "job": "Director"
         }
       ],
-      "runtime": "85 min",
-      "country": "United States, France, Japan",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt0848228",
-      "source": "Cinemeta",
-      "source_id": "tt0848228",
-      "type": "movie",
-      "title": "The Avengers",
-      "original_title": "The Avengers",
-      "overview": "Earth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity.",
-      "release_date": "2012-05-04T00:00:00.000Z",
-      "year": "2012",
-      "rating": 8.0,
-      "vote_count": null,
-      "genres": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0848228/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0848228/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0848228/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0848228/img",
-      "detail_url": "https://www.imdb.com/title/tt0848228/",
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Scarlett Johansson"
-      ],
-      "crew": [
-        {
-          "name": "Joss Whedon",
-          "job": "Director"
-        }
-      ],
-      "runtime": "143 min",
+      "runtime": "109 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -1598,123 +1753,39 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt0338348",
+      "id": "cinemeta:movie:tt5040012",
       "source": "Cinemeta",
-      "source_id": "tt0338348",
+      "source_id": "tt5040012",
       "type": "movie",
-      "title": "The Polar Express",
-      "original_title": "The Polar Express",
-      "overview": "On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express, while learning about friendship, bravery, and the spirit of Christmas.",
-      "release_date": "2004-11-10T00:00:00.000Z",
-      "year": "2004",
-      "rating": 6.6,
-      "vote_count": null,
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Family"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0338348/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0338348/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0338348/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0338348/img",
-      "detail_url": "https://www.imdb.com/title/tt0338348/",
-      "cast": [
-        "Tom Hanks",
-        "Chris Coppola",
-        "Michael Jeter"
-      ],
-      "crew": [
-        {
-          "name": "Robert Zemeckis",
-          "job": "Director"
-        }
-      ],
-      "runtime": "100 min",
-      "country": "United States, Australia",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt7526136",
-      "source": "Cinemeta",
-      "source_id": "tt7526136",
-      "type": "movie",
-      "title": "Heart of the Beast",
-      "original_title": "Heart of the Beast",
-      "overview": "After a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
-      "release_date": "2026-09-25T00:00:00.000Z",
-      "year": "2026",
+      "title": "Nosferatu",
+      "original_title": "Nosferatu",
+      "overview": "A gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake.",
+      "release_date": "2024-12-25T00:00:00.000Z",
+      "year": "2024",
       "rating": 7.1,
       "vote_count": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
+        "Fantasy",
+        "Horror",
+        "Mystery"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt7526136/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt7526136/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt7526136/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt7526136/img",
-      "detail_url": "https://www.imdb.com/title/tt7526136/",
+      "poster_url": "https://images.metahub.space/poster/small/tt5040012/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt5040012/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt5040012/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt5040012/img",
+      "detail_url": "https://www.imdb.com/title/tt5040012/",
       "cast": [
-        "Brad Pitt",
-        "J.K. Simmons",
-        "Anna Lambe"
+        "Lily-Rose Depp",
+        "Nicholas Hoult",
+        "Bill Skarsgård"
       ],
       "crew": [
         {
-          "name": "David Ayer",
+          "name": "Robert Eggers",
           "job": "Director"
         }
       ],
-      "runtime": "102 min",
-      "country": "United States, New Zealand, Canada",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt0096061",
-      "source": "Cinemeta",
-      "source_id": "tt0096061",
-      "type": "movie",
-      "title": "Scrooged",
-      "original_title": "Scrooged",
-      "overview": "A selfish, cynical television executive is haunted by three spirits bearing lessons on Christmas Eve.",
-      "release_date": "1988-11-23T00:00:00.000Z",
-      "year": "1988",
-      "rating": 6.9,
-      "vote_count": null,
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0096061/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0096061/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0096061/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0096061/img",
-      "detail_url": "https://www.imdb.com/title/tt0096061/",
-      "cast": [
-        "Bill Murray",
-        "Karen Allen",
-        "John Forsythe"
-      ],
-      "crew": [
-        {
-          "name": "Richard Donner",
-          "job": "Director"
-        }
-      ],
-      "runtime": "101 min",
+      "runtime": "133 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -1770,40 +1841,40 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt0111070",
+      "id": "cinemeta:movie:tt0338348",
       "source": "Cinemeta",
-      "source_id": "tt0111070",
+      "source_id": "tt0338348",
       "type": "movie",
-      "title": "The Santa Clause",
-      "original_title": "The Santa Clause",
-      "overview": "When a man inadvertently makes Santa fall off his roof on Christmas Eve, he finds himself magically recruited to take his place.",
-      "release_date": "1994-11-11T00:00:00.000Z",
-      "year": "1994",
+      "title": "The Polar Express",
+      "original_title": "The Polar Express",
+      "overview": "On Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express, while learning about friendship, bravery, and the spirit of Christmas.",
+      "release_date": "2004-11-10T00:00:00.000Z",
+      "year": "2004",
       "rating": 6.6,
       "vote_count": null,
       "genres": [
-        "Comedy",
-        "Drama",
+        "Animation",
+        "Adventure",
         "Family"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt0111070/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt0111070/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt0111070/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt0111070/img",
-      "detail_url": "https://www.imdb.com/title/tt0111070/",
+      "poster_url": "https://images.metahub.space/poster/small/tt0338348/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt0338348/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt0338348/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt0338348/img",
+      "detail_url": "https://www.imdb.com/title/tt0338348/",
       "cast": [
-        "Tim Allen",
-        "Judge Reinhold",
-        "Wendy Crewson"
+        "Tom Hanks",
+        "Chris Coppola",
+        "Michael Jeter"
       ],
       "crew": [
         {
-          "name": "John Pasquin",
+          "name": "Robert Zemeckis",
           "job": "Director"
         }
       ],
-      "runtime": "97 min",
-      "country": "United States, Canada",
+      "runtime": "100 min",
+      "country": "United States, Australia",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -1812,127 +1883,40 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt30144839",
+      "id": "cinemeta:movie:tt14948432",
       "source": "Cinemeta",
-      "source_id": "tt30144839",
+      "source_id": "tt14948432",
       "type": "movie",
-      "title": "One Battle After Another",
-      "original_title": "One Battle After Another",
-      "overview": "When their enemy resurfaces after 16 years, a group of ex-revolutionaries reunite to rescue the daughter of one of their own.",
-      "release_date": "2025-09-26T00:00:00.000Z",
-      "year": "2025",
-      "rating": 7.6,
-      "vote_count": null,
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt30144839/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt30144839/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt30144839/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt30144839/img",
-      "detail_url": "https://www.imdb.com/title/tt30144839/",
-      "cast": [
-        "Leonardo DiCaprio",
-        "Sean Penn",
-        "Benicio Del Toro"
-      ],
-      "crew": [
-        {
-          "name": "Paul Thomas Anderson",
-          "job": "Director"
-        }
-      ],
-      "runtime": "162 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt35866986",
-      "source": "Cinemeta",
-      "source_id": "tt35866986",
-      "type": "movie",
-      "title": "How to Rob a Bank",
-      "original_title": "How to Rob a Bank",
-      "overview": "Bank robbers are posting their heists on social media, causing police to chase them.",
-      "release_date": "2026-09-04T00:00:00.000Z",
-      "year": "2026",
-      "rating": null,
+      "title": "Red One",
+      "original_title": "Red One",
+      "overview": "After Santa Claus is kidnapped, the North Pole's Head of Security must team up with a notorious hacker in a globe-trotting, action-packed mission to save Christmas.",
+      "release_date": "2024-11-15T00:00:00.000Z",
+      "year": "2024",
+      "rating": 6.2,
       "vote_count": null,
       "genres": [
         "Action",
-        "Crime",
-        "Thriller"
+        "Adventure",
+        "Comedy"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt35866986/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt35866986/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt35866986/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt35866986/img",
-      "detail_url": "https://www.imdb.com/title/tt35866986/",
+      "poster_url": "https://images.metahub.space/poster/small/tt14948432/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt14948432/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt14948432/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt14948432/img",
+      "detail_url": "https://www.imdb.com/title/tt14948432/",
       "cast": [
-        "Nicholas Hoult",
-        "Tati Gabrielle",
-        "John C. Reilly"
+        "Dwayne Johnson",
+        "Chris Evans",
+        "Lucy Liu"
       ],
       "crew": [
         {
-          "name": "David Leitch",
+          "name": "Jake Kasdan",
           "job": "Director"
         }
       ],
-      "runtime": "126 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt35511966",
-      "source": "Cinemeta",
-      "source_id": "tt35511966",
-      "type": "movie",
-      "title": "La bola negra",
-      "original_title": "La bola negra",
-      "overview": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
-      "release_date": "2026-12-02T00:00:00.000Z",
-      "year": "2026",
-      "rating": 7.0,
-      "vote_count": null,
-      "genres": [
-        "Drama",
-        "History",
-        "Musical"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt35511966/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt35511966/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt35511966/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt35511966/img",
-      "detail_url": "https://www.imdb.com/title/tt35511966/",
-      "cast": [
-        "Penélope Cruz",
-        "Glenn Close",
-        "Miguel Bernardeau"
-      ],
-      "crew": [
-        {
-          "name": "Javier Ambrossi",
-          "job": "Director"
-        },
-        {
-          "name": "Javier Calvo",
-          "job": "Director"
-        }
-      ],
-      "runtime": "159 min",
-      "country": "Spain, France",
+      "runtime": "124 min",
+      "country": "Canada, United States",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -1973,6 +1957,48 @@
       ],
       "runtime": "102 min",
       "country": "Canada",
+      "reviews": [],
+      "review_count": null,
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "cinemeta:movie:tt36482679",
+      "source": "Cinemeta",
+      "source_id": "tt36482679",
+      "type": "movie",
+      "title": "The Only Living Pickpocket in New York",
+      "original_title": "The Only Living Pickpocket in New York",
+      "overview": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
+      "release_date": "2026-01-27T00:00:00.000Z",
+      "year": "2026",
+      "rating": null,
+      "vote_count": null,
+      "genres": [
+        "Crime",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "poster_url": "https://images.metahub.space/poster/small/tt36482679/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt36482679/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt36482679/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt36482679/img",
+      "detail_url": "https://www.imdb.com/title/tt36482679/",
+      "cast": [
+        "Karina Arroyave",
+        "Tommy Bayiokos",
+        "Steve Buscemi"
+      ],
+      "crew": [
+        {
+          "name": "Noah Segan",
+          "job": "Director"
+        }
+      ],
+      "runtime": "89 min",
+      "country": "United States",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -2022,81 +2048,39 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt36413910",
+      "id": "cinemeta:movie:tt2283362",
       "source": "Cinemeta",
-      "source_id": "tt36413910",
+      "source_id": "tt2283362",
       "type": "movie",
-      "title": "The Mosquito Bowl",
-      "original_title": "The Mosquito Bowl",
-      "overview": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
-      "release_date": null,
-      "year": "2026",
-      "rating": null,
-      "vote_count": null,
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "poster_url": "https://images.metahub.space/poster/small/tt36413910/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt36413910/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt36413910/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt36413910/img",
-      "detail_url": "https://www.imdb.com/title/tt36413910/",
-      "cast": [
-        "Nicholas Galitzine",
-        "Bill Skarsgård",
-        "Ray Nicholson"
-      ],
-      "crew": [
-        {
-          "name": "Peter Berg",
-          "job": "Director"
-        }
-      ],
-      "runtime": "129 min",
-      "country": "United States",
-      "reviews": [],
-      "review_count": null,
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "cinemeta:movie:tt12003946",
-      "source": "Cinemeta",
-      "source_id": "tt12003946",
-      "type": "movie",
-      "title": "Violent Night",
-      "original_title": "Violent Night",
-      "overview": "When an elite team of mercenaries breaks into a family compound on Christmas Eve, a disgruntled Santa Claus must take them out to save both the hostages and his Holiday.",
-      "release_date": "2022-12-02T00:00:00.000Z",
-      "year": "2022",
-      "rating": 6.7,
+      "title": "Jumanji: Welcome to the Jungle",
+      "original_title": "Jumanji: Welcome to the Jungle",
+      "overview": "Four teenagers are sucked into a magical video game, and the only way they can escape is to work together to finish the game.",
+      "release_date": "2017-12-20T00:00:00.000Z",
+      "year": "2017",
+      "rating": 6.9,
       "vote_count": null,
       "genres": [
         "Action",
-        "Comedy",
-        "Thriller"
+        "Adventure",
+        "Comedy"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt12003946/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt12003946/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt12003946/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt12003946/img",
-      "detail_url": "https://www.imdb.com/title/tt12003946/",
+      "poster_url": "https://images.metahub.space/poster/small/tt2283362/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt2283362/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt2283362/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt2283362/img",
+      "detail_url": "https://www.imdb.com/title/tt2283362/",
       "cast": [
-        "David Harbour",
-        "John Leguizamo",
-        "Beverly D&apos;Angelo"
+        "Dwayne Johnson",
+        "Karen Gillan",
+        "Kevin Hart"
       ],
       "crew": [
         {
-          "name": "Tommy Wirkola",
+          "name": "Jake Kasdan",
           "job": "Director"
         }
       ],
-      "runtime": "112 min",
+      "runtime": "119 min",
       "country": "United States, Canada",
       "reviews": [],
       "review_count": null,
@@ -2106,40 +2090,40 @@
       }
     },
     {
-      "id": "cinemeta:movie:tt14948432",
+      "id": "cinemeta:movie:tt10676052",
       "source": "Cinemeta",
-      "source_id": "tt14948432",
+      "source_id": "tt10676052",
       "type": "movie",
-      "title": "Red One",
-      "original_title": "Red One",
-      "overview": "After Santa Claus is kidnapped, the North Pole's Head of Security must team up with a notorious hacker in a globe-trotting, action-packed mission to save Christmas.",
-      "release_date": "2024-11-15T00:00:00.000Z",
-      "year": "2024",
-      "rating": 6.2,
+      "title": "The Fantastic Four: First Steps",
+      "original_title": "The Fantastic Four: First Steps",
+      "overview": "Forced to balance their roles as heroes with the strength of their family bond, the Fantastic Four must defend Earth from a ravenous space god called Galactus and his enigmatic herald, the Silver Surfer.",
+      "release_date": "2025-07-25T00:00:00.000Z",
+      "year": "2025",
+      "rating": 6.8,
       "vote_count": null,
       "genres": [
         "Action",
         "Adventure",
-        "Comedy"
+        "Sci-Fi"
       ],
-      "poster_url": "https://images.metahub.space/poster/small/tt14948432/img",
-      "backdrop_url": "https://images.metahub.space/background/medium/tt14948432/img",
-      "banner_url": "https://images.metahub.space/background/medium/tt14948432/img",
-      "logo_url": "https://images.metahub.space/logo/medium/tt14948432/img",
-      "detail_url": "https://www.imdb.com/title/tt14948432/",
+      "poster_url": "https://images.metahub.space/poster/small/tt10676052/img",
+      "backdrop_url": "https://images.metahub.space/background/medium/tt10676052/img",
+      "banner_url": "https://images.metahub.space/background/medium/tt10676052/img",
+      "logo_url": "https://images.metahub.space/logo/medium/tt10676052/img",
+      "detail_url": "https://www.imdb.com/title/tt10676052/",
       "cast": [
-        "Dwayne Johnson",
-        "Chris Evans",
-        "Lucy Liu"
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach"
       ],
       "crew": [
         {
-          "name": "Jake Kasdan",
+          "name": "Matt Shakman",
           "job": "Director"
         }
       ],
-      "runtime": "124 min",
-      "country": "Canada, United States",
+      "runtime": "115 min",
+      "country": "United Kingdom, United States, Canada, New Zealand",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -166180,8 +166164,8 @@
         "Slice of Life"
       ],
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21638-sQ9UPJ4OtsDY.jpg",
-      "backdrop_url": null,
-      "banner_url": null,
+      "backdrop_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21638-XW4otsYSa3Bj.jpg",
+      "banner_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21638-XW4otsYSa3Bj.jpg",
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/21638",
       "format": "MOVIE",
@@ -167326,10 +167310,10 @@
       "source": "AniList",
       "source_id": 195448,
       "type": "anime",
-      "title": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
+      "title": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
       "original_title": "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ",
-      "romaji_title": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
-      "overview": "Continuation of Monogatari Series: Off & Monster Season .",
+      "romaji_title": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+      "overview": "Continuation of Monogatari Series: Off & Monster Season . Karen Ogre follows the titular Araragi sister as she prepares to reach the next stage of her karate journey. Now in her first year of high school, she heads to three different monstrous mountains to conquer them all, though someone – or something! – mysterious awaits her at the peak. (Source: Crunchyroll News)",
       "release_date": null,
       "year": 2026,
       "rating": null,
@@ -167339,12 +167323,12 @@
         "Mystery",
         "Supernatural"
       ],
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195448-tdRfXlBhpWF0.jpg",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195448-S7Pw4XDOkfvw.jpg",
       "backdrop_url": null,
       "banner_url": null,
       "logo_url": null,
       "detail_url": "https://anilist.co/anime/195448",
-      "format": null,
+      "format": "SPECIAL",
       "status": "NOT_YET_RELEASED",
       "season": "FALL",
       "season_year": 2026,
@@ -193675,9 +193659,9 @@
       "source": "AniList",
       "source_id": 21609,
       "type": "anime",
-      "title": "12-sai.: Chiccha na Mune no Tokimeki",
+      "title": "12-sai.: Chicchana Mune no Tokimeki",
       "original_title": "12歳。～ちっちゃなムネのトキメキ～",
-      "romaji_title": "12-sai.: Chiccha na Mune no Tokimeki",
+      "romaji_title": "12-sai.: Chicchana Mune no Tokimeki",
       "overview": "The story begins with Hanabi, a sixth-grade girl who is neither an adult nor a child. She deals with issues such as accidentally witnessing her homeroom teacher kissing, and worrying about experiencing physiological changes before her friends. This is the depiction of a 12-year-old girl's innocent worries and first love. (Source: Anime News Network)",
       "release_date": null,
       "year": 2016,
@@ -198562,7 +198546,7 @@
       "season": "SUMMER",
       "season_year": 2026,
       "episodes_count": 1,
-      "episode_duration_minutes": null,
+      "episode_duration_minutes": 96,
       "reviews": [],
       "review_count": null,
       "cast": [],
@@ -548172,7 +548156,18 @@
           "site": "tvguide.com",
           "site_name": "HBO Drama",
           "language": "en",
-          "sources": []
+          "sources": [
+            {
+              "host": "epg.kanya.io/us/",
+              "url": "https://epg.kanya.io/us/guide.xml",
+              "format": "XML"
+            },
+            {
+              "host": "epg.kanya.io/us/",
+              "url": "https://epg.kanya.io/us/guide.xml.gz",
+              "format": "GZIP"
+            }
+          ]
         },
         {
           "site": "tvtv.us",
@@ -548437,7 +548432,18 @@
           "site": "tvguide.com",
           "site_name": "HBO Hits",
           "language": "en",
-          "sources": []
+          "sources": [
+            {
+              "host": "epg.kanya.io/us/",
+              "url": "https://epg.kanya.io/us/guide.xml",
+              "format": "XML"
+            },
+            {
+              "host": "epg.kanya.io/us/",
+              "url": "https://epg.kanya.io/us/guide.xml.gz",
+              "format": "GZIP"
+            }
+          ]
         },
         {
           "site": "tvtv.us",
@@ -548663,7 +548669,18 @@
           "site": "tvguide.com",
           "site_name": "HBO Movies",
           "language": "en",
-          "sources": []
+          "sources": [
+            {
+              "host": "epg.kanya.io/us/",
+              "url": "https://epg.kanya.io/us/guide.xml",
+              "format": "XML"
+            },
+            {
+              "host": "epg.kanya.io/us/",
+              "url": "https://epg.kanya.io/us/guide.xml.gz",
+              "format": "GZIP"
+            }
+          ]
         },
         {
           "site": "tvtv.us",
@@ -865464,7 +865481,18 @@
           "site": "pluto.tv",
           "site_name": "America's Voice News",
           "language": "en",
-          "sources": []
+          "sources": [
+            {
+              "host": "epg.kanya.io/us/",
+              "url": "https://epg.kanya.io/us/guide.xml",
+              "format": "XML"
+            },
+            {
+              "host": "epg.kanya.io/us/",
+              "url": "https://epg.kanya.io/us/guide.xml.gz",
+              "format": "GZIP"
+            }
+          ]
         }
       ],
       "playback": {
@@ -1155729,8 +1155757,20 @@
       "epg_sources": [
         {
           "site": "tvhebdo.com",
+          "site_name": "WGN TV 9",
+          "language": "fr",
+          "sources": []
+        },
+        {
+          "site": "tvhebdo.com",
           "site_name": "WGN9 HD",
           "language": "fr",
+          "sources": []
+        },
+        {
+          "site": "tvtv.us",
+          "site_name": "WGN9 (WGN-DT1) Chicago, IL",
+          "language": "en",
           "sources": []
         }
       ],
@@ -1193534,6 +1193574,23 @@
       "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_IBC24/images/LOGO_HD/image.png",
       "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_IBC24/images/LOGO_HD/image.png",
       "group": "News",
+      "language": null,
+      "country": "India",
+      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
+      "playback": {
+        "available": false,
+        "provider": "Open original iptv-org India playlist"
+      }
+    },
+    {
+      "id": "iptv-org-in:ImamHusseinTV4Urdu.iq@SD",
+      "source": "iptv-org India M3U",
+      "source_id": "ImamHusseinTV4Urdu.iq@SD",
+      "type": "channel",
+      "title": "Imam Hussein TV4 Urdu (1080p)",
+      "logo_url": "https://i.imgur.com/0UYcylY.png",
+      "poster_url": "https://i.imgur.com/0UYcylY.png",
+      "group": "Religious",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
