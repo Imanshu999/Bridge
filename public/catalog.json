@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T20:17:38.028208+00:00",
+  "generated_at": "2026-12-30T06:57:46.036141+00:00",
   "source_count": 5,
-  "item_count": 36290,
+  "item_count": 36270,
   "counts": {
     "movie": 49,
     "series": 50,
     "anime": 5000,
-    "channel": 31191
+    "channel": 31171
   },
   "sources": [
     {
@@ -23,12 +23,12 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30357
+      "count": 30338
     },
     {
       "name": "india_m3u",
       "status": "ok",
-      "count": 834
+      "count": 833
     },
     {
       "name": "tmdb_movies_tv_reviews",
@@ -1975,7 +1975,7 @@
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "release_date": "2026-10-02T00:00:00.000Z",
       "year": "2026",
-      "rating": null,
+      "rating": 7.4,
       "vote_count": null,
       "genres": [
         "Comedy",
@@ -1989,7 +1989,7 @@
       "cast": [
         "Tom Cruise",
         "Riz Ahmed",
-        "Aetheria Angel"
+        "John Goodman"
       ],
       "crew": [
         {
@@ -1998,7 +1998,7 @@
         }
       ],
       "runtime": "129 min",
-      "country": "United States, United Kingdom, Mexico",
+      "country": "United States",
       "reviews": [],
       "review_count": null,
       "playback": {
@@ -733641,538 +733641,6 @@
       }
     },
     {
-      "id": "iptv-org:NBALeaguePass750.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass750.us",
-      "type": "channel",
-      "title": "NBA League Pass 750",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass751.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass751.us",
-      "type": "channel",
-      "title": "NBA League Pass 751",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass752.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass752.us",
-      "type": "channel",
-      "title": "NBA League Pass 752",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass753.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass753.us",
-      "type": "channel",
-      "title": "NBA League Pass 753",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass754.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass754.us",
-      "type": "channel",
-      "title": "NBA League Pass 754",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass755.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass755.us",
-      "type": "channel",
-      "title": "NBA League Pass 755",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass756.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass756.us",
-      "type": "channel",
-      "title": "NBA League Pass 756",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass757.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass757.us",
-      "type": "channel",
-      "title": "NBA League Pass 757",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass758.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass758.us",
-      "type": "channel",
-      "title": "NBA League Pass 758",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass759.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass759.us",
-      "type": "channel",
-      "title": "NBA League Pass 759",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass760.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass760.us",
-      "type": "channel",
-      "title": "NBA League Pass 760",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass761.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass761.us",
-      "type": "channel",
-      "title": "NBA League Pass 761",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass762.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass762.us",
-      "type": "channel",
-      "title": "NBA League Pass 762",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass763.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass763.us",
-      "type": "channel",
-      "title": "NBA League Pass 763",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass764.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass764.us",
-      "type": "channel",
-      "title": "NBA League Pass 764",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass765.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass765.us",
-      "type": "channel",
-      "title": "NBA League Pass 765",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass766.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass766.us",
-      "type": "channel",
-      "title": "NBA League Pass 766",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass767.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass767.us",
-      "type": "channel",
-      "title": "NBA League Pass 767",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:NBALeaguePass768.us",
-      "source": "iptv-org",
-      "source_id": "NBALeaguePass768.us",
-      "type": "channel",
-      "title": "NBA League Pass 768",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "National Basketball Association"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://watch.nba.com/packages?ls=leaguepass:nbacom:packages:rd",
-      "logo_url": null,
-      "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:NBALeaguePass8.us",
       "source": "iptv-org",
       "source_id": "NBALeaguePass8.us",
@@ -1202639,23 +1202107,6 @@
       "logo_url": "https://dtil.tmsimg.com/assets/GNLZZGG002316X5.png?lock=720x540",
       "poster_url": "https://dtil.tmsimg.com/assets/GNLZZGG002316X5.png?lock=720x540",
       "group": "News",
-      "language": null,
-      "country": "India",
-      "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
-      "playback": {
-        "available": false,
-        "provider": "Open original iptv-org India playlist"
-      }
-    },
-    {
-      "id": "iptv-org-in:ZeeMarathi.in@HD",
-      "source": "iptv-org India M3U",
-      "source_id": "ZeeMarathi.in@HD",
-      "type": "channel",
-      "title": "Zee Marathi HD (720p)",
-      "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_MARATHI/images/LOGO_HD/LOGO_HD_image.png",
-      "poster_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_MARATHI/images/LOGO_HD/LOGO_HD_image.png",
-      "group": "Entertainment",
       "language": null,
       "country": "India",
       "playlist_url": "https://iptv-org.github.io/iptv/countries/in.m3u",
