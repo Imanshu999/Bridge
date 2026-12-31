@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T19:49:23.100145+00:00",
+  "generated_at": "2026-12-31T06:59:45.825591+00:00",
   "source_count": 5,
-  "item_count": 36350,
+  "item_count": 36309,
   "counts": {
     "movie": 49,
     "series": 50,
     "anime": 5000,
-    "channel": 31251
+    "channel": 31210
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30418
+      "count": 30377
     },
     {
       "name": "india_m3u",
@@ -253556,16 +253556,19 @@
       "title": "Angels Broadcast Television",
       "alternative_names": [
         "ABTV",
-        "Angels TV"
+        "Angels TV",
+        "Angels.TV"
       ],
       "network": null,
-      "owners": [],
+      "owners": [
+        "Los Angeles Angels"
+      ],
       "country": "US",
       "categories": [
         "sports"
       ],
-      "launched": null,
-      "website": null,
+      "launched": "2026-05-01",
+      "website": "https://www.mlb.com/angels/",
       "logo_url": null,
       "poster_url": null,
       "backdrop_url": null,
@@ -433147,6 +433150,37 @@
       }
     },
     {
+      "id": "iptv-org:DetroitSportsNet.us",
+      "source": "iptv-org",
+      "source_id": "DetroitSportsNet.us",
+      "type": "channel",
+      "title": "Detroit SportsNet",
+      "alternative_names": [
+        "DSN",
+        "Detroit Sports Network"
+      ],
+      "network": null,
+      "owners": [
+        "Ilitch Sports + Entertainment"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2026-03-02",
+      "website": "https://www.mlb.com/tigers/watch",
+      "logo_url": null,
+      "poster_url": null,
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:DetseneshowmedChristianFuhlendorff.se",
       "source": "iptv-org",
       "source_id": "DetseneshowmedChristianFuhlendorff.se",
@@ -490171,1292 +490205,6 @@
           "sources": []
         }
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetwork.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetwork.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/FanDuel_Sports_Network_logo.svg/960px-FanDuel_Sports_Network_logo.svg.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/FanDuel_Sports_Network_logo.svg/960px-FanDuel_Sports_Network_logo.svg.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkDetroitExtra.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkDetroitExtra.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Detroit Extra",
-      "alternative_names": [
-        "Bally Sports Detroit Extra"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": "2007-01-01",
-      "website": "http://fanduelsportsNetworknetwork.com/detroit",
-      "logo_url": "https://i.imgur.com/FXw3v4u.png",
-      "poster_url": "https://i.imgur.com/FXw3v4u.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkFloridaPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkFloridaPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Florida Plus",
-      "alternative_names": [
-        "Bally Sports Florida Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/florida-sun/",
-      "logo_url": "https://i.imgur.com/jNfU9hF.png",
-      "poster_url": "https://i.imgur.com/jNfU9hF.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkIndianaPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkIndianaPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Indiana Plus",
-      "alternative_names": [
-        "Bally Sports Indiana Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/indiana/",
-      "logo_url": "https://i.imgur.com/35Y585h.png",
-      "poster_url": "https://i.imgur.com/35Y585h.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkKansasCityPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkKansasCityPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Kansas City Plus",
-      "alternative_names": [
-        "Bally Sports Kansas City Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/kansas-city/",
-      "logo_url": "https://i.imgur.com/BjxESsw.png",
-      "poster_url": "https://i.imgur.com/BjxESsw.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkMidwestCentralDownstateIllinois.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkMidwestCentralDownstateIllinois.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Midwest Central & Downstate Illinois",
-      "alternative_names": [
-        "Bally Sports Midwest Central & Downstate Illinois"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/midwest/",
-      "logo_url": "https://i.imgur.com/nFN89Lu.png",
-      "poster_url": "https://i.imgur.com/nFN89Lu.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkMidwestIowa.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkMidwestIowa.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Midwest Iowa",
-      "alternative_names": [
-        "Bally Sports Midwest Iowa"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/midwest/",
-      "logo_url": "https://i.imgur.com/0k1Y11G.png",
-      "poster_url": "https://i.imgur.com/0k1Y11G.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkMidwestNebraska.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkMidwestNebraska.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Midwest Nebraska",
-      "alternative_names": [
-        "Bally Sports Midwest Nebraska"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/midwest/",
-      "logo_url": "https://i.imgur.com/0k1Y11G.png",
-      "poster_url": "https://i.imgur.com/0k1Y11G.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkMidwestPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkMidwestPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Midwest Plus",
-      "alternative_names": [
-        "Bally Sports Midwest Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/midwest/",
-      "logo_url": "https://i.imgur.com/g7AezNk.png",
-      "poster_url": "https://i.imgur.com/g7AezNk.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkMidwestSoutheastMissouri.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkMidwestSoutheastMissouri.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Midwest Southeast Missouri",
-      "alternative_names": [
-        "Bally Sports Midwest Southeast Missouri"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/midwest/",
-      "logo_url": "https://i.imgur.com/0k1Y11G.png",
-      "poster_url": "https://i.imgur.com/0k1Y11G.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkMidwestSouthwestMidMissouri.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkMidwestSouthwestMidMissouri.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Midwest Southwest & Mid-Missouri",
-      "alternative_names": [
-        "Bally Sports Midwest Southwest & Mid-Missouri"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/midwest/",
-      "logo_url": "https://i.imgur.com/0k1Y11G.png",
-      "poster_url": "https://i.imgur.com/0k1Y11G.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkMidwestStLouis.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkMidwestStLouis.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Midwest St Louis",
-      "alternative_names": [
-        "Bally Sports Midwest St Louis"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/midwest/",
-      "logo_url": "https://i.imgur.com/0k1Y11G.png",
-      "poster_url": "https://i.imgur.com/0k1Y11G.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkNorthExtra.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkNorthExtra.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network North Extra",
-      "alternative_names": [
-        "Bally Sports North Extra"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/north",
-      "logo_url": "https://i.imgur.com/uXQODir.png",
-      "poster_url": "https://i.imgur.com/uXQODir.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkNorthPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkNorthPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network North Plus",
-      "alternative_names": [
-        "Bally Sports North Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/north",
-      "logo_url": "https://i.imgur.com/3YRyFMy.png",
-      "poster_url": "https://i.imgur.com/3YRyFMy.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkOhioCincinnati.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkOhioCincinnati.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Ohio Cincinnati",
-      "alternative_names": [
-        "Bally Sports Ohio Cincinnati"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/ohio-greatlakes",
-      "logo_url": "https://i.imgur.com/x7fV2C2.png",
-      "poster_url": "https://i.imgur.com/x7fV2C2.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkOhioCleveland.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkOhioCleveland.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Ohio Cleveland",
-      "alternative_names": [
-        "Bally Sports Ohio Cleveland"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/ohio-greatlakes",
-      "logo_url": "https://i.imgur.com/7SLneBF.png",
-      "poster_url": "https://i.imgur.com/7SLneBF.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkOhioPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkOhioPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Ohio Plus",
-      "alternative_names": [
-        "Bally Sports Ohio Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/ohio-greatlakes",
-      "logo_url": "https://i.imgur.com/sxh7uFD.png",
-      "poster_url": "https://i.imgur.com/sxh7uFD.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkOklahomaPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkOklahomaPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Oklahoma Plus",
-      "alternative_names": [
-        "Bally Sports Oklahoma Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/southwest/",
-      "logo_url": "https://i.imgur.com/MUfCsVE.png",
-      "poster_url": "https://i.imgur.com/MUfCsVE.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoCalPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoCalPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network SoCal Plus",
-      "alternative_names": [
-        "Bally Sports SoCal Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/west-socal/",
-      "logo_url": "https://i.imgur.com/J80y1dA.png",
-      "poster_url": "https://i.imgur.com/J80y1dA.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthAlabama.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthAlabama.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network South Alabama",
-      "alternative_names": [
-        "Bally Sports South Alabama"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/K0nmdtq.png",
-      "poster_url": "https://i.imgur.com/K0nmdtq.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoutheastAlabama.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoutheastAlabama.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southeast Alabama",
-      "alternative_names": [
-        "Bally Sports Southeast Alabama"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/sMJ23eb.png",
-      "poster_url": "https://i.imgur.com/sMJ23eb.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoutheastGeorgia.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoutheastGeorgia.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southeast Georgia",
-      "alternative_names": [
-        "Bally Sports Southeast Georgia"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/u1aehLm.png",
-      "poster_url": "https://i.imgur.com/u1aehLm.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoutheastKentucky.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoutheastKentucky.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southeast Kentucky",
-      "alternative_names": [
-        "Bally Sports Southeast Kentucky"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/u1aehLm.png",
-      "poster_url": "https://i.imgur.com/u1aehLm.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoutheastMississippi.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoutheastMississippi.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southeast Mississippi",
-      "alternative_names": [
-        "Bally Sports Southeast Mississippi"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/u1aehLm.png",
-      "poster_url": "https://i.imgur.com/u1aehLm.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoutheastNorthCarolina.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoutheastNorthCarolina.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southeast North Carolina",
-      "alternative_names": [
-        "Bally Sports Southeast North Carolina"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/u1aehLm.png",
-      "poster_url": "https://i.imgur.com/u1aehLm.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoutheastPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoutheastPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southeast Plus",
-      "alternative_names": [
-        "Bally Sports Southeast Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/Bsgt2m6.png",
-      "poster_url": "https://i.imgur.com/Bsgt2m6.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoutheastSouthCarolina.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoutheastSouthCarolina.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southeast South Carolina",
-      "alternative_names": [
-        "Bally Sports Southeast South Carolina"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/u1aehLm.png",
-      "poster_url": "https://i.imgur.com/u1aehLm.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSoutheastTennessee.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSoutheastTennessee.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southeast Tennessee",
-      "alternative_names": [
-        "Bally Sports Southeast Tennessee"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/u1aehLm.png",
-      "poster_url": "https://i.imgur.com/u1aehLm.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthGeorgia.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthGeorgia.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network South Georgia",
-      "alternative_names": [
-        "Bally Sports South Georgia"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/HE0h13u.png",
-      "poster_url": "https://i.imgur.com/HE0h13u.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthKentucky.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthKentucky.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network South Kentucky",
-      "alternative_names": [
-        "Bally Sports South Kentucky"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/HE0h13u.png",
-      "poster_url": "https://i.imgur.com/HE0h13u.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthMississippi.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthMississippi.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network South Mississippi",
-      "alternative_names": [
-        "Bally Sports South Mississippi"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/HE0h13u.png",
-      "poster_url": "https://i.imgur.com/HE0h13u.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthNorthCarolina.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthNorthCarolina.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network South North Carolina",
-      "alternative_names": [
-        "Bally Sports South North Carolina"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/HE0h13u.png",
-      "poster_url": "https://i.imgur.com/HE0h13u.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network South Plus",
-      "alternative_names": [
-        "Bally Sports South Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/kD4PYYB.png",
-      "poster_url": "https://i.imgur.com/kD4PYYB.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthSouthCarolina.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthSouthCarolina.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network South South Carolina",
-      "alternative_names": [
-        "Bally Sports South South Carolina"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/HE0h13u.png",
-      "poster_url": "https://i.imgur.com/HE0h13u.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthTennessee.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthTennessee.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network South Tennessee",
-      "alternative_names": [
-        "Bally Sports South Tennessee"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/south/",
-      "logo_url": "https://i.imgur.com/HE0h13u.png",
-      "poster_url": "https://i.imgur.com/HE0h13u.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthwestArkansas.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthwestArkansas.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southwest Arkansas",
-      "alternative_names": [
-        "Bally Sports Southwest Arkansas"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/southwest/",
-      "logo_url": "https://i.imgur.com/7kdTMgW.png",
-      "poster_url": "https://i.imgur.com/7kdTMgW.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthwestDallasFortWorth.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthwestDallasFortWorth.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southwest/Dallas Fort Worth",
-      "alternative_names": [
-        "Bally Sports Southwest/Dallas Fort Worth"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/southwest/",
-      "logo_url": "https://i.imgur.com/zsQOT6O.png",
-      "poster_url": "https://i.imgur.com/zsQOT6O.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthwestHouston.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthwestHouston.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southwest Houston",
-      "alternative_names": [
-        "Bally Sports Southwest Houston"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/southwest/",
-      "logo_url": "https://i.imgur.com/zsQOT6O.png",
-      "poster_url": "https://i.imgur.com/zsQOT6O.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthwestPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthwestPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southwest Plus",
-      "alternative_names": [
-        "Bally Sports Southwest Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/southwest/",
-      "logo_url": "https://i.imgur.com/TZpzm3d.png",
-      "poster_url": "https://i.imgur.com/TZpzm3d.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSouthwestSanAntonio.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSouthwestSanAntonio.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Southwest San Antonio",
-      "alternative_names": [
-        "Bally Sports Southwest San Antonio"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/southwest/",
-      "logo_url": "https://i.imgur.com/zsQOT6O.png",
-      "poster_url": "https://i.imgur.com/zsQOT6O.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkSunPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkSunPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Sun Plus",
-      "alternative_names": [
-        "Bally Sports Sun Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/florida-sun/",
-      "logo_url": "https://i.imgur.com/pjNEx6D.png",
-      "poster_url": "https://i.imgur.com/pjNEx6D.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkWestPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkWestPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network West Plus",
-      "alternative_names": [
-        "Bally Sports West Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/west-socal/",
-      "logo_url": "https://i.imgur.com/FaMVqFa.png",
-      "poster_url": "https://i.imgur.com/FaMVqFa.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:FanDuelSportsNetworkWisconsinPlus.us",
-      "source": "iptv-org",
-      "source_id": "FanDuelSportsNetworkWisconsinPlus.us",
-      "type": "channel",
-      "title": "FanDuel Sports Network Wisconsin Plus",
-      "alternative_names": [
-        "Bally Sports Wisconsin Plus"
-      ],
-      "network": "FanDuel Sports Network",
-      "owners": [
-        "Main Street Sports Group"
-      ],
-      "country": "US",
-      "categories": [
-        "sports"
-      ],
-      "launched": null,
-      "website": "https://fanduelsportsNetworknetwork.com/wisconsin",
-      "logo_url": "https://i.imgur.com/v5Z5LSY.png",
-      "poster_url": "https://i.imgur.com/v5Z5LSY.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -740309,7 +739057,14 @@
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
-      "epg_sources": [],
+      "epg_sources": [
+        {
+          "site": "melita.com",
+          "site_name": "NET HD",
+          "language": "en",
+          "sources": []
+        }
+      ],
       "playback": {
         "available": false,
         "provider": null
@@ -863116,6 +861871,36 @@
       "website": null,
       "logo_url": "https://i.imgur.com/jDkUaes.png",
       "poster_url": "https://i.imgur.com/jDkUaes.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:RangersSportsNetwork.us",
+      "source": "iptv-org",
+      "source_id": "RangersSportsNetwork.us",
+      "type": "channel",
+      "title": "Rangers Sports Network",
+      "alternative_names": [
+        "RSN"
+      ],
+      "network": null,
+      "owners": [
+        "Rangers Sports Media & Entertainment Company"
+      ],
+      "country": "US",
+      "categories": [
+        "sports"
+      ],
+      "launched": "2025-01-27",
+      "website": "https://www.mlb.com/rangers/the-club/tv-radio/rangers-sports-network",
+      "logo_url": null,
+      "poster_url": null,
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -1094064,6 +1092849,12 @@
       "banner_url": null,
       "language_codes": [],
       "epg_sources": [
+        {
+          "site": "melita.com",
+          "site_name": "TVMSport+",
+          "language": "en",
+          "sources": []
+        },
         {
           "site": "tvmi.mt",
           "site_name": "TVMsport+",
