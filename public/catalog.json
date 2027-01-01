@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T20:05:39.974545+00:00",
+  "generated_at": "2027-01-01T07:25:27.984571+00:00",
   "source_count": 5,
-  "item_count": 36309,
+  "item_count": 36307,
   "counts": {
     "movie": 49,
     "series": 50,
     "anime": 5000,
-    "channel": 31210
+    "channel": 31208
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30377
+      "count": 30375
     },
     {
       "name": "india_m3u",
@@ -101364,7 +101364,7 @@
       "title": "The Detective Is Already Dead Season 2",
       "original_title": "探偵はもう、死んでいる。Season2",
       "romaji_title": "Tantei wa Mou, Shindeiru. Season 2",
-      "overview": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner! (Source: Crunchyroll)",
+      "overview": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner! (Source: Crunchyroll) Note: The final episode aired with a runtime of ~47 minutes as opposed to the standard 24 minute long episode.",
       "release_date": null,
       "year": 2026,
       "rating": 6.9,
@@ -166196,10 +166196,10 @@
       "source": "AniList",
       "source_id": 195448,
       "type": "anime",
-      "title": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+      "title": "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
       "original_title": "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ",
       "romaji_title": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
-      "overview": "Continuation of Monogatari Series: Off & Monster Season . Karen Ogre follows the titular Araragi sister as she prepares to reach the next stage of her karate journey. Now in her first year of high school, she heads to three different monstrous mountains to conquer them all, though someone – or something! – mysterious awaits her at the peak. (Source: Crunchyroll News)",
+      "overview": "Continuation of Monogatari Series: Off & Monster Season . Karen Araragi has entered her first year of high school. Although her karate master acknowledges her strength, Karen is ordered to undergo a period of seclusion in the mountains to reach the next stage of her development. Her destination: the Ouga Mountains—a range comprising Mount Oniai, Mount Senshin, and Mount Kachikachi. It is a retreat intended for self-reflection. But who—or what—awaits her at the end of these trials? (Source: Crunchyroll)",
       "release_date": null,
       "year": 2026,
       "rating": null,
@@ -166207,6 +166207,7 @@
       "genres": [
         "Drama",
         "Mystery",
+        "Psychological",
         "Supernatural"
       ],
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195448-S7Pw4XDOkfvw.jpg",
@@ -313527,6 +313528,36 @@
       }
     },
     {
+      "id": "iptv-org:BlackStreamTV.ci",
+      "source": "iptv-org",
+      "source_id": "BlackStreamTV.ci",
+      "type": "channel",
+      "title": "BlackStream TV",
+      "alternative_names": [
+        "BSTV",
+        "BS TV",
+        "BS Television"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "CI",
+      "categories": [
+        "entertainment"
+      ],
+      "launched": null,
+      "website": "https://www.bstelevision.com",
+      "logo_url": "https://i.imgur.com/lnTvL1Z.png",
+      "poster_url": "https://i.imgur.com/lnTvL1Z.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:BlackThrowbacks.us",
       "source": "iptv-org",
       "source_id": "BlackThrowbacks.us",
@@ -320704,35 +320735,6 @@
       }
     },
     {
-      "id": "iptv-org:BoxHits.vn",
-      "source": "iptv-org",
-      "source_id": "BoxHits.vn",
-      "type": "channel",
-      "title": "Box Hits",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Vietnam Cable Television Corporation Joint Stock Company",
-        "IN THE BOX ASIA LLC"
-      ],
-      "country": "VN",
-      "categories": [
-        "movies"
-      ],
-      "launched": "2021-07-01",
-      "website": "https://www.intheboxtv.eu/",
-      "logo_url": "https://i.imgur.com/kL9ubfw.png",
-      "poster_url": "https://i.imgur.com/kL9ubfw.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:BoxingSpotlight.us",
       "source": "iptv-org",
       "source_id": "BoxingSpotlight.us",
@@ -320775,35 +320777,6 @@
       "website": "https://boxbrazil.tv.br/boxkids.php",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Boxkidstv.png",
       "poster_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Boxkidstv.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:BoxMovie1.vn",
-      "source": "iptv-org",
-      "source_id": "BoxMovie1.vn",
-      "type": "channel",
-      "title": "Box Movie 1",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Vietnam Cable Television Corporation Joint Stock Company",
-        " IN THE BOX ASIA LLC"
-      ],
-      "country": "VN",
-      "categories": [
-        "movies"
-      ],
-      "launched": "2016-11-04",
-      "website": "https://www.intheboxtv.eu/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Box_Movie_1_svg.webp/960px-Box_Movie_1_svg.webp.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Box_Movie_1_svg.webp/960px-Box_Movie_1_svg.webp.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -324936,35 +324909,6 @@
       "website": "https://www.bstv.bg/",
       "logo_url": "https://i.imgur.com/ciLQ2Jj.png",
       "poster_url": "https://i.imgur.com/ciLQ2Jj.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:BSTV.ci",
-      "source": "iptv-org",
-      "source_id": "BSTV.ci",
-      "type": "channel",
-      "title": "BS TV",
-      "alternative_names": [
-        "BS Television",
-        "Blackstream TV"
-      ],
-      "network": null,
-      "owners": [],
-      "country": "CI",
-      "categories": [
-        "entertainment"
-      ],
-      "launched": null,
-      "website": "https://www.bstelevision.com",
-      "logo_url": "https://i.imgur.com/lnTvL1Z.png",
-      "poster_url": "https://i.imgur.com/lnTvL1Z.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -441560,89 +441504,6 @@
       }
     },
     {
-      "id": "iptv-org:DisneyChannel.de",
-      "source": "iptv-org",
-      "source_id": "DisneyChannel.de",
-      "type": "channel",
-      "title": "Disney Channel",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Disney Entertainment"
-      ],
-      "country": "DE",
-      "categories": [
-        "kids"
-      ],
-      "launched": "1999-10-16",
-      "website": "http://disneychannel.de/",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [
-        {
-          "site": "m.tv.sms.cz",
-          "site_name": "Disney Channel (de)",
-          "language": "de",
-          "sources": []
-        },
-        {
-          "site": "sky.com",
-          "site_name": "Disney Channel HD",
-          "language": "de",
-          "sources": []
-        },
-        {
-          "site": "sky.com",
-          "site_name": "Disney Channel HD Austria",
-          "language": "de",
-          "sources": []
-        },
-        {
-          "site": "sky.com",
-          "site_name": "Disney Channel",
-          "language": "de",
-          "sources": []
-        },
-        {
-          "site": "teleboy.ch",
-          "site_name": "Disney Channel",
-          "language": "de",
-          "sources": []
-        },
-        {
-          "site": "tv.blue.ch",
-          "site_name": "Disney Channel D",
-          "language": "de",
-          "sources": []
-        },
-        {
-          "site": "tv.magenta.at",
-          "site_name": "Disney Channel",
-          "language": "de",
-          "sources": []
-        },
-        {
-          "site": "tvheute.at",
-          "site_name": "Disney",
-          "language": "de",
-          "sources": []
-        },
-        {
-          "site": "web.magentatv.de",
-          "site_name": "Disney Channel",
-          "language": "de",
-          "sources": []
-        }
-      ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:DisneyChannel.fr",
       "source": "iptv-org",
       "source_id": "DisneyChannel.fr",
@@ -544702,37 +544563,6 @@
       }
     },
     {
-      "id": "iptv-org:HappyKids.vn",
-      "source": "iptv-org",
-      "source_id": "HappyKids.vn",
-      "type": "channel",
-      "title": "Happy Kids",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Vietnam Cable Television Corporation Joint Stock Company",
-        "IN THE BOX ASIA LLC"
-      ],
-      "country": "VN",
-      "categories": [
-        "movies",
-        "series",
-        "kids"
-      ],
-      "launched": "2015-10-10",
-      "website": "https://www.intheboxtv.eu/",
-      "logo_url": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Happy%20Kids%20HD.png",
-      "poster_url": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Happy%20Kids%20HD.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:HappyKidsJunior.us",
       "source": "iptv-org",
       "source_id": "HappyKidsJunior.us",
@@ -560899,35 +560729,6 @@
       "website": null,
       "logo_url": "https://papaji.freetvindia.com/media/529_FreeTV_Hollywood_Classic_BW.png",
       "poster_url": "https://papaji.freetvindia.com/media/529_FreeTV_Hollywood_Classic_BW.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:HollywoodClassic.vn",
-      "source": "iptv-org",
-      "source_id": "HollywoodClassic.vn",
-      "type": "channel",
-      "title": "Hollywood Classic",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Vietnam Cable Television Corporation Joint Stock Company",
-        "IN THE BOX ASIA LLC"
-      ],
-      "country": "VN",
-      "categories": [
-        "movies"
-      ],
-      "launched": "2018-04-01",
-      "website": "https://www.intheboxtv.eu",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Hollywood_Classic.webp/960px-Hollywood_Classic.webp.png",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Hollywood_Classic.webp/960px-Hollywood_Classic.webp.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -604713,6 +604514,32 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:kabeleinsADFilme.de",
+      "source": "iptv-org",
+      "source_id": "kabeleinsADFilme.de",
+      "type": "channel",
+      "title": "kabel eins AD Filme",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "DE",
+      "categories": [
+        "movies"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://img.joyn.de/cms/var/assets/Content/Shared/Brand/CMS/Eventstreams/audiodesc/sat1-audiodesc-movies/brand-logo-white-S1-AD_1.png/profile:nextgen-web-artlogo-183x75",
+      "poster_url": "https://img.joyn.de/cms/var/assets/Content/Shared/Brand/CMS/Eventstreams/audiodesc/sat1-audiodesc-movies/brand-logo-white-S1-AD_1.png/profile:nextgen-web-artlogo-183x75",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -680396,6 +680223,34 @@
       }
     },
     {
+      "id": "iptv-org:MBCMasrComedy.eg",
+      "source": "iptv-org",
+      "source_id": "MBCMasrComedy.eg",
+      "type": "channel",
+      "title": "MBC Masr Comedy",
+      "alternative_names": [],
+      "network": null,
+      "owners": [
+        "MBC Group"
+      ],
+      "country": "EG",
+      "categories": [
+        "general"
+      ],
+      "launched": "2026-12-31",
+      "website": "https://www.mbc.net/",
+      "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlHHgeIAFJjpNAJNA2iuWMQN_X8wpttCKP_BhdLdhqC995SXk2eOBp8No&s=10",
+      "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlHHgeIAFJjpNAJNA2iuWMQN_X8wpttCKP_BhdLdhqC995SXk2eOBp8No&s=10",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:MBCMasrDrama.sa",
       "source": "iptv-org",
       "source_id": "MBCMasrDrama.sa",
@@ -716005,35 +715860,6 @@
       "website": "https://www.movistar.es/particulares/movistarplus/estrenos-cine/",
       "logo_url": null,
       "poster_url": null,
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:MusicBox.vn",
-      "source": "iptv-org",
-      "source_id": "MusicBox.vn",
-      "type": "channel",
-      "title": "Music Box",
-      "alternative_names": [],
-      "network": null,
-      "owners": [
-        "Vietnam Cable Television Corporation Joint Stock Company",
-        " IN THE BOX ASIA LLC"
-      ],
-      "country": "VN",
-      "categories": [
-        "music"
-      ],
-      "launched": "2021-07-01",
-      "website": "https://www.intheboxtv.eu/",
-      "logo_url": "https://i.ibb.co/cSHpm7qf/Music-Box.webp",
-      "poster_url": "https://i.ibb.co/cSHpm7qf/Music-Box.webp",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -859869,6 +859695,34 @@
       }
     },
     {
+      "id": "iptv-org:RAINPORT.us",
+      "source": "iptv-org",
+      "source_id": "RAINPORT.us",
+      "type": "channel",
+      "title": "RAINPORT",
+      "alternative_names": [
+        "RAINPORT TV"
+      ],
+      "network": null,
+      "owners": [],
+      "country": "US",
+      "categories": [
+        "relax"
+      ],
+      "launched": "2026-12-30",
+      "website": "https://r7ai.xyz/rainport/",
+      "logo_url": "https://r7ai.xyz/rainport/tv/logo.png",
+      "poster_url": "https://r7ai.xyz/rainport/tv/logo.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:RaiPremium.it",
       "source": "iptv-org",
       "source_id": "RaiPremium.it",
@@ -884108,6 +883962,32 @@
       }
     },
     {
+      "id": "iptv-org:RTEISL.ie",
+      "source": "iptv-org",
+      "source_id": "RTEISL.ie",
+      "type": "channel",
+      "title": "RTE ISL",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "IE",
+      "categories": [
+        "general"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://www.rte.ie/wordpress/wp-content/uploads/virtual1_square_logo.svg",
+      "poster_url": "https://www.rte.ie/wordpress/wp-content/uploads/virtual1_square_logo.svg",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:RTEjr.ie",
       "source": "iptv-org",
       "source_id": "RTEjr.ie",
@@ -906755,6 +906635,32 @@
           "sources": []
         }
       ],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
+      "id": "iptv-org:Sat1ADFilme.de",
+      "source": "iptv-org",
+      "source_id": "Sat1ADFilme.de",
+      "type": "channel",
+      "title": "Sat.1 AD Filme",
+      "alternative_names": [],
+      "network": null,
+      "owners": [],
+      "country": "DE",
+      "categories": [
+        "movies"
+      ],
+      "launched": null,
+      "website": null,
+      "logo_url": "https://img.joyn.de/cms/var/assets/Content/Shared/Brand/CMS/Eventstreams/audiodesc/kabeleins-audiodesc-movies/profile-original.png/profile-nextgen-web-artlogo-183x75",
+      "poster_url": "https://img.joyn.de/cms/var/assets/Content/Shared/Brand/CMS/Eventstreams/audiodesc/kabeleins-audiodesc-movies/profile-original.png/profile-nextgen-web-artlogo-183x75",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
@@ -1136461,39 +1136367,6 @@
       }
     },
     {
-      "id": "iptv-org:VinhLongTV4.vn",
-      "source": "iptv-org",
-      "source_id": "VinhLongTV4.vn",
-      "type": "channel",
-      "title": "Vinh Long TV 4",
-      "alternative_names": [
-        "THVL4"
-      ],
-      "network": "Vinh Long TV",
-      "owners": [
-        "Vinh Long Newspaper and Radio Television"
-      ],
-      "country": "VN",
-      "categories": [
-        "culture",
-        "travel",
-        "sports",
-        "entertainment"
-      ],
-      "launched": null,
-      "website": "https://www.thvli.vn/live/thvl4-hd",
-      "logo_url": "https://i.imgur.com/ARhIkvR.png",
-      "poster_url": "https://i.imgur.com/ARhIkvR.png",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:VinhLongTV5.vn",
       "source": "iptv-org",
       "source_id": "VinhLongTV5.vn",
@@ -1184534,6 +1184407,37 @@
       }
     },
     {
+      "id": "iptv-org:Zenith.fr",
+      "source": "iptv-org",
+      "source_id": "Zenith.fr",
+      "type": "channel",
+      "title": "Zenith",
+      "alternative_names": [
+        "zen!th"
+      ],
+      "network": "Azena Group",
+      "owners": [
+        "Azena Group"
+      ],
+      "country": "FR",
+      "categories": [
+        "entertainment",
+        "general"
+      ],
+      "launched": "2026-09-01",
+      "website": "https://znth.tv",
+      "logo_url": "https://znth.tv/images/logo.png",
+      "poster_url": "https://znth.tv/images/logo.png",
+      "backdrop_url": null,
+      "banner_url": null,
+      "language_codes": [],
+      "epg_sources": [],
+      "playback": {
+        "available": false,
+        "provider": null
+      }
+    },
+    {
       "id": "iptv-org:ZenLIFEbyStingray.ca",
       "source": "iptv-org",
       "source_id": "ZenLIFEbyStingray.ca",
@@ -1184552,37 +1184456,6 @@
       "website": "https://stingray.com/consumer/products/zen-life/",
       "logo_url": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
       "poster_url": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:zenth.fr",
-      "source": "iptv-org",
-      "source_id": "zenth.fr",
-      "type": "channel",
-      "title": "zen!th",
-      "alternative_names": [
-        "zenith"
-      ],
-      "network": "Azena Group",
-      "owners": [
-        "Azena Group"
-      ],
-      "country": "FR",
-      "categories": [
-        "entertainment",
-        "general"
-      ],
-      "launched": "2026-09-01",
-      "website": "https://znth.tv",
-      "logo_url": "https://znth.tv/images/logo.png",
-      "poster_url": "https://znth.tv/images/logo.png",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
