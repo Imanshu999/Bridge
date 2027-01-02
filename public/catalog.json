@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T20:12:50.918809+00:00",
+  "generated_at": "2027-01-02T06:55:32.568281+00:00",
   "source_count": 5,
-  "item_count": 36309,
+  "item_count": 36306,
   "counts": {
     "movie": 49,
     "series": 50,
     "anime": 5000,
-    "channel": 31210
+    "channel": 31207
   },
   "sources": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "tv_channels_iptv_org",
       "status": "ok",
-      "count": 30377
+      "count": 30374
     },
     {
       "name": "india_m3u",
@@ -2339,7 +2339,7 @@
         "Cosette Abinante"
       ],
       "crew": [],
-      "runtime": "41 min",
+      "runtime": "40 min",
       "country": "United States",
       "reviews": [],
       "review_count": null,
@@ -609768,8 +609768,8 @@
       ],
       "launched": null,
       "website": "https://www.karbala-tv.iq/",
-      "logo_url": "https://www.karbala-tv.iq/documentary/static/img/logo.png",
-      "poster_url": "https://www.karbala-tv.iq/documentary/static/img/logo.png",
+      "logo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbXelKhgdr5XCN4IGOVo6lle8A4ghx489SOESSjmcJeyPHFpB6tLioiC10&s=10",
+      "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbXelKhgdr5XCN4IGOVo6lle8A4ghx489SOESSjmcJeyPHFpB6tLioiC10&s=10",
       "backdrop_url": null,
       "banner_url": null,
       "language_codes": [],
@@ -710898,32 +710898,6 @@
       }
     },
     {
-      "id": "iptv-org:MTV00sIsrael.il",
-      "source": "iptv-org",
-      "source_id": "MTV00sIsrael.il",
-      "type": "channel",
-      "title": "MTV 00s Israel",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "IL",
-      "categories": [
-        "music"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/c/cd/MTV_00s_Horizontal.svg/revision/latest?cb=20260116201406",
-      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/c/cd/MTV_00s_Horizontal.svg/revision/latest?cb=20260116201406",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:MTV2.us",
       "source": "iptv-org",
       "source_id": "MTV2.us",
@@ -712198,32 +712172,6 @@
       }
     },
     {
-      "id": "iptv-org:MTVHitsIsrael.il",
-      "source": "iptv-org",
-      "source_id": "MTVHitsIsrael.il",
-      "type": "channel",
-      "title": "MTV Hits Israel",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "IL",
-      "categories": [
-        "music"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/MTV_Hits_2021.svg",
-      "poster_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/MTV_Hits_2021.svg",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
       "id": "iptv-org:MTVIgman.ba",
       "source": "iptv-org",
       "source_id": "MTVIgman.ba",
@@ -712691,32 +712639,6 @@
           "sources": []
         }
       ],
-      "playback": {
-        "available": false,
-        "provider": null
-      }
-    },
-    {
-      "id": "iptv-org:MTVMusicIsrael.il",
-      "source": "iptv-org",
-      "source_id": "MTVMusicIsrael.il",
-      "type": "channel",
-      "title": "MTV Music Israel",
-      "alternative_names": [],
-      "network": null,
-      "owners": [],
-      "country": "IL",
-      "categories": [
-        "music"
-      ],
-      "launched": null,
-      "website": null,
-      "logo_url": "https://static.wikia.nocookie.net/logopedia/images/f/fe/MTVM_IL.jpg/revision/latest?cb=20261117154711",
-      "poster_url": "https://static.wikia.nocookie.net/logopedia/images/f/fe/MTVM_IL.jpg/revision/latest?cb=20261117154711",
-      "backdrop_url": null,
-      "banner_url": null,
-      "language_codes": [],
-      "epg_sources": [],
       "playback": {
         "available": false,
         "provider": null
